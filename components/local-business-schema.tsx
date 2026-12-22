@@ -27,7 +27,7 @@ const schema = {
   description:
     'Chauffeured black car, limousine, airport transfer and charter transportation in Washington DC, Maryland and Virginia since 2000.',
   url: SITE_URL,
-  logo: `${SITE_URL}/apple-touch-icon.png`,
+  logo: `${SITE_URL}/icon-512.png`,
   image: `${SITE_URL}/heroes/capitol-fleet.webp`,
   telephone: '+1-202-964-2112',
   email: BUSINESS.email,
