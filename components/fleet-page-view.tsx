@@ -43,7 +43,7 @@ export const FLEET_CATEGORIES = [
     id: 'suv' as const,
     num: '02',
     title: 'Luxury SUV',
-    count: 4,
+    count: 3,
     description:
       'Additional space for passengers and luggage, without giving up the calm, composed experience Skyline is known for.',
     image: SCENES.suv,
@@ -61,7 +61,7 @@ export const FLEET_CATEGORIES = [
     id: 'sprinter' as const,
     num: '04',
     title: 'Vans & buses',
-    count: 5,
+    count: 4,
     description:
       'Compare vans, minibuses, shuttles and charter coaches for your itinerary.',
     image: SCENES.motorcoach,
@@ -325,12 +325,16 @@ export function FleetPageView() {
 
 
                       <div className="fleet-meta">
-                        <span title="Passenger Capacity">
-                          <UsersRound size={15} /> {passengerLabel(car)}
-                        </span>
-                        <span title="Luggage Capacity">
-                          <Luggage size={15} /> {bagLabel(car)}
-                        </span>
+                        {passengerLabel(car) && (
+                          <span title="Passenger Capacity">
+                            <UsersRound size={15} /> {passengerLabel(car)}
+                          </span>
+                        )}
+                        {bagLabel(car) && (
+                          <span title="Luggage Capacity">
+                            <Luggage size={15} /> {bagLabel(car)}
+                          </span>
+                        )}
                       </div>
 
                       <div className="fleet-actions">
