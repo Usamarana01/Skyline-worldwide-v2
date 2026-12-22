@@ -4574,3 +4574,6 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
   height: 1px;
   overflow: hidden;
 }
+
+/* Hero buttons that jump to a section on the same page */
+#options, #message { scroll-margin-top: 80px; }

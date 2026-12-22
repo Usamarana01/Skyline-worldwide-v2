@@ -22,6 +22,8 @@ type PageData = {
   related?: Related[]
   /** Replaces the page's default Get a Quote button. */
   primary?: Action
+  /** First hero button; the hero's second button is always Get a Quote. */
+  heroAction: Action
 }
 
 const cities = PRIMARY_NAV.find(item => item.href === '/locations')!.children
@@ -31,6 +33,7 @@ const pageData: Record<string, PageData> = {
     eyebrow: 'Our services',
     title: 'Chauffeur services\nfor every trip.',
     sectionTitle: 'Choose your service',
+    heroAction: { label: 'Explore services', href: '#options' },
     intro: 'From a single airport transfer to a multi-day roadshow, Skyline brings the same quiet precision to every movement.',
     image: SCENES.sedan,
     sections: [
@@ -49,6 +52,7 @@ const pageData: Record<string, PageData> = {
     eyebrow: 'Corporate transportation',
     title: 'Corporate travel,\ncoordinated.',
     sectionTitle: 'Business travel options',
+    heroAction: { label: 'Explore corporate options', href: '#options' },
     intro: 'Arrange airport pickups, meeting transfers and multi-city trips through one corporate travel desk.',
     image: SCENES.corporate,
     sections: [
@@ -67,6 +71,7 @@ const pageData: Record<string, PageData> = {
     eyebrow: 'Contact dispatch',
     title: 'Talk to\ndispatch.',
     sectionTitle: 'How can we help?',
+    heroAction: { label: 'Send a message', href: '#message' },
     intro: 'Tell us where you are going and when. Our dispatch team will take it from there.',
     image: SCENES.contact,
     sections: [
@@ -85,6 +90,7 @@ const pageData: Record<string, PageData> = {
     eyebrow: 'About Skyline',
     title: 'Chauffeuring the capital\nsince 2000.',
     sectionTitle: 'Our chauffeurs and dispatch team',
+    heroAction: { label: 'Meet the team', href: '#options' },
     intro: 'Our chauffeurs and dispatch team coordinate private rides across Washington, DC, Maryland and Virginia.',
     image: SCENES.about,
     sections: [
@@ -103,6 +109,7 @@ const pageData: Record<string, PageData> = {
     eyebrow: 'Service areas',
     title: 'Washington, DC\nand across the USA.',
     sectionTitle: 'Explore our service areas',
+    heroAction: { label: 'Explore service areas', href: '#options' },
     intro: 'Explore our home region or ask dispatch to coordinate travel in other US cities through our affiliate network.',
     image: SCENES.arlington,
     sections: [
@@ -122,6 +129,7 @@ const pageData: Record<string, PageData> = {
     eyebrow: 'Client portal',
     title: 'Your travel desk,\nwherever you are.',
     sectionTitle: 'Your account',
+    heroAction: { label: 'Client login', href: PORTAL.login },
     intro: 'Sign in to book a ride and manage your reservations through the Skyline client portal.',
     image: SCENES.accounts,
     primary: { label: 'Client login', href: PORTAL.login },
@@ -141,6 +149,7 @@ const pageData: Record<string, PageData> = {
     eyebrow: 'Event transportation',
     title: 'Weddings, conferences\nand private events.',
     sectionTitle: 'Choose your occasion',
+    heroAction: { label: 'Explore occasions', href: '#options' },
     intro: 'A transportation plan as considered as the celebration itself, from the first guest to the final departure.',
     image: SCENES.events,
     sections: [
@@ -179,10 +188,23 @@ export function SkylinePage({ page }: { page: keyof typeof pageData }) {
               ))}
             </h1>
             <Reveal delay={0.35}><p>{data.intro}</p></Reveal>
+            <Reveal delay={0.5}>
+              <div className="fleet-hero-quick-actions">
+                <a className="hero-quote-btn" href={data.heroAction.href}>
+                  <span className="quote-btn-sheen" aria-hidden="true" />
+                  <span className="quote-btn-text">{data.heroAction.label}</span>
+                  <ArrowUpRight size={16} className="quote-btn-icon" aria-hidden="true" />
+                </a>
+                <a className="hero-secondary-btn" href="/quote">
+                  <span>Get a Quote</span>
+                  <ArrowUpRight size={15} aria-hidden="true" />
+                </a>
+              </div>
+            </Reveal>
           </div>
         </section>
 
-        <section className="inner-content section-pad">
+        <section className="inner-content section-pad" id="options">
           <Reveal>
             <p className="eyebrow">The Skyline approach</p>
             <div className="inner-intro">
