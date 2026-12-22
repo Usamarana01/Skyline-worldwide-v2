@@ -6,12 +6,12 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Corporate Transportation Chauffeur & Black Car Service | Skyline Worldwide',
   description:
-    'Executive and government ground transportation in Washington DC, Maryland and Virginia. Traveler profiles, 24/7 dispatch, consolidated billing and discreet chauffeurs since 2000.',
+    'Executive and government ground transportation in Washington DC, Maryland and Virginia. 24/7 dispatch, corporate accounts and discreet chauffeurs since 2000.',
   alternates: { canonical: '/services/corporate-transportation' },
   openGraph: {
     title: 'Corporate Transportation | Skyline Worldwide',
     description:
-      'Executive and government ground transportation in Washington DC, Maryland and Virginia. Traveler profiles, 24/7 dispatch, consolidated billing and discreet chauffeurs since 2000.',
+      'Executive and government ground transportation in Washington DC, Maryland and Virginia. 24/7 dispatch, corporate accounts and discreet chauffeurs since 2000.',
     images: [{ url: img(ROUTE_IMAGES['/services/corporate-transportation'], 1200) }],
   },
 }
@@ -30,14 +30,14 @@ const data: DetailPageData = {
   stats: [
     { value: 'Since 2000', label: 'Serving the capital' },
     { value: '24/7', label: 'Priority dispatch' },
-    { value: '1', label: 'Consolidated invoice' },
+    { value: 'Corporate', label: 'Account billing' },
     { value: 'Nationwide', label: 'Affiliate network' },
   ],
   sections: [
     {
       image: SCENES.schedule,
-      title: 'Traveler profiles',
-      text: 'We hold your executives’ preferences, frequent addresses and special instructions on file. Each trip is prepared to their standard before the chauffeur ever pulls up.',
+      title: 'Traveler preferences',
+      text: 'Share each executive’s preferences and special instructions when you book, and dispatch passes them to the chauffeur before pickup.',
     },
     {
       image: SCENES.dispatch,
@@ -46,13 +46,13 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.quote,
-      title: 'Consolidated billing',
-      text: 'One clear monthly statement replaces a drawer of loose receipts. Allocate by traveler, department or cost center, with reporting that fits how your finance team already works.',
+      title: 'Corporate account billing',
+      text: 'Trips can be billed to your corporate account instead of a personal card. Ask dispatch about billing terms for your organization.',
     },
     {
       image: SCENES.roadshow,
       title: 'Visiting delegations',
-      text: 'When clients, board members or officials come to Washington, we coordinate arrivals, hotel transfers and meeting runs as a single program with a named point of contact.',
+      text: 'When clients, board members or officials come to Washington, we coordinate arrivals, hotel transfers and meeting runs as a single program, coordinated by 24/7 dispatch.',
     },
     {
       image: SCENES.point,
@@ -73,7 +73,7 @@ const data: DetailPageData = {
   faqs: [
     {
       q: 'Can you set up a corporate account for recurring travel?',
-      a: 'Yes. We create a dedicated account with saved traveler profiles, approved billing terms and a priority dispatch line, so your team can book in seconds and reconcile in one statement.',
+      a: 'Yes. Ask dispatch to set up a corporate account, and your team can book trips and bill them to it.',
     },
     {
       q: 'How do you handle confidentiality for sensitive travel?',
@@ -81,7 +81,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Can multiple assistants book under one account?',
-      a: 'They can. We authorize as many bookers as you need, each able to reserve against shared traveler profiles while every trip rolls up to the same consolidated invoice.',
+      a: 'They can. Tell dispatch who may book for your organization, and each of them can reserve trips on the account.',
     },
     {
       q: 'Do you support travel beyond the Washington region?',

@@ -6,7 +6,7 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Meetings & Corporate Events Transportation | Skyline Worldwide',
   description:
-    'Ground transportation for executive meetings, conferences and hosted programs in Washington DC — hotel-to-venue shuttles, attendee movement and one coordinator.',
+    'Ground transportation for executive meetings, conferences and hosted programs in Washington DC — hotel-to-venue shuttles, attendee movement and 24/7 dispatch.',
   alternates: { canonical: '/corporate/meeting-events' },
   openGraph: {
     title: 'Meetings & Events | Skyline Worldwide',
@@ -29,7 +29,7 @@ const data: DetailPageData = {
   ],
   stats: [
     { value: '24/7', label: 'Dispatch' },
-    { value: '1', label: 'Coordinator' },
+    { value: 'Custom', label: 'Program quotes' },
     { value: 'Nationwide', label: 'Affiliate network' },
     { value: 'Since 2000', label: 'Capital region' },
   ],
@@ -61,8 +61,8 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.dispatch,
-      title: 'One coordinator',
-      text: 'A single Skyline contact owns the program and works directly with your planner, backed by 24/7 dispatch that adjusts live when an agenda shifts on the day.',
+      title: 'Dispatch that adapts',
+      text: 'Skyline dispatch works with your planner and adjusts live, 24/7, when an agenda shifts on the day.',
     },
   ],
   gallery: [

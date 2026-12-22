@@ -4,14 +4,14 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Investor Roadshow Transportation & Manifests | Skyline Worldwide',
+  title: 'Investor Roadshow Transportation | Skyline Worldwide',
   description:
-    'Multi-city roadshow ground transportation with one plan, detailed manifests, tight timing between meetings and 24/7 dispatch, with an affiliate network for other US cities.',
+    'Multi-city roadshow ground transportation with one plan, tight timing between meetings and 24/7 dispatch, with an affiliate network for other US cities.',
   alternates: { canonical: '/corporate/roadshows' },
   openGraph: {
     title: 'Roadshows | Skyline Worldwide',
     description:
-      'One plan, detailed manifests and tight timing between meetings — dispatch that keeps step with your roadshow across every city on the itinerary.',
+      'One plan and tight timing between meetings — dispatch that keeps step with your roadshow across every city on the itinerary.',
     images: [{ url: img(ROUTE_IMAGES['/corporate/roadshows'], 1200) }],
   },
 }
@@ -30,19 +30,19 @@ const data: DetailPageData = {
   stats: [
     { value: 'Nationwide', label: 'Affiliate network' },
     { value: '24/7', label: 'Dispatch' },
-    { value: '1', label: 'Point of contact' },
+    { value: 'Multi-stop', label: 'Itineraries' },
     { value: 'Since 2000', label: 'Capital region' },
   ],
   sections: [
     {
       image: SCENES.washington,
       title: 'One plan, every city',
-      text: 'Your itinerary becomes a single transportation plan rather than a dozen separate bookings. One contact owns it end to end, so a change in one city does not unravel the rest.',
+      text: 'Your itinerary becomes a single transportation plan rather than a dozen separate bookings. Dispatch owns it end to end, so a change in one city does not unravel the rest.',
     },
     {
       image: SCENES.estimate,
-      title: 'Detailed manifests',
-      text: 'Every leg is captured on a clear manifest — pickup, principal, vehicle, chauffeur, timing and destination — shared with your team so everyone is reading from the same page.',
+      title: 'Clear timing for every leg',
+      text: 'Every leg is planned with its pickup, vehicle, timing and destination, and dispatch keeps your team updated as it changes.',
     },
     {
       image: SCENES.schedule,
@@ -62,7 +62,7 @@ const data: DetailPageData = {
     {
       image: SCENES.rear,
       title: 'Discreet principals',
-      text: 'Bankers, executives and their guests travel quietly. Manifests, identities and movements stay confidential, handled by professional, discreet chauffeurs.',
+      text: 'Bankers, executives and their guests travel quietly. Itineraries, identities and movements stay confidential, handled by professional, discreet chauffeurs.',
     },
   ],
   gallery: [
@@ -73,11 +73,11 @@ const data: DetailPageData = {
   faqs: [
     {
       q: 'Can you handle a roadshow across multiple cities?',
-      a: 'Yes. We coordinate the full itinerary as one program through our affiliate network, with a single Skyline contact owning the plan from the first pickup to the last.',
+      a: 'Yes. We coordinate the full itinerary as one program through our affiliate network, with Skyline dispatch owning the plan from the first pickup to the last.',
     },
     {
-      q: 'Will we get a manifest for the team?',
-      a: 'We provide a detailed manifest for every leg — pickup time, principal, vehicle, chauffeur and destination — and update it as the schedule evolves, so your team always has the current plan.',
+      q: 'Will our team get the schedule?',
+      a: 'Yes. Dispatch confirms pickup times, vehicles and destinations for every leg and updates you as the schedule changes.',
     },
     {
       q: 'What happens if a meeting runs over?',
@@ -88,8 +88,8 @@ const data: DetailPageData = {
       a: 'We request the same vehicle class from affiliates and coordinate every city through Skyline dispatch, so the program is managed as one plan.',
     },
     {
-      q: 'Is everything billed together?',
-      a: 'Yes. The entire roadshow consolidates onto one statement, so finance sees a single clear invoice rather than receipts from every city.',
+      q: 'Can the roadshow be billed to one account?',
+      a: 'Trips can be billed to your corporate account. Ask dispatch about billing terms for your roadshow.',
     },
   ],
   related: [
@@ -98,7 +98,7 @@ const data: DetailPageData = {
     { eyebrow: 'Fleet', label: 'Executive sedan', href: '/fleet/executive-sedan' },
   ],
   ctaTitle: 'Plan the whole tour\nas one program.',
-  ctaText: 'Send us the itinerary and we will return a single plan with manifests and timing.',
+  ctaText: 'Send us the itinerary and we will return a single plan with timing for every leg.',
 }
 
 export default function Page() {

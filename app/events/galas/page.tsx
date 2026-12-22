@@ -30,7 +30,7 @@ const data: DetailPageData = {
   stats: [
     { value: 'Since 2000', label: 'Capital region' },
     { value: '24/7', label: 'Dispatch' },
-    { value: '1', label: 'Point of contact' },
+    { value: 'Custom', label: 'Event quotes' },
     { value: 'Nationwide', label: 'Affiliate network' },
   ],
   sections: [
@@ -52,7 +52,7 @@ const data: DetailPageData = {
     {
       image: SCENES.dispatch,
       title: 'Guest coordination',
-      text: 'For honorees, sponsors and VIP tables, we hold a manifest of who travels when, so hosts know precisely when key guests will reach the carpet.',
+      text: 'Tell us which honorees, sponsors and VIP tables travel when, and we plan their pickups so hosts know when key guests will arrive.',
     },
     {
       image: SCENES.stretch,
@@ -81,7 +81,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Can you coordinate arrivals for specific VIPs?',
-      a: 'We keep a manifest of honorees, sponsors and VIP tables with planned arrival times, so hosts know exactly when key guests will reach the carpet and can plan the program around it.',
+      a: 'Yes. Share the VIP list and planned arrival times, and we schedule their pickups so hosts know when key guests will arrive.',
     },
     {
       q: 'What about departures at the end of the night?',

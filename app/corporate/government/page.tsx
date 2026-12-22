@@ -31,7 +31,7 @@ const data: DetailPageData = {
     { value: 'Since 2000', label: 'Serving the capital' },
     { value: '24/7', label: 'Dispatch' },
     { value: '6', label: 'Capital airports' },
-    { value: '1', label: 'Point of contact' },
+    { value: 'DC · MD · VA', label: 'Service area' },
   ],
   sections: [
     {

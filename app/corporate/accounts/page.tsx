@@ -4,14 +4,14 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Corporate Accounts & Traveler Profiles | Skyline Worldwide',
+  title: 'Corporate Accounts | Skyline Worldwide',
   description:
-    'Open a corporate chauffeur account in Washington DC, Maryland and Virginia: saved traveler profiles, consolidated billing and a dedicated contact.',
+    'Open a corporate chauffeur account in Washington DC, Maryland and Virginia: authorized bookers, account billing and 24/7 dispatch.',
   alternates: { canonical: '/corporate/accounts' },
   openGraph: {
     title: 'Corporate Accounts | Skyline Worldwide',
     description:
-      'Saved traveler profiles, consolidated billing and a dedicated account contact for organizations across the capital region.',
+      'Authorized bookers, account billing and 24/7 dispatch for organizations across the capital region.',
     images: [{ url: img(ROUTE_IMAGES['/corporate/accounts'], 1200) }],
   },
 }
@@ -20,7 +20,7 @@ const data: DetailPageData = {
   eyebrow: 'Corporate accounts',
   title: 'One account,\nthe whole company moving.',
   intro:
-    'A single corporate account that holds your travelers, your preferences and your billing in one place — so booking takes seconds and reconciliation takes minutes.',
+    'A corporate account lets your team book chauffeured trips across the capital region and bill them to the company.',
   heroImage: ROUTE_IMAGES['/corporate/accounts'],
   breadcrumbs: [
     { label: 'Home', href: '/' },
@@ -29,25 +29,20 @@ const data: DetailPageData = {
   ],
   stats: [
     { value: 'Since 2000', label: 'Capital region' },
-    { value: '1', label: 'Monthly statement' },
+    { value: 'Account', label: 'Billing' },
     { value: '24/7', label: 'Dispatch' },
-    { value: '1', label: 'Point of contact' },
+    { value: 'DC · MD · VA', label: 'Service area' },
   ],
   sections: [
     {
       image: SCENES.executive,
       title: 'Guided onboarding',
-      text: 'We set up your account in one short conversation — travelers, approved bookers, billing terms and reporting needs — in one short conversation with dispatch.',
-    },
-    {
-      image: SCENES.schedule,
-      title: 'Traveler profiles',
-      text: 'Each executive’s preferences, frequent addresses, vehicle choice and special instructions live on file. Every trip is prepared to their standard before a chauffeur is ever assigned.',
+      text: 'We set up your account in one short conversation — travelers, approved bookers and billing terms — in one short conversation with dispatch.',
     },
     {
       image: SCENES.rear,
-      title: 'Saved preferences',
-      text: 'Temperature, route, newspaper, car seat, quiet cabin — whatever matters to a traveler is remembered, so the experience is identical whether they book or an assistant books for them.',
+      title: 'Traveler preferences',
+      text: 'Note what matters to each traveler — vehicle class, a quiet cabin, a child seat — when you book, and dispatch passes it to the chauffeur.',
     },
     {
       image: SCENES.privacy,
@@ -56,13 +51,13 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.estimate,
-      title: 'One monthly statement',
-      text: 'A drawer of loose receipts becomes a single clear invoice. Allocate by traveler, department or cost center.',
+      title: 'Account billing',
+      text: 'Trips can be billed to your corporate account instead of a personal card. Ask dispatch about billing terms.',
     },
     {
       image: SCENES.dispatch,
-      title: 'A dedicated contact',
-      text: 'You reach a named account contact who knows your travelers and your schedule — not a queue. Changes, exceptions and new travelers are handled by someone who already has context.',
+      title: 'Human dispatch, 24/7',
+      text: 'Your team reaches a real dispatcher at any hour for changes, exceptions and new travelers.',
     },
   ],
   gallery: [
@@ -77,11 +72,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Can several assistants book under one account?',
-      a: 'Yes. We authorize as many bookers as you need, each able to reserve against shared traveler profiles, while every trip rolls up to the same consolidated monthly statement.',
-    },
-    {
-      q: 'What reporting can finance receive?',
-      a: 'Statements can be broken out by traveler, department or cost center, with trip-level detail suitable for expense systems, internal allocation and audit.',
+      a: 'Yes. Tell us who may book for your organization, and each of them can reserve trips on the account.',
     },
   ],
   related: [

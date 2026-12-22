@@ -466,14 +466,14 @@ export default function TermsPage() {
               <h3>Vehicle &amp; Chauffeur Standards</h3>
               <ul>
                 <li><strong>Vehicles:</strong> Must be late-model, thoroughly cleaned, properly fueled, and meticulously maintained before each assignment.</li>
-                <li><strong>Chauffeur Licensing:</strong> Must possess a valid commercial driver&apos;s license and all required local and state permits.</li>
+                <li><strong>Chauffeur Licensing:</strong> Must possess a valid driver&apos;s license and all required local permits.</li>
                 <li><strong>Experience:</strong> Must have a minimum of three (3) years of professional chauffeuring experience.</li>
                 <li><strong>Local Geography:</strong> Must possess comprehensive knowledge of the local service area to ensure timely and efficient routing.</li>
               </ul>
 
               <h3>Professional Appearance &amp; Conduct</h3>
               <ul>
-                <li>Chauffeurs must wear professional, business-appropriate attire (dark executive suit, pressed shirt, and tie).</li>
+                <li>Chauffeurs must wear professional, business-appropriate attire.</li>
                 <li>Must maintain a clean, well-groomed appearance at all times.</li>
                 <li>Must speak clear and fluent English and demonstrate courteous, professional conduct.</li>
               </ul>

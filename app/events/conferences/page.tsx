@@ -6,12 +6,12 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Conference & Attendee Shuttle Transportation | Skyline Worldwide',
   description:
-    'Conference transportation in Washington DC: attendee shuttles, batched airport arrivals, venue loops and motor coaches or vans managed by one coordinator.',
+    'Conference transportation in Washington DC: attendee shuttles, batched airport arrivals, venue loops and motor coaches or vans with 24/7 dispatch.',
   alternates: { canonical: '/events/conferences' },
   openGraph: {
     title: 'Conference Transportation | Skyline Worldwide',
     description:
-      'Attendee shuttles, batched airport arrivals and venue loops on motor coaches and vans — one coordinator for the entire conference.',
+      'Attendee shuttles, batched airport arrivals and venue loops on motor coaches and vans, with 24/7 dispatch.',
     images: [{ url: img(ROUTE_IMAGES['/events/conferences'], 1200) }],
   },
 }
@@ -20,7 +20,7 @@ const data: DetailPageData = {
   eyebrow: 'Conferences',
   title: 'Hundreds of attendees,\none moving plan.',
   intro:
-    'Conference transportation that moves your attendees from the airport to the hotel to the venue and back on a reliable cadence — scaled to the room and run by a single coordinator.',
+    'Conference transportation that moves your attendees from the airport to the hotel to the venue and back on a reliable cadence — scaled to the room and run by our 24/7 dispatch team.',
   heroImage: ROUTE_IMAGES['/events/conferences'],
   breadcrumbs: [
     { label: 'Home', href: '/' },
@@ -29,7 +29,7 @@ const data: DetailPageData = {
   ],
   stats: [
     { value: '24/7', label: 'Dispatch' },
-    { value: '1', label: 'Coordinator' },
+    { value: 'Custom', label: 'Conference quotes' },
     { value: '6', label: 'Capital airports' },
     { value: 'Nationwide', label: 'Affiliate network' },
   ],
@@ -56,8 +56,8 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.dispatch,
-      title: 'One coordinator',
-      text: 'A single Skyline contact owns the entire conference and works directly with your planner, backed by 24/7 dispatch that reflows shuttles live when a session runs long.',
+      title: 'Dispatch that adapts',
+      text: 'Skyline dispatch works with your planner and reflows shuttles live, 24/7, when a session runs long.',
     },
     {
       image: SCENES.cabin,
@@ -84,12 +84,12 @@ const data: DetailPageData = {
       a: 'From small VIP and speaker groups in vans to several hundred attendees on motor coaches, we scale the vehicle mix and frequency to the size and shape of your program.',
     },
     {
-      q: 'Is there a single contact for the event?',
-      a: 'Yes. One coordinator owns the whole conference, builds the shuttle schedule with your planner and is backed by 24/7 dispatch that adjusts in real time as the agenda moves.',
+      q: 'Who do we contact during the event?',
+      a: 'Skyline dispatch, 24/7. Dispatch builds the shuttle schedule with your planner and adjusts it as the agenda moves.',
     },
     {
       q: 'How is conference transportation billed?',
-      a: 'Everything consolidates onto one statement, broken out however your team needs for the event budget and reconciliation.',
+      a: 'Ask dispatch to include billing terms in your conference quote.',
     },
   ],
   related: [
