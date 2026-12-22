@@ -28,6 +28,13 @@ type PageData = {
 
 const cities = PRIMARY_NAV.find(item => item.href === '/locations')!.children
 
+// Towns the old site had their own pages for. They are served from the nearby city pages,
+// so they are listed here to show the full coverage area.
+const moreTowns = {
+  Virginia: ['Fairfax', 'Falls Church', 'Vienna', 'Great Falls', 'Oakton', 'Herndon', 'Sterling', 'Dulles', 'Chantilly', 'Ashburn', 'Leesburg', 'Burke', 'Woodbridge'],
+  Maryland: ['Potomac', 'Gaithersburg', 'Olney', 'Laurel', 'Columbia', 'Ellicott City', 'Bowie', 'Annapolis'],
+}
+
 const pageData: Record<string, PageData> = {
   services: {
     eyebrow: 'Our services',
@@ -232,11 +239,46 @@ export function SkylinePage({ page }: { page: keyof typeof pageData }) {
             ))}
           </Stagger>
           {page === 'locations' && (
-            <nav className="city-directory" aria-label="All city pages">
-              {cities.map(([name, slug]) => <a key={slug} href={slug}>{name}</a>)}
-            </nav>
+            <>
+              <nav className="city-directory" aria-label="All city pages">
+                {cities.map(([name, slug]) => <a key={slug} href={slug}>{name}</a>)}
+              </nav>
+              <Reveal>
+                <div className="coverage-more">
+                  <h3>Also serving across Virginia and Maryland</h3>
+                  {Object.entries(moreTowns).map(([state, towns]) => (
+                    <p key={state}><strong>{state}:</strong> {towns.join(' · ')}</p>
+                  ))}
+                </div>
+              </Reveal>
+            </>
           )}
         </section>
+
+        {page === 'locations' && (
+          <section className="nationwide-section section-pad" id="nationwide">
+            <Reveal>
+              <p className="eyebrow">Beyond the capital</p>
+              <div className="inner-intro">
+                <h2>Chauffeured service <em>across the US.</em></h2>
+                <a href="/quote" className="outline-button">
+                  Plan a trip outside DC <ArrowUpRight size={16} />
+                </a>
+              </div>
+              <div className="nationwide-copy">
+                <p>
+                  Washington DC, Northern Virginia and Maryland are home, but our clients travel everywhere. Through our
+                  nationwide and global affiliate network, Skyline arranges chauffeured transportation in other US cities and abroad:
+                  airport transfers, hourly service, corporate roadshows and group travel.
+                </p>
+                <p>
+                  Send dispatch your cities, stops and travel dates and we will confirm availability and pricing. Long-distance and
+                  out-of-state trips from the DC area are available too. Dispatch answers 24/7.
+                </p>
+              </div>
+            </Reveal>
+          </section>
+        )}
 
         {page === 'contact' && (
           <section className="reservation-section section-pad contact-form-section" id="message">

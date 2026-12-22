@@ -4577,3 +4577,12 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
 
 /* Hero buttons that jump to a section on the same page */
 #options, #message { scroll-margin-top: 80px; }
+
+/* Locations page: extra towns and nationwide coverage */
+.coverage-more { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--border-beige); max-width: 960px; }
+.coverage-more h3 { color: var(--text-beige-primary); font-family: inherit; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 14px; }
+.coverage-more p { margin: 0 0 8px; line-height: 1.7; color: var(--text-beige-secondary); }
+.coverage-more strong { color: var(--text-beige-primary); font-weight: 600; }
+.nationwide-section { background: var(--bg-beige-warm); }
+.nationwide-copy { max-width: 760px; margin-top: 28px; }
+.nationwide-copy p { margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: var(--text-beige-secondary); }

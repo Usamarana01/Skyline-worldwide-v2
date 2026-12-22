@@ -1,3 +1,5 @@
+import { OLD_SITE_REDIRECTS } from './lib/old-site-redirects.mjs'
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   typescript: {
@@ -5,6 +7,13 @@ const nextConfig = {
   },
   images: {
     unoptimized: true,
+  },
+  async redirects() {
+    return Object.entries(OLD_SITE_REDIRECTS).map(([source, destination]) => ({
+      source,
+      destination,
+      permanent: true,
+    }))
   },
   async headers() {
     return [
