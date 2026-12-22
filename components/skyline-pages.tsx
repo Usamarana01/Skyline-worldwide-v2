@@ -4,6 +4,7 @@ import { SCENES, ROUTE_IMAGES } from '@/lib/scenes'
 import { ArrowUpRight } from 'lucide-react'
 import { SiteFooter, SiteHeader } from '@/components/detail-page'
 import { PRIMARY_NAV, img } from '@/lib/site'
+import { ContactForm } from '@/components/contact-form'
 import { Reveal, Stagger, StaggerItem, WordReveal, useHeroParallax } from '@/components/motion'
 
 
@@ -209,6 +210,16 @@ export function SkylinePage({ page }: { page: keyof typeof pageData }) {
             </nav>
           )}
         </section>
+
+        {page === 'contact' && (
+          <section className="reservation-section section-pad contact-form-section" id="message">
+            <Reveal>
+              <p className="eyebrow">Send a message</p>
+              <h2 className="contact-form-title">Write to dispatch.</h2>
+            </Reveal>
+            <ContactForm />
+          </section>
+        )}
 
         {data.related && data.related.length > 0 && (
           <section className="related-section section-pad">

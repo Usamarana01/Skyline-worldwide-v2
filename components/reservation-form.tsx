@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react'
 import { ArrowUpRight, Check, Phone, ShieldCheck } from 'lucide-react'
 import { BUSINESS } from '@/lib/site'
 import { Reveal } from '@/components/motion'
+import { FormTrap } from '@/components/form-trap'
 
 import { FLEET_VEHICLES } from '@/lib/fleet'
 
@@ -48,7 +49,9 @@ export function ReservationForm() {
   const [form, setForm] = useState<Form>(EMPTY)
   const [status, setStatus] = useState<'idle' | 'sending' | 'done' | 'error'>('idle')
   const [reference, setReference] = useState('')
+  const [emailed, setEmailed] = useState(false)
   const [error, setError] = useState('')
+  const [trap, setTrap] = useState('')
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search)
@@ -88,7 +91,7 @@ export function ReservationForm() {
       const res = await fetch('/api/reservation', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ tripType: trip, ...form, flight: isAirport ? form.flight : '' }),
+        body: JSON.stringify({ tripType: trip, ...form, flight: isAirport ? form.flight : '', website: trap }),
       })
       const json = await res.json()
       if (!res.ok || !json.ok) {
@@ -97,6 +100,7 @@ export function ReservationForm() {
         return
       }
       setReference(json.reference)
+      setEmailed(Boolean(json.confirmationSent))
       setStatus('done')
       requestAnimationFrame(() => document.querySelector('.confirmation')?.scrollIntoView({ block: 'center' }))
     } catch {
@@ -116,7 +120,7 @@ export function ReservationForm() {
           Your request is <em>in.</em>
         </h2>
         <p className="confirmation-copy">
-          Thank you, {form.name.split(' ')[0] || 'there'}. Dispatch will review your itinerary and respond with a quote. This is not a confirmed ride. Keep your reference for any questions.
+          Thank you, {form.name.split(' ')[0] || 'there'}. Dispatch will review your itinerary and respond with a quote.{emailed && <> A copy of your request is on its way to {form.email}.</>} This is not a confirmed ride. Keep your reference for any questions.
         </p>
         <div className="confirmation-ref">
           <span>Reference</span>
@@ -140,6 +144,7 @@ export function ReservationForm() {
   return (
     <div className="reservation-layout">
       <form className="reservation-form" onSubmit={submit}>
+        <FormTrap value={trap} onChange={setTrap} />
         <div className="reservation-grid">
           <label className="field field-full">
             <span>Trip type</span>
@@ -239,7 +244,7 @@ export function ReservationForm() {
         <p className="eyebrow">What happens next</p>
         <ul>
           <li>
-            <Check size={15} /> A real dispatcher reviews your request — no automated confirmation.
+            <Check size={15} /> A real dispatcher reviews your request. Nothing is booked automatically.
           </li>
           <li>
             <Check size={15} /> Dispatch checks vehicle availability and sends you a custom quote.
