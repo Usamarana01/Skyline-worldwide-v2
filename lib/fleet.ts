@@ -137,7 +137,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
   },
 
   // ------------------------------------------------------------------------
-  // CATEGORY 04: SPRINTERS, COACHES & SHUTTLES (4)
+  // CATEGORY 04: SPRINTERS, COACHES & SHUTTLES (5)
   // ------------------------------------------------------------------------
   {
     id: 'mercedes-sprinter-van',
@@ -146,6 +146,17 @@ export const FLEET_VEHICLES: Vehicle[] = [
     name: 'Passenger Van',
     image: '/fleet/van.webp',
     description: 'For a team arriving on the same flight. Include arrival times and checked bags so dispatch can plan a shared pickup.',
+    detailHref: '/fleet/executive-sprinter',
+    passengers: 14,
+    bags: 14,
+  },
+  {
+    id: 'sprinter-limousine',
+    categoryId: 'sprinter',
+    categoryLabel: 'Sprinter Limousine',
+    name: 'Sprinter Limousine',
+    image: '/fleet/sprinter-limo.webp',
+    description: 'For a group night out, wedding party or celebration that wants limousine seating, custom lighting and a TV with surround sound in one van.',
     detailHref: '/fleet/executive-sprinter',
     passengers: 14,
     bags: 14,

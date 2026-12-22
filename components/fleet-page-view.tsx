@@ -61,7 +61,7 @@ export const FLEET_CATEGORIES = [
     id: 'sprinter' as const,
     num: '04',
     title: 'Vans & buses',
-    count: 4,
+    count: 5,
     description:
       'Compare vans, minibuses, shuttles and charter coaches for your itinerary.',
     image: SCENES.motorcoach,
