@@ -4587,41 +4587,53 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
 .nationwide-copy { max-width: 760px; margin-top: 28px; }
 .nationwide-copy p { margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: var(--text-beige-secondary); }
 
-/* Phones and small tablets: the hero photo sits behind the text as a faded
-   background, so the headline comes first instead of below the picture. */
+/* Phones and small tablets: the hero photo fills the top half of the screen
+   as a faded background, and the headline sits on top of it. Anything that
+   does not fit (stats, feature icons) continues below on the dark background. */
 @media (max-width: 900px) {
   .site-shell .hero,
   .inner-hero.inner-hero,
   .inner-hero.inner-hero.has-stats,
   .inner-hero.inner-hero.legal-hero {
-    min-height: 100svh;
-    padding: calc(var(--nav-height, 70px) + 36px) 6vw 48px;
-    justify-content: center;
+    --hero-photo: max(50svh, 340px);
+    min-height: var(--hero-photo);
+    padding: calc(var(--nav-height, 70px) + 26px) 6vw 36px;
+    justify-content: flex-start;
   }
-  .site-shell .hero { padding-bottom: 84px; }
+  .site-shell .hero { padding-bottom: 72px; }
   .hero .hero-image,
   .inner-hero.inner-hero :is(.inner-hero-image, .inner-hero-scrim) {
-    inset: 0;
+    inset: 0 0 auto;
     top: 0;
     width: 100%;
-    height: 100%;
+    height: var(--hero-photo);
   }
   .hero .hero-image,
   .inner-hero.inner-hero .inner-hero-image {
     aspect-ratio: auto;
     background-size: cover;
-    background-position: 70% center;
+    background-position: 70% 40%;
     mask-image: none;
-    opacity: .35;
+    opacity: .5;
   }
   .hero .hero-scrim,
   .inner-hero.inner-hero .inner-hero-scrim {
     display: block;
-    background: linear-gradient(180deg, #090b0d 0%, #090b0d66 22%, #090b0d40 55%, #090b0d 100%);
+    background: linear-gradient(180deg, #090b0d 0%, #090b0d40 30%, #090b0d59 62%, #090b0d 100%);
+  }
+  .inner-hero.inner-hero .breadcrumbs { margin: 0 0 14px; }
+  .inner-hero.inner-hero .inner-hero-content h1 { font-size: clamp(32px, 8.6vw, 52px); margin-bottom: 12px; }
+  .inner-hero.inner-hero .inner-hero-content > div > p:not(.eyebrow) { font-size: 14.5px; line-height: 1.55; }
+  .inner-hero.inner-hero .fleet-hero-quick-actions { flex-wrap: nowrap; gap: 10px; margin-top: 18px; }
+  .inner-hero.inner-hero .fleet-hero-quick-actions :is(a, button) {
+    flex: 1 1 auto; min-width: 0; letter-spacing: .08em; justify-content: center;
+    padding: 14px 10px; font-size: clamp(9px, 2.6vw, 11px); gap: 6px; white-space: nowrap;
   }
   .quote-intro {
-    padding: 112px 7vw 38px;
-    background: linear-gradient(180deg, #090b0d 0%, #090b0db3 25%, #090b0d99 60%, #090b0d 100%),
-      url('/heroes/estimate.webp') center / cover no-repeat #090b0d;
+    min-height: max(50svh, 340px);
+    padding: 104px 7vw 32px;
+    background: linear-gradient(180deg, #090b0d 0%, #090b0d80 30%, #090b0d8c 62%, #090b0d 100%) center top / 100% max(50svh, 340px) no-repeat,
+      url('/heroes/estimate.webp') center top / cover no-repeat #090b0d;
+    background-size: 100% max(50svh, 340px), auto max(50svh, 340px);
   }
 }
