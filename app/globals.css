@@ -4586,3 +4586,54 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
 .nationwide-section { background: var(--bg-beige-warm); }
 .nationwide-copy { max-width: 760px; margin-top: 28px; }
 .nationwide-copy p { margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: var(--text-beige-secondary); }
+
+/* Phones and small tablets: a full-strength photo fills the top of the first
+   screen, and the text sits in the lower half on a dark fade over its bottom. */
+@media (max-width: 900px) {
+  .site-shell .hero,
+  .inner-hero.inner-hero,
+  .inner-hero.inner-hero.has-stats,
+  .inner-hero.inner-hero.legal-hero {
+    --hero-photo: 68svh;
+    min-height: 100svh;
+    padding: 96px 6vw 104px; /* clears the WhatsApp button */
+    justify-content: flex-end;
+  }
+  .site-shell .hero { padding-bottom: 78px; }
+  .hero .hero-image,
+  .inner-hero.inner-hero .inner-hero-image {
+    inset: 0 0 auto;
+    top: 0;
+    width: 100%;
+    height: var(--hero-photo);
+    aspect-ratio: auto;
+    background-size: cover;
+    background-position: 64% 50%;
+    mask-image: none;
+    opacity: 1;
+  }
+  .hero .hero-scrim,
+  .inner-hero.inner-hero .inner-hero-scrim {
+    display: block;
+    inset: 0;
+    height: auto;
+    background: linear-gradient(180deg, #090b0d 0, #090b0d00 16%, #090b0d00 32%, #090b0dd9 55%, #090b0d 68%);
+  }
+  .inner-hero.inner-hero .breadcrumbs { margin: 0 0 14px; }
+  .inner-hero.inner-hero .inner-hero-content h1 { font-size: clamp(32px, 8.6vw, 52px); margin-bottom: 12px; }
+  .inner-hero.inner-hero .inner-hero-content > div > p:not(.eyebrow) { font-size: 14.5px; line-height: 1.55; }
+  .inner-hero.inner-hero .fleet-hero-quick-actions { flex-wrap: nowrap; gap: 10px; margin-top: 18px; }
+  .inner-hero.inner-hero .fleet-hero-quick-actions :is(a, button) {
+    flex: 1 1 auto; min-width: 0; letter-spacing: .08em; justify-content: center;
+    padding: 14px 10px; font-size: clamp(9px, 2.6vw, 11px); gap: 6px; white-space: nowrap;
+  }
+  .quote-intro {
+    min-height: 80svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 96px 7vw 32px;
+    background: linear-gradient(180deg, #090b0d 0, #090b0d00 16%, #090b0d00 30%, #090b0dd9 50%, #090b0d 62%),
+      url('/heroes/estimate.webp') center top / auto 55svh no-repeat #090b0d;
+  }
+}
