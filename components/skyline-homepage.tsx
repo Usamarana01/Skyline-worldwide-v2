@@ -3,7 +3,7 @@
 
 import { GroupReviews } from '@/components/group-reviews'
 import { SCENES } from '@/lib/scenes'
-import { FLEET_VEHICLES } from '@/lib/fleet'
+import { FLEET_VEHICLES, bagLabel, passengerLabel } from '@/lib/fleet'
 import { useState } from 'react'
 import {
   ArrowDownRight,
@@ -388,12 +388,16 @@ export function SkylineHomepage() {
                     <h3>{item.name}</h3>
                     <p className="fleet-detail-text">{item.description}</p>
                     <div className="fleet-meta">
-                      <span>
-                        <UsersRound size={14} /> Passengers · Ask dispatch
-                      </span>
-                      <span>
-                        <Luggage size={14} /> Luggage · Ask dispatch
-                      </span>
+                      {passengerLabel(item) && (
+                        <span>
+                          <UsersRound size={14} /> {passengerLabel(item)}
+                        </span>
+                      )}
+                      {bagLabel(item) && (
+                        <span>
+                          <Luggage size={14} /> {bagLabel(item)}
+                        </span>
+                      )}
                     </div>
                     <div className="fleet-actions">
                       <a href={`/quote?vehicle=${encodeURIComponent(item.name)}`} className="fleet-reserve-link">

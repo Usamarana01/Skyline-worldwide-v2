@@ -27,7 +27,7 @@ import { Reveal, Stagger, StaggerItem, WordReveal, useHeroParallax } from '@/com
 // ==========================================================================
 // Shared vehicle catalog
 // ==========================================================================
-import { FLEET_VEHICLES } from '@/lib/fleet'
+import { FLEET_VEHICLES, bagLabel, passengerLabel } from '@/lib/fleet'
 
 export const FLEET_CATEGORIES = [
   {
@@ -43,7 +43,7 @@ export const FLEET_CATEGORIES = [
     id: 'suv' as const,
     num: '02',
     title: 'Luxury SUV',
-    count: 4,
+    count: 3,
     description:
       'Additional space for passengers and luggage, without giving up the calm, composed experience Skyline is known for.',
     image: SCENES.suv,
@@ -325,12 +325,16 @@ export function FleetPageView() {
 
 
                       <div className="fleet-meta">
-                        <span title="Passenger Capacity">
-                          <UsersRound size={15} /> Passengers · Ask dispatch
-                        </span>
-                        <span title="Luggage Capacity">
-                          <Luggage size={15} /> Luggage · Ask dispatch
-                        </span>
+                        {passengerLabel(car) && (
+                          <span title="Passenger Capacity">
+                            <UsersRound size={15} /> {passengerLabel(car)}
+                          </span>
+                        )}
+                        {bagLabel(car) && (
+                          <span title="Luggage Capacity">
+                            <Luggage size={15} /> {bagLabel(car)}
+                          </span>
+                        )}
                       </div>
 
                       <div className="fleet-actions">
