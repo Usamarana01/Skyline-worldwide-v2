@@ -505,7 +505,7 @@ export function SkylineHomepage() {
             © {BUSINESS.since}–2026 {BUSINESS.name}
           </span>
           <span>
-            <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a>
+            <a href="/blog">Blog</a> · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a>
           </span>
         </div>
       </footer>
