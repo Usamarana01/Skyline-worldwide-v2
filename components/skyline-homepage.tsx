@@ -21,6 +21,7 @@ import {
 } from 'lucide-react'
 import { BUSINESS, PORTAL, img } from '@/lib/site'
 import { SiteHeader } from '@/components/detail-page'
+import { BrandLogo } from '@/components/brand-logo'
 import {
   Reveal,
   Stagger,
@@ -452,9 +453,8 @@ export function SkylineHomepage() {
       <footer className="footer section-pad">
         <div className="footer-top">
           <div>
-            <a className="wordmark footer-mark" href="#top">
-              <span>SKYLINE</span>
-              <small>WORLDWIDE</small>
+            <a className="wordmark footer-mark" href="#top" aria-label={`${BUSINESS.name} home`}>
+              <BrandLogo tone="dark" />
             </a>
             <p className="footer-address">
               Discreet ground transportation

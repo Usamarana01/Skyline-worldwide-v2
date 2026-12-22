@@ -1,7 +1,7 @@
 'use client'
 
 import { PageMenu } from '@/components/page-menu'
-
+import { BrandLogo } from '@/components/brand-logo'
 import { useState } from 'react'
 import { ArrowUpRight, ChevronRight, Menu, Minus, Phone, Plus, UserRound, X } from 'lucide-react'
 import { ROUTE_IMAGES } from '@/lib/scenes'
@@ -42,8 +42,7 @@ export function SiteHeader() {
     <>
       <header className={`site-header nav-theme-${theme}${scrolled ? ' scrolled' : ''}`}>
         <a className="wordmark" href="/" aria-label={`${BUSINESS.name} home`}>
-          <span>SKYLINE</span>
-          <small>WORLDWIDE</small>
+          <BrandLogo tone="auto" />
         </a>
         <nav className="desktop-nav" aria-label="Primary navigation">
           <PageMenu />
@@ -93,9 +92,8 @@ export function SiteFooter() {
     <footer className="footer section-pad">
       <div className="footer-top">
         <div>
-          <a className="wordmark footer-mark" href="/">
-            <span>SKYLINE</span>
-            <small>WORLDWIDE</small>
+          <a className="wordmark footer-mark" href="/" aria-label={`${BUSINESS.name} home`}>
+            <BrandLogo tone="dark" />
           </a>
           <p className="footer-address">
             Discreet ground transportation
