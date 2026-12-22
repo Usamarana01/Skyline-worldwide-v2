@@ -55,7 +55,7 @@ export function SiteHeader() {
             <Phone size={14} /> {BUSINESS.phonePrimary}
           </a>
           <a className="nav-button nav-button-outline" href={PORTAL.newReservation}>
-            Reservation
+            Reserve
           </a>
           <a className="nav-button" href="/quote">
             Get a Quote
