@@ -88,7 +88,7 @@ export default function PrivacyPage() {
               <p className="legal-lead">
                 {BUSINESS.name} has served the capital region since {BUSINESS.since}. This summary
                 explains what we collect when you book chauffeured travel, how we use it, and our
-                strict confidentiality protocols. Last updated November 2026.
+                commitment to confidentiality. Last updated November 2026.
               </p>
             </Reveal>
           </div>
@@ -125,7 +125,6 @@ export default function PrivacyPage() {
               “Discretion is not an optional feature of executive transportation. It is the
               absolute foundation.”
             </blockquote>
-            <p>Skyline Worldwide Code of Professional Conduct</p>
           </Reveal>
         </section>
 

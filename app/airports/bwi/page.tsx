@@ -55,7 +55,7 @@ const data: DetailPageData = {
       image: SCENES.greeting,
       title: 'Meet-and-Greet in Baggage Claim',
       text:
-        'Your suited chauffeur waits on the baggage-claim level of your concourse with an executive nameboard. BWI’s lower level keeps arrivals close together, so you are greeted immediately as you reach the carousels with luggage assistance directly to your staged vehicle.',
+        'Your chauffeur can wait on the baggage-claim level with a name sign, meet you at the carousel and help with your luggage to the vehicle.',
     },
     {
       image: SCENES.baltimore,
@@ -82,7 +82,7 @@ const data: DetailPageData = {
     },
     {
       q: 'What happens if my BWI flight is delayed or arrives early?',
-      a: 'Skyline Worldwide monitors all commercial and charter flights in real time. If your flight is delayed or arrives early, your chauffeur’s dispatch schedule automatically adjusts to your actual wheels-down time.',
+      a: 'We track your flight in real time and adjust the pickup to your actual arrival time. Waiting charges may apply.',
     },
     {
       q: 'What vehicle options are available for BWI airport transfers?',
@@ -96,7 +96,7 @@ const data: DetailPageData = {
   related: [
     { label: 'Reagan National · DCA', href: '/airports/dca', eyebrow: 'Regional Hub' },
     { label: 'Washington Dulles · IAD', href: '/airports/iad', eyebrow: 'Regional Hub' },
-    { label: 'Martin State Airport · MTN', href: '/airports/mtn', eyebrow: 'Private Aviation FBO' },
+    { label: 'Martin State Airport · MTN', href: '/airports/mtn', eyebrow: 'Private Aviation' },
     { label: 'All 6 Airport Hubs', href: '/airports', eyebrow: 'Directory' },
   ],
   ctaTitle: 'Plan your BWI\ntransfer.',

@@ -49,7 +49,7 @@ const pageData: Record<string, PageData> = {
     sections: [
       { title: 'Corporate accounts', text: 'One clear statement, traveler profiles, approvals and reporting that fits the way your organization works.', href: '/corporate/accounts', image: SCENES.accounts },
       { title: 'Roadshows', text: 'One itinerary, many cities and a transportation plan that stays in step with the program.', href: '/corporate/roadshows', image: SCENES.roadshow },
-      { title: 'Government & delegations', text: 'Protocol-aware, discreet service for officials, agencies and visiting delegations.', href: '/corporate/government', image: SCENES.government },
+      { title: 'Government & delegations', text: 'Discreet service for officials, agencies and visiting delegations.', href: '/corporate/government', image: SCENES.government },
       { title: 'Meetings & events', text: 'Executive meetings, conferences and hosted programs, coordinated by people who know the account.', href: '/corporate/meeting-events', image: SCENES.meeting },
     ],
     related: [
@@ -85,7 +85,7 @@ const pageData: Record<string, PageData> = {
     sections: [
       { title: 'Built in the capital', text: 'We know the roads, the hotels, the venues and the rhythm of Washington, Maryland and Virginia.', image: SCENES.washington },
       { title: 'Human dispatch, always', text: 'Technology helps us move quickly. Experienced people make the right calls when plans change.', image: SCENES.contact },
-      { title: 'A wider network', text: 'When your itinerary takes you beyond the region, our vetted affiliate network extends the same standards to more than 500 cities.', image: SCENES.arrivals },
+      { title: 'A wider network', text: 'When your itinerary takes you beyond the region, our affiliate network can arrange chauffeured service in other US cities.', image: SCENES.arrivals },
       { title: 'Ready when you are', text: 'Day or night, a real person is available to help with the next move.', image: SCENES.hourly },
     ],
     related: [

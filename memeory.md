@@ -67,10 +67,10 @@ Each URL links to its Next.js App Router entry file. All routes use explicit fol
 | [`/airports/airport-meet-and-greet`](app/airports/airport-meet-and-greet/page.tsx) | 01 · We track your flight · 02 · Your chauffeur parks and waits · 03 · Greeted by name · 04 · Luggage assistance · 05 · Escorted to the vehicle · 06 · The drive to your door | 6 |
 | [`/airports/bwi`](app/airports/bwi/page.tsx) | Plan your BWI pickup · Choose the right vehicle · Departure timing · Meet-and-Greet in Baggage Claim · Connecting Baltimore, Bethesda, Silver Spring & DC · Custom quotes | 4 |
 | [`/airports/dca`](app/airports/dca/page.tsx) | Plan your DCA pickup · Choose the right vehicle · Departure timing · Curbside & Terminal Baggage Claim Greeting · Serving the Entire Capital Corridor · Custom quotes | 4 |
-| [`/airports/iad`](app/airports/iad/page.tsx) | Plan your IAD pickup · Choose the right vehicle · Departure timing · Main Terminal & Baggage Level Meet · Signature Flight Support & Jet Aviation FBOs · Direct Toll Road Transit to DC & Northern Virginia | 4 |
-| [`/airports/mtn`](app/airports/mtn/page.tsx) | Plan your MTN pickup · Choose the right vehicle · Departure timing · Direct FBO & Tarmac Plane-Side Escorts · Fast Highway Access to Baltimore & Annapolis · Discreet Private Aviation Protocols | 4 |
-| [`/airports/orf`](app/airports/orf/page.tsx) | Plan your ORF pickup · Choose the right vehicle · Departure timing · Arrival Protocol at Norfolk International · Connecting Virginia Beach & Maritime Commands · Custom quotes | 4 |
-| [`/airports/ric`](app/airports/ric/page.tsx) | Plan your RIC pickup · Choose the right vehicle · Departure timing · Richmond Terminal & FBO Meet Services · Intercity Route Between Richmond & Washington DC · Corporate Billing & Transparent Quotes | 4 |
+| [`/airports/iad`](app/airports/iad/page.tsx) | Plan your IAD pickup · Choose the right vehicle · Departure timing · Main Terminal & Baggage Level Meet · Private flights · Direct Toll Road Transit to DC & Northern Virginia | 4 |
+| [`/airports/mtn`](app/airports/mtn/page.tsx) | Plan your MTN pickup · Choose the right vehicle · Departure timing · Meeting point · Fast Highway Access to Baltimore & Annapolis · Discreet service | 4 |
+| [`/airports/orf`](app/airports/orf/page.tsx) | Plan your ORF pickup · Choose the right vehicle · Departure timing · Arrival Protocol at Norfolk International · Connecting Virginia Beach & Hampton Roads · Custom quotes | 3 |
+| [`/airports/ric`](app/airports/ric/page.tsx) | Plan your RIC pickup · Choose the right vehicle · Departure timing · Richmond Terminal Meet Services · Intercity Route Between Richmond & Washington DC · Custom quotes | 4 |
 
 ### Locations subpages (12)
 
@@ -87,14 +87,14 @@ Each URL links to its Next.js App Router entry file. All routes use explicit fol
 | [`/locations/silver-spring-md`](app/locations/silver-spring-md/page.tsx) | Downtown Silver Spring and the DC edge · Airport connections · Federal & corporate · Nightlife, events & weddings · Recommended vehicles | 5 |
 | [`/locations/springfield-va`](app/locations/springfield-va/page.tsx) | Our home city · Central to all three airports · Corporate & government · Events, weddings & group travel · Nationwide affiliate network · Recommended vehicles | 5 |
 | [`/locations/tysons-va`](app/locations/tysons-va/page.tsx) | The business capital of NoVA · Closest to Dulles · Corporate & roadshows · Shopping, dining & events · Recommended vehicles | 5 |
-| [`/locations/washington-dc`](app/locations/washington-dc/page.tsx) | The District, end to end · Airport connections · Government & corporate · Diplomatic & protocol · Events, galas & weddings · Recommended vehicles | 6 |
+| [`/locations/washington-dc`](app/locations/washington-dc/page.tsx) | The District, end to end · Airport connections · Government & corporate · Visiting delegations · Events, galas & weddings · Recommended vehicles | 6 |
 
 ### Corporate subpages (4)
 
 | URL | Feature sections | FAQs |
 | --- | --- | ---: |
-| [`/corporate/accounts`](app/corporate/accounts/page.tsx) | Guided onboarding · Traveler profiles · Saved preferences · Approval workflows · One monthly statement · A dedicated contact | 4 |
-| [`/corporate/government`](app/corporate/government/page.tsx) | Confidential by default · Protocol-aware service · Visiting delegations · Vetted chauffeurs · Secure handling · Capital-region fluency | 5 |
+| [`/corporate/accounts`](app/corporate/accounts/page.tsx) | Guided onboarding · Traveler profiles · Saved preferences · Authorized bookers · One monthly statement · A dedicated contact | 3 |
+| [`/corporate/government`](app/corporate/government/page.tsx) | Confidential by default · Punctual arrivals · Visiting delegations · Professional chauffeurs · Limited itinerary sharing · Capital-region fluency | 3 |
 | [`/corporate/meeting-events`](app/corporate/meeting-events/page.tsx) | Executive meetings · Conference support · Hosted programs · Hotel-to-venue shuttles · Attendee movement · One coordinator | 2 |
 | [`/corporate/roadshows`](app/corporate/roadshows/page.tsx) | One plan, every city · Detailed manifests · Timing between meetings · Dispatch that keeps step · Consistency across cities · Discreet principals | 5 |
 
@@ -143,6 +143,7 @@ The private package is named `my-project` at version 0.1.0. [package.json](packa
 
 - Verify the live webhook, WhatsApp account, fleet capacities, XT6 availability and business policies with management. See [photo credits](public/photo-credits.txt) for BWI and XT6 licensing. [lib/scenes.ts](lib/scenes.ts) maps hero and related-card imagery. The DC hero, vehicle scenes and optimized WebP illustrations in public/heroes are representative. The previous low-resolution public/chauffeur set is unused. Desktop navigation opens on hover and supports keyboard activation. The quote form uses a native trip type select for Airport, Point to point, Hourly and Group. WhatsApp uses a single floating [icon link](components/whatsapp-link.tsx) in the root layout.
 - Only add approved reviews to approvedGroupReviews. The empty section stays hidden. Client login remains informational.
+- Claims on the site were checked against skylineworldwidetrans.com in December 2026. Unsupported specifics were removed: the 500+ city count, named FBOs and plane-side access, background-check and protocol claims, approval workflows and vehicle guarantees. Confirm new claims with the operator before adding them.
 - Compare Terms with the approved policy before publishing. Review omitted website clauses, fees, cancellations, substitutions, alcohol, affiliate standards and privacy disclosures. The quote revision leaves legal provisions unchanged.
 - **Search metadata.** The 40 detail routes include canonical and Open Graph metadata. Fleet, airports, booking, privacy and terms have canonical URLs. Home and six SkylinePage routes inherit root metadata. No sitemap or robots file was found under app or public.
 - **Maintenance.** When adding a subpage, update the relevant directory or cards, breadcrumbs, related links, metadata and this index. Check mobile and desktop navigation, keyboard focus, image references, reservation errors and the production build. Confirm business claims and contact details with the operator.

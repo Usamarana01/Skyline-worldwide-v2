@@ -4,23 +4,23 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Government & Protocol Chauffeur Service | Skyline Worldwide',
+  title: 'Government Chauffeur Service | Skyline Worldwide',
   description:
-    'Discreet, protocol-aware ground transportation for government offices, visiting delegations and dignitaries in Washington DC, Maryland and Virginia with vetted chauffeurs.',
+    'Discreet ground transportation for government offices, visiting delegations and officials in Washington DC, Maryland and Virginia with professional chauffeurs.',
   alternates: { canonical: '/corporate/government' },
   openGraph: {
     title: 'Government Transportation | Skyline Worldwide',
     description:
-      'Protocol-aware, confidential chauffeur service for government offices, visiting delegations and dignitaries across the capital region.',
+      'Discreet chauffeur service for government offices, visiting delegations and officials across the capital region.',
     images: [{ url: img(ROUTE_IMAGES['/corporate/government'], 1200) }],
   },
 }
 
 const data: DetailPageData = {
-  eyebrow: 'Government & protocol',
+  eyebrow: 'Government & delegations',
   title: 'Discretion first,\nevery mile.',
   intro:
-    'Confidential, protocol-aware ground transportation for government offices, agencies and the delegations they host — delivered by chauffeurs who understand that how someone arrives is part of the message.',
+    'Discreet ground transportation for government offices, agencies and the delegations they host, with professional chauffeurs and 24/7 dispatch.',
   heroImage: ROUTE_IMAGES['/corporate/government'],
   breadcrumbs: [
     { label: 'Home', href: '/' },
@@ -37,32 +37,32 @@ const data: DetailPageData = {
     {
       image: SCENES.rear,
       title: 'Confidential by default',
-      text: 'Identities, destinations and conversations stay private. Manifests are held closely and itinerary detail is limited to those who need it, which is why offices across the region rely on us.',
+      text: 'Identities, destinations and conversations stay private. Itinerary detail is shared only with the people who need it to run the trip.',
     },
     {
       image: SCENES.washington,
-      title: 'Protocol-aware service',
-      text: 'Our chauffeurs understand order of precedence, curbside timing and the quiet choreography of an official arrival, so principals are received the way protocol expects.',
+      title: 'Punctual arrivals',
+      text: 'Pickups are timed around the schedule, with the vehicle in position before the principal is ready to leave.',
     },
     {
       image: SCENES.roadshow,
       title: 'Visiting delegations',
-      text: 'When delegations and dignitaries come to Washington, we coordinate airport arrivals, hotel transfers and meeting runs as one program with a single named contact.',
+      text: 'When delegations and dignitaries come to Washington, we coordinate airport arrivals, hotel transfers and meeting runs as one program coordinated through Skyline dispatch.',
     },
     {
       image: SCENES.executive,
-      title: 'Vetted chauffeurs',
-      text: 'Chauffeurs are background-checked professionals, briefed on the sensitivity of each assignment and trusted to carry officials and their guests without comment.',
+      title: 'Professional chauffeurs',
+      text: 'Experienced, professional chauffeurs in business attire who carry officials and their guests with discretion.',
     },
     {
       image: SCENES.privacy,
-      title: 'Secure handling',
-      text: 'We can restrict shared itinerary detail and coordinate with security details so ground movement fits within an existing plan rather than complicating it.',
+      title: 'Limited itinerary sharing',
+      text: 'Tell us how much itinerary detail may be shared, and dispatch will keep it to the people who need it.',
     },
     {
       image: SCENES.tysons,
       title: 'Capital-region fluency',
-      text: 'Since 2000 we have run the routes between agencies, embassies, the Hill and DCA, IAD and BWI — so timing accounts for checkpoints, closures and the realities of moving through Washington.',
+      text: 'Since 2000 we have driven between offices across the District and DCA, IAD and BWI, so timing allows for traffic, closures and the realities of moving through Washington.',
     },
   ],
   gallery: [
@@ -73,19 +73,11 @@ const data: DetailPageData = {
   faqs: [
     {
       q: 'How do you protect confidentiality for sensitive travel?',
-      a: 'Chauffeurs are background-checked and briefed to keep passenger identities, destinations and conversations private. We can limit how much itinerary detail is shared.',
+      a: 'Our professional chauffeurs treat passenger identities, destinations and conversations with discretion, and we can limit how much itinerary detail is shared.',
     },
     {
       q: 'Can you support visiting delegations and dignitaries?',
-      a: 'Yes. We coordinate arrivals, hotel transfers and meeting runs for delegations and dignitaries as a single program, with a named contact managing timing, vehicles and protocol throughout the visit.',
-    },
-    {
-      q: 'Do your chauffeurs understand protocol?',
-      a: 'They do. Our chauffeurs are experienced with order of precedence, curbside positioning and the measured pace of an official arrival, so principals are received appropriately.',
-    },
-    {
-      q: 'Can you coordinate with a security detail?',
-      a: 'We regularly work alongside security teams, fitting our vehicles and timing into an existing plan and following the detail’s lead on routing, staging and access.',
+      a: 'Yes. We coordinate arrivals, hotel transfers and meeting runs for delegations and dignitaries as a single program, with dispatch managing timing and vehicles throughout the visit.',
     },
     {
       q: 'Which airports do you cover for arrivals?',
@@ -98,7 +90,7 @@ const data: DetailPageData = {
     { eyebrow: 'Fleet', label: 'Executive sedan', href: '/fleet/executive-sedan' },
   ],
   ctaTitle: 'Arrange discreet\nofficial transportation.',
-  ctaText: 'Tell us about the visit and we will plan quiet, protocol-aware ground movement around it.',
+  ctaText: 'Tell us about the visit and we will plan discreet ground transportation around it.',
 }
 
 export default function Page() {

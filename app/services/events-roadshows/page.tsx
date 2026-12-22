@@ -47,7 +47,7 @@ const data: DetailPageData = {
     {
       image: SCENES.events,
       title: 'Venue access',
-      text: 'We confirm loading zones, security protocols and private entrances ahead of time, so vehicles arrive where they are allowed to be and principals move discreetly in and out.',
+      text: 'We check loading zones and entrances with the venue ahead of time, so vehicles arrive where they are allowed to be and principals move discreetly in and out.',
     },
     {
       image: SCENES.dispatch,
@@ -62,7 +62,7 @@ const data: DetailPageData = {
     {
       image: SCENES.point,
       title: 'Beyond Washington',
-      text: 'When the program travels, our vetted affiliate network keeps the same manifests, standards and single-contact coordination across more than 500 cities.',
+      text: 'When the program travels beyond the region, our affiliate network can arrange service in other US cities, booked through the same Skyline contact.',
     },
   ],
   gallery: [
@@ -89,7 +89,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Can you support a roadshow that leaves Washington?',
-      a: 'Yes. Our affiliate network extends the same coordinated, manifest-driven service to more than 500 cities, so a multi-city program feels like one seamless operation.',
+      a: 'Yes. Our affiliate network can arrange service in other US cities, coordinated through Skyline dispatch.',
     },
   ],
   related: [

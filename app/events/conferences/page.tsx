@@ -31,7 +31,7 @@ const data: DetailPageData = {
     { value: '24/7', label: 'Dispatch' },
     { value: '1', label: 'Coordinator' },
     { value: '6', label: 'Capital airports' },
-    { value: '500+', label: 'Affiliate cities' },
+    { value: 'Nationwide', label: 'Affiliate network' },
   ],
   sections: [
     {

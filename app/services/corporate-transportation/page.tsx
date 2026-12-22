@@ -6,12 +6,12 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Corporate Transportation Chauffeur & Black Car Service | Skyline Worldwide',
   description:
-    'Executive and government ground transportation in Washington DC, Maryland and Virginia. Traveler profiles, priority dispatch, consolidated billing and quiet confidentiality since 2000.',
+    'Executive and government ground transportation in Washington DC, Maryland and Virginia. Traveler profiles, 24/7 dispatch, consolidated billing and discreet chauffeurs since 2000.',
   alternates: { canonical: '/services/corporate-transportation' },
   openGraph: {
     title: 'Corporate Transportation | Skyline Worldwide',
     description:
-      'Executive and government ground transportation in Washington DC, Maryland and Virginia. Traveler profiles, priority dispatch, consolidated billing and quiet confidentiality since 2000.',
+      'Executive and government ground transportation in Washington DC, Maryland and Virginia. Traveler profiles, 24/7 dispatch, consolidated billing and discreet chauffeurs since 2000.',
     images: [{ url: img(ROUTE_IMAGES['/services/corporate-transportation'], 1200) }],
   },
 }
@@ -31,7 +31,7 @@ const data: DetailPageData = {
     { value: 'Since 2000', label: 'Serving the capital' },
     { value: '24/7', label: 'Priority dispatch' },
     { value: '1', label: 'Consolidated invoice' },
-    { value: '500+', label: 'Affiliate cities' },
+    { value: 'Nationwide', label: 'Affiliate network' },
   ],
   sections: [
     {
@@ -62,7 +62,7 @@ const data: DetailPageData = {
     {
       image: SCENES.rear,
       title: 'Confidentiality by default',
-      text: 'Chauffeurs are vetted and discreet. Conversations, manifests and movements stay private, which is why government offices and law firms across the region trust us.',
+      text: 'Professional chauffeurs who treat every trip with discretion. Itineraries and conversations stay private.',
     },
   ],
   gallery: [
@@ -77,7 +77,7 @@ const data: DetailPageData = {
     },
     {
       q: 'How do you handle confidentiality for sensitive travel?',
-      a: 'Chauffeurs are background-checked professionals briefed to keep passenger identities, destinations and conversations private.',
+      a: 'Our professional chauffeurs treat passenger identities, destinations and conversations with discretion.',
     },
     {
       q: 'Can multiple assistants book under one account?',
@@ -85,7 +85,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Do you support travel beyond the Washington region?',
-      a: 'When an executive’s itinerary leaves DC, Maryland or Virginia, our vetted affiliate network extends the same standards to more than 500 cities, coordinated through your Skyline contact.',
+      a: 'When an executive’s itinerary leaves DC, Maryland or Virginia, our affiliate network can arrange chauffeured service in other US cities, booked through Skyline.',
     },
   ],
   related: [

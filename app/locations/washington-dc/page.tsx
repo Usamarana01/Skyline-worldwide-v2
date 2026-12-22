@@ -47,12 +47,12 @@ const data: DetailPageData = {
     {
       image: SCENES.executive,
       title: 'Government & corporate',
-      text: 'Law firms on K Street, associations near Farragut, lobbyists on the Hill and delegations visiting the agencies rely on us for on-time, confidential service. Billing accounts, standing reservations and multi-car coordination are all available.',
+      text: 'Law firms on K Street, associations near Farragut, offices on the Hill and delegations visiting the agencies need on-time, discreet service. Billing accounts, standing reservations and multi-car coordination are all available.',
     },
     {
       image: SCENES.cityRide,
-      title: 'Diplomatic & protocol',
-      text: 'We regularly serve embassies, missions and visiting delegations with chauffeurs experienced in protocol, motorcade staging and the credentialing required around the State Department and the White House complex.',
+      title: 'Visiting delegations',
+      text: 'For delegations and official visits, dispatch coordinates airport arrivals, hotel transfers and meeting runs as one plan.',
     },
     {
       image: SCENES.events,
@@ -80,8 +80,8 @@ const data: DetailPageData = {
       a: 'Yes. We cover all of the District, including Georgetown, Capitol Hill, Dupont Circle, Foggy Bottom, Penn Quarter and the downtown hotel district.',
     },
     {
-      q: 'Can you handle embassy and protocol work?',
-      a: 'We do. Our chauffeurs are experienced with embassy functions, delegation movements and the credentialing and staging required around government buildings.',
+      q: 'Can you move a visiting delegation?',
+      a: 'Yes. Share the schedule and headcount, and dispatch will plan the vehicles for arrivals, hotel transfers and meetings.',
     },
     {
       q: 'How far ahead should I book?',

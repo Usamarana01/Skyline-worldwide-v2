@@ -48,13 +48,13 @@ export const AIRPORTS_LIST: AirportCardData[] = [
     code: 'IAD',
     name: 'Washington Dulles International',
     region: 'Northern Virginia · DC Technology Corridor',
-    tagline: 'Main Concourse & Private FBOs',
+    tagline: 'Main Terminal Arrivals',
     description:
-      'Premier long-haul and international transfer service connecting Dulles with downtown DC, Tysons, Bethesda, and private FBOs (Signature & Jet Aviation).',
+      'Premier long-haul and international transfer service connecting Dulles with downtown DC, Tysons, Reston and Bethesda.',
     image: SCENES.iad,
     href: '/airports/iad',
     driveTime: '≈ 40 min to Downtown DC',
-    terminals: 'Main Terminal & FBOs',
+    terminals: 'Main Terminal',
   },
   {
     id: 'bwi',
@@ -63,7 +63,7 @@ export const AIRPORTS_LIST: AirportCardData[] = [
     region: 'Maryland · Baltimore · DC Metro Corridor',
     tagline: 'Real-Time Flight & Highway Sync',
     description:
-      'Seamless black car transfers to Baltimore, Bethesda, Silver Spring, Annapolis, and the District with dedicated highway and radar flight monitoring.',
+      'Seamless black car transfers to Baltimore, Bethesda, Silver Spring, Annapolis, and the District with real-time flight tracking.',
     image: SCENES.bwi,
     href: '/airports/bwi',
     driveTime: '≈ 50 min to DC / 20 min to Baltimore',
@@ -80,16 +80,16 @@ export const AIRPORTS_LIST: AirportCardData[] = [
     image: SCENES.ric,
     href: '/airports/ric',
     driveTime: 'Central VA & Intercity I-95',
-    terminals: 'Main Terminal & FBO Aprons',
+    terminals: 'Main Terminal',
   },
   {
     id: 'orf',
     code: 'ORF',
     name: 'Norfolk International Airport',
     region: 'Norfolk · Virginia Beach · Hampton Roads',
-    tagline: 'Coastal VA & Military Commands',
+    tagline: 'Coastal Virginia Transfers',
     description:
-      'Dependable chauffeured black car service for naval commands, Virginia Beach resorts, Hampton Roads maritime centers, and airport transfers.',
+      'Dependable chauffeured black car service between Norfolk International, Virginia Beach and the Hampton Roads region.',
     image: SCENES.orf,
     href: '/airports/orf',
     driveTime: 'Norfolk · VA Beach · Newport News',
@@ -99,21 +99,21 @@ export const AIRPORTS_LIST: AirportCardData[] = [
     id: 'mtn',
     code: 'MTN',
     name: 'Martin State Airport',
-    region: 'Baltimore County · Private Aviation & Corporate FBO',
-    tagline: 'Tarmac-Side & Apron Escort',
+    region: 'Baltimore County · Private Aviation',
+    tagline: 'Private Flight Pickups',
     description:
-      'Discreet tarmac-side meet-and-greet and corporate FBO executive car service for private jet charters, helicopters, and corporate flight departments.',
+      'Executive car service for private and charter flights at Martin State. Share your flight details and dispatch confirms the meeting point.',
     image: SCENES.mtn,
     href: '/airports/mtn',
     driveTime: '≈ 20 min to Baltimore Inner Harbor',
-    terminals: 'Executive FBO Facilities',
+    terminals: 'Private Aviation',
   },
 ]
 
 export const AIRPORT_FAQS = [
   {
     q: 'How does your chauffeur meet me at the airport?',
-    a: 'We offer two seamless options: Inside Baggage Claim (your suited chauffeur stands near the luggage carousel holding an executive digital nameboard) or Curbside Outer Lanes (your chauffeur stages in the holding area and pulls directly to the outer curb when you text upon luggage retrieval).',
+    a: 'We offer two seamless options: Inside Baggage Claim (your chauffeur meets you at the luggage carousel, where permitted, holding a name sign) or Curbside Outer Lanes (your chauffeur stages in the holding area and pulls directly to the outer curb when you text upon luggage retrieval).',
   },
   {
     q: 'What happens if my flight is delayed, early, or diverted?',
@@ -121,7 +121,7 @@ export const AIRPORT_FAQS = [
   },
   {
     q: 'Can you accommodate large group luggage or child seats?',
-    a: 'Yes. Our diverse fleet ranges from executive sedans to full-size SUVs and vans with dedicated luggage bays. Child safety seats are pre-installed upon request.',
+    a: 'Yes. Our diverse fleet ranges from executive sedans to full-size SUVs and vans with dedicated luggage bays. Child safety seats are available on request for an added fee. A parent or guardian installs the seat.',
   },
 ]
 
@@ -267,8 +267,8 @@ export function AirportsPageView() {
                 <em>answered.</em>
               </h2>
               <p className="faq-head-copy">
-                Everything you need to know about airport arrivals, terminal meet points, and our 24/7 flight monitoring
-                guarantee.
+                Everything you need to know about airport arrivals, terminal meet points, and our 24/7 flight
+                monitoring.
               </p>
             </Reveal>
 

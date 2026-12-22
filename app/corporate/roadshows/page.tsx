@@ -6,7 +6,7 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Investor Roadshow Transportation & Manifests | Skyline Worldwide',
   description:
-    'Multi-city roadshow ground transportation with one plan, detailed manifests, tight timing between meetings and 24/7 dispatch keeping step across 500+ affiliate cities.',
+    'Multi-city roadshow ground transportation with one plan, detailed manifests, tight timing between meetings and 24/7 dispatch, with an affiliate network for other US cities.',
   alternates: { canonical: '/corporate/roadshows' },
   openGraph: {
     title: 'Roadshows | Skyline Worldwide',
@@ -28,7 +28,7 @@ const data: DetailPageData = {
     { label: 'Roadshows' },
   ],
   stats: [
-    { value: '500+', label: 'Affiliate cities' },
+    { value: 'Nationwide', label: 'Affiliate network' },
     { value: '24/7', label: 'Dispatch' },
     { value: '1', label: 'Point of contact' },
     { value: 'Since 2000', label: 'Capital region' },
@@ -57,12 +57,12 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Consistency across cities',
-      text: 'Through a vetted affiliate network in more than 500 cities, the vehicle class, chauffeur standard and experience stay the same whether the day is in New York, Boston or Washington.',
+      text: 'Through our affiliate network, dispatch can arrange cars in other US cities on the itinerary and keep them on the same plan.',
     },
     {
       image: SCENES.rear,
       title: 'Discreet principals',
-      text: 'Bankers, executives and their guests travel quietly. Manifests, identities and movements stay confidential, handled by chauffeurs briefed on the sensitivity of the trip.',
+      text: 'Bankers, executives and their guests travel quietly. Manifests, identities and movements stay confidential, handled by professional, discreet chauffeurs.',
     },
   ],
   gallery: [
@@ -73,7 +73,7 @@ const data: DetailPageData = {
   faqs: [
     {
       q: 'Can you handle a roadshow across multiple cities?',
-      a: 'Yes. We coordinate the full itinerary as one program through our affiliate network in 500+ cities, with a single Skyline contact owning the plan from the first pickup to the last.',
+      a: 'Yes. We coordinate the full itinerary as one program through our affiliate network, with a single Skyline contact owning the plan from the first pickup to the last.',
     },
     {
       q: 'Will we get a manifest for the team?',
@@ -85,7 +85,7 @@ const data: DetailPageData = {
     },
     {
       q: 'How do you keep the experience consistent city to city?',
-      a: 'We hold affiliates to the same vehicle class, chauffeur vetting and service standard we run ourselves, so the principals experience one program rather than a patchwork of local vendors.',
+      a: 'We request the same vehicle class from affiliates and coordinate every city through Skyline dispatch, so the program is managed as one plan.',
     },
     {
       q: 'Is everything billed together?',

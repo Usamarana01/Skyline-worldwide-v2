@@ -604,7 +604,6 @@ export default function TermsPage() {
             <blockquote>
               &ldquo;Uncompromising reliability, complete transparency, and considered service on every journey.&rdquo;
             </blockquote>
-            <p>Skyline Worldwide Transportation Charter</p>
           </Reveal>
         </section>
 

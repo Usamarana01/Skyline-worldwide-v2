@@ -76,11 +76,11 @@ const data: DetailPageData = {
     },
     {
       q: 'Can you coordinate a multi-car roadshow?',
-      a: 'Absolutely. Multi-car roadshows with synchronized timing between Tysons campuses and the airports are one of our most requested corporate services.',
+      a: 'Yes. We coordinate multi-car roadshows with timing planned between Tysons campuses and the airports.',
     },
     {
       q: 'How early should I book?',
-      a: 'A few hours ahead covers routine airport and meeting trips. For roadshows and group events, booking a day or more in advance guarantees vehicles and chauffeurs.',
+      a: 'A few hours ahead covers routine airport and meeting trips. For roadshows and group events, booking a day or more in advance is best.',
     },
     {
       q: 'Is hourly service available?',

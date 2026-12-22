@@ -86,7 +86,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Can groups travel outside the Washington region?',
-      a: 'Yes. For group travel beyond DC, Maryland and Virginia, our vetted affiliate network provides coaches and shuttles to the same standard across more than 500 cities.',
+      a: 'Yes. For group travel beyond DC, Maryland and Virginia, our affiliate network can arrange coaches and shuttles in other US cities.',
     },
   ],
   related: [

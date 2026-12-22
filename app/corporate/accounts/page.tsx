@@ -6,12 +6,12 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Corporate Accounts & Traveler Profiles | Skyline Worldwide',
   description:
-    'Open a corporate chauffeur account in Washington DC, Maryland and Virginia: saved traveler profiles, approval workflows, one monthly statement and a dedicated contact.',
+    'Open a corporate chauffeur account in Washington DC, Maryland and Virginia: saved traveler profiles, consolidated billing and a dedicated contact.',
   alternates: { canonical: '/corporate/accounts' },
   openGraph: {
     title: 'Corporate Accounts | Skyline Worldwide',
     description:
-      'Saved traveler profiles, approval workflows, consolidated monthly billing and a dedicated account contact for organizations across the capital region.',
+      'Saved traveler profiles, consolidated billing and a dedicated account contact for organizations across the capital region.',
     images: [{ url: img(ROUTE_IMAGES['/corporate/accounts'], 1200) }],
   },
 }
@@ -37,7 +37,7 @@ const data: DetailPageData = {
     {
       image: SCENES.executive,
       title: 'Guided onboarding',
-      text: 'We set up your account in one short conversation — travelers, approved bookers, billing terms and reporting needs — and you are live the same day, without a procurement marathon.',
+      text: 'We set up your account in one short conversation — travelers, approved bookers, billing terms and reporting needs — in one short conversation with dispatch.',
     },
     {
       image: SCENES.schedule,
@@ -51,8 +51,8 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.privacy,
-      title: 'Approval workflows',
-      text: 'Decide who can book, who must approve and what limits apply. Assistants reserve in seconds while spend stays inside the rules your organization has already set.',
+      title: 'Authorized bookers',
+      text: 'Tell us who may book for your organization, so assistants can reserve trips for the travelers on your account.',
     },
     {
       image: SCENES.estimate,
@@ -73,15 +73,11 @@ const data: DetailPageData = {
   faqs: [
     {
       q: 'How long does it take to open a corporate account?',
-      a: 'Usually the same day. We gather your travelers, approved bookers, billing terms and reporting preferences in a single conversation, then activate your account and priority dispatch line right away.',
+      a: 'Call dispatch with your travelers, approved bookers and billing details, and we will set the account up with you.',
     },
     {
       q: 'Can several assistants book under one account?',
       a: 'Yes. We authorize as many bookers as you need, each able to reserve against shared traveler profiles, while every trip rolls up to the same consolidated monthly statement.',
-    },
-    {
-      q: 'How do approval workflows work?',
-      a: 'You decide who can book freely, who needs sign-off and what spending limits apply. We enforce those rules at the point of booking so compliance happens automatically.',
     },
     {
       q: 'What reporting can finance receive?',

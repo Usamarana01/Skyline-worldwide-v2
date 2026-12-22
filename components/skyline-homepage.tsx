@@ -40,7 +40,7 @@ const services = [
   {
     number: '02',
     title: 'Airport Meet & Greet',
-    text: 'Live flight tracking, arrivals-hall greeting, and seamless curbside or private tarmac coordination.',
+    text: 'Live flight tracking, arrivals-hall greeting, and seamless curbside coordination.',
     image: img(SCENES.greeting),
     href: '/services/airport-transfers',
   },
@@ -85,7 +85,7 @@ const howItWorksSteps = [
     step: '03',
     title: 'Enjoy the Experience',
     description:
-      'Step into an immaculate vehicle with a vetted, uniformed chauffeur dedicated to your comfort and absolute privacy.',
+      'Step into an immaculate vehicle with a professional chauffeur dedicated to your comfort and privacy.',
   },
 ]
 
@@ -93,8 +93,8 @@ const howItWorksSteps = [
 const experiencePillars = [
   {
     num: '01',
-    title: 'Vetted, Uniformed Chauffeurs',
-    desc: 'Background-checked, confidentiality-bound, and trained in executive road protocol.',
+    title: 'Professional Chauffeurs',
+    desc: 'Experienced, courteous chauffeurs in business attire.',
   },
   {
     num: '02',
@@ -103,8 +103,8 @@ const experiencePillars = [
   },
   {
     num: '03',
-    title: 'Confidentiality by Default',
-    desc: 'A quiet, secure cabin environment trusted by corporate executives and diplomatic delegations.',
+    title: 'Discretion by Default',
+    desc: 'A quiet cabin and a chauffeur who respects your privacy, for executives and officials alike.',
   },
   {
     num: '04',
@@ -270,7 +270,7 @@ export function SkylineHomepage() {
                 </h2>
                 <p className="experience-lead">
                   For over two decades, Skyline Worldwide has provided quiet, considered movement for corporate
-                  leaders, diplomats, and institutions whose itineraries demand perfection.
+                  leaders, government officials, and institutions whose itineraries demand perfection.
                 </p>
               </Reveal>
 

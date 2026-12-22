@@ -53,19 +53,19 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.greeting,
-      title: 'Richmond Terminal & FBO Meet Services',
+      title: 'Richmond Terminal Meet Services',
       text:
-        'Your chauffeur meets you promptly inside the lower baggage claim terminal with an executive digital greeting sign or provides coordinated curbside pickup along the outer arrivals roadway. We also service Richmond Executive Aviation and private FBOs with tarmac-side coordination.',
+        'Your chauffeur meets you promptly inside the lower baggage claim terminal with a name sign, or coordinates a curbside pickup along the arrivals roadway.',
     },
     {
       image: SCENES.washington,
       title: 'Intercity Route Between Richmond & Washington DC',
       text:
-        'Skyline Worldwide frequently handles seamless, quiet intercity highway transfers between Richmond, Fredericksburg, Quantico, Northern Virginia, and Washington DC. Avoid Amtrak delays and crowded airports with door-to-door chauffeured privacy.',
+        'Skyline Worldwide handles intercity transfers between Richmond, Fredericksburg, Quantico, Northern Virginia, and Washington DC. Avoid Amtrak delays and crowded airports with door-to-door chauffeured privacy.',
     },
     {
       image: SCENES.quote,
-      title: 'Corporate Billing & Transparent Quotes',
+      title: 'Custom quotes',
       text:
         'Share your pickup time, destination and passenger count for a custom quote. Tolls and applicable taxes are additional to the base price.',
     },
@@ -86,7 +86,7 @@ const data: DetailPageData = {
     },
     {
       q: 'How does Skyline Worldwide track incoming RIC flights?',
-      a: 'Our dispatch team connects directly to live FAA and satellite flight tracking systems. Whether your commercial flight arrives early or encounters weather delays, your chauffeur is positioned when your flight lands.',
+      a: 'We track your flight in real time and adjust the pickup if it arrives early or is delayed. Waiting charges may apply.',
     },
     {
       q: 'What types of vehicles can I book at Richmond International?',

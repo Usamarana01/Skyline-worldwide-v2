@@ -76,7 +76,7 @@ const data: DetailPageData = {
     },
     {
       q: 'How early should I book an airport transfer?',
-      a: 'Because DCA is so close, a couple of hours is usually enough. For early flights or group moves, booking the day before guarantees your preferred vehicle.',
+      a: 'Because DCA is so close, a couple of hours is usually enough. For early flights or group moves, booking the day before gives the best chance of your preferred vehicle.',
     },
     {
       q: 'How is airport travel priced?',

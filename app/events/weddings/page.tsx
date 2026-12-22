@@ -30,7 +30,7 @@ const data: DetailPageData = {
   stats: [
     { value: 'Since 2000', label: 'Capital region' },
     { value: '24/7', label: 'Dispatch' },
-    { value: '500+', label: 'Affiliate cities' },
+    { value: 'Nationwide', label: 'Affiliate network' },
     { value: '1', label: 'Point of contact' },
   ],
   sections: [

@@ -30,11 +30,11 @@ const data: DetailPageData = {
   stats: [
     { value: 'IAD', label: 'International Airport' },
     { value: '24/7', label: 'Real-Time Flight Tracking' },
-    { value: 'Main & FBO', label: 'Commercial & Private Aprons' },
+    { value: 'Main Terminal', label: 'Domestic & international' },
     { value: 'Custom', label: 'Trip quotes' },
   ],
   lead:
-    'From the main terminal to the private aviation facilities, we plan your pickup around your arrival details.',
+    'For arrivals at the main terminal, we plan your pickup around your flight details.',
   sections: [
     {
       image: SCENES.iad,
@@ -55,19 +55,19 @@ const data: DetailPageData = {
       image: SCENES.greeting,
       title: 'Main Terminal & Baggage Level Meet',
       text:
-        'For domestic and international arrivals at Dulles Main Terminal, your suited chauffeur greets you inside baggage claim with an executive digital nameboard, handles your luggage, and escorts you directly to your waiting vehicle in the reserved chauffeur lane.',
+        'For domestic and international arrivals at Dulles Main Terminal, your chauffeur can meet you at baggage claim with a name sign, help with your luggage and walk you to the vehicle. International arrivals are met outside the customs exit.',
     },
     {
       image: SCENES.arrivals,
-      title: 'Signature Flight Support & Jet Aviation FBOs',
+      title: 'Private flights',
       text:
-        'Flying via private jet or corporate charter into IAD? Skyline Worldwide provides direct tarmac-side escort and executive terminal greeting at Signature Flight Support (East & West) and Jet Aviation FBOs, timed to your tail number.',
+        'Flying privately into IAD? Share your flight and the facility you are arriving at, and dispatch will confirm where your chauffeur will meet you.',
     },
     {
       image: SCENES.point,
       title: 'Direct Toll Road Transit to DC & Northern Virginia',
       text:
-        'Our chauffeurs utilize the dedicated Dulles Access Corridor and express lanes to bypass local Virginia traffic, delivering quiet, uninterrupted transit directly to Tysons, Reston, Arlington, Bethesda, and downtown DC.',
+        'Your chauffeur plans the best route for the time of day, via the Dulles Access Road and I-66 or the Toll Road, directly to Tysons, Reston, Arlington, Bethesda, and downtown DC.',
     },
   ],
   gallery: [
@@ -78,15 +78,15 @@ const data: DetailPageData = {
   faqs: [
     {
       q: 'Where do I meet my chauffeur at Dulles (IAD)?',
-      a: 'We offer inside meet-and-greet at the baggage-claim level corresponding to your airline, holding a personalized greeting sign. If you prefer curbside pickup, your chauffeur stages in the cellphone holding area and pulls directly to the outer arrivals curb when you text upon luggage retrieval.',
+      a: 'We offer inside meet-and-greet at the baggage-claim level corresponding to your airline, holding a name sign. If you prefer curbside pickup, your chauffeur waits nearby and pulls directly to the outer arrivals curb when you text upon luggage retrieval.',
     },
     {
       q: 'How do you handle international arrivals with customs and immigration at IAD?',
       a: 'We track your flight and adjust pickup timing. Waiting charges may apply. Ask dispatch about the waiting policy for your pickup.',
     },
     {
-      q: 'Do you provide car service to private FBO terminals at Dulles?',
-      a: 'Yes. We service both Signature Flight Support and Jet Aviation FBOs at IAD. We coordinate directly with ground line service for plane-side or lounge pickups.',
+      q: 'Can you pick up from a private flight at Dulles?',
+      a: 'Share your flight details and arrival facility when you request a quote, and dispatch will confirm the meeting point with you.',
     },
     {
       q: 'How long is the drive from IAD to downtown Washington DC?',
