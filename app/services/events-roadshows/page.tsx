@@ -6,12 +6,12 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Events & Roadshows Chauffeur & Black Car Service | Skyline Worldwide',
   description:
-    'Multi-stop event and investor roadshow transportation in Washington DC and beyond. Printed manifests, venue access, one dedicated coordinator and 24/7 dispatch since 2000.',
+    'Multi-stop event and investor roadshow transportation in Washington DC and beyond. Multi-stop planning, venue access and 24/7 dispatch since 2000.',
   alternates: { canonical: '/services/events-roadshows' },
   openGraph: {
     title: 'Events & Roadshows | Skyline Worldwide',
     description:
-      'Multi-stop event and investor roadshow transportation in Washington DC and beyond. Printed manifests, venue access, one dedicated coordinator and 24/7 dispatch since 2000.',
+      'Multi-stop event and investor roadshow transportation in Washington DC and beyond. Multi-stop planning, venue access and 24/7 dispatch since 2000.',
     images: [{ url: img(ROUTE_IMAGES['/services/events-roadshows'], 1200) }],
   },
 }
@@ -20,7 +20,7 @@ const data: DetailPageData = {
   eyebrow: 'Events & roadshows',
   title: 'Many moving parts,\none point of contact.',
   intro:
-    'Investor roadshows, conferences and executive programs where timing is everything — planned as a single itinerary and run by a coordinator who owns the whole day.',
+    'Investor roadshows, conferences and executive programs where timing is everything — planned as a single itinerary and run by our 24/7 dispatch team.',
   heroImage: ROUTE_IMAGES['/services/events-roadshows'],
   breadcrumbs: [
     { label: 'Home', href: '/' },
@@ -28,7 +28,7 @@ const data: DetailPageData = {
     { label: 'Events & roadshows' },
   ],
   stats: [
-    { value: '1', label: 'Dedicated coordinator' },
+    { value: 'Multi-stop', label: 'Itineraries' },
     { value: '24/7', label: 'Live dispatch' },
     { value: 'Multi-city', label: 'Affiliate reach' },
     { value: 'Since 2000', label: 'Program experience' },
@@ -41,18 +41,18 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.estimate,
-      title: 'Printed manifests',
-      text: 'Every chauffeur, principal and driver carries the same manifest — stops, times, contacts and vehicle assignments — so the whole team is reading from one script all day.',
+      title: 'One shared itinerary',
+      text: 'Stops, times and vehicle assignments are planned as one itinerary, so every car runs to the same schedule.',
     },
     {
       image: SCENES.events,
       title: 'Venue access',
-      text: 'We confirm loading zones, security protocols and private entrances ahead of time, so vehicles arrive where they are allowed to be and principals move discreetly in and out.',
+      text: 'We check loading zones and entrances with the venue ahead of time, so vehicles arrive where they are allowed to be and principals move discreetly in and out.',
     },
     {
       image: SCENES.dispatch,
       title: 'One point of contact',
-      text: 'You brief a single coordinator who holds the plan, directs the fleet and absorbs the changes. When a meeting runs long, they re-sequence the day — you make one call.',
+      text: 'You brief Skyline dispatch, which holds the plan, directs the vehicles and handles the changes. When a meeting runs long, dispatch re-sequences the day — you make one call.',
     },
     {
       image: SCENES.van,
@@ -62,7 +62,7 @@ const data: DetailPageData = {
     {
       image: SCENES.point,
       title: 'Beyond Washington',
-      text: 'When the program travels, our vetted affiliate network keeps the same manifests, standards and single-contact coordination across more than 500 cities.',
+      text: 'When the program travels beyond the region, our affiliate network can arrange service in other US cities, booked through the same Skyline contact.',
     },
   ],
   gallery: [
@@ -73,23 +73,19 @@ const data: DetailPageData = {
   faqs: [
     {
       q: 'Do we get one contact for the whole program?',
-      a: 'Yes. A single coordinator holds the itinerary, briefs the chauffeurs and manages every change, so your team never has to chase multiple drivers or dispatchers during the day.',
+      a: 'Yes. Skyline dispatch holds the itinerary, briefs the chauffeurs and manages changes, so your team doesn’t have to chase multiple drivers during the day.',
     },
     {
       q: 'Can you handle several vehicles running at once?',
-      a: 'Routinely. We stage and sequence multiple vehicles against a shared manifest, keeping cars in position across parallel meetings so no principal is ever left waiting.',
-    },
-    {
-      q: 'What is a manifest and who gets it?',
-      a: 'It is the master schedule of stops, times, passengers, contacts and vehicle assignments. Every chauffeur and your lead contact carry it, so the whole program is aligned minute to minute.',
+      a: 'Routinely. We stage and sequence multiple vehicles against one shared itinerary, keeping cars in position across parallel meetings so no principal is ever left waiting.',
     },
     {
       q: 'What if the schedule changes mid-day?',
-      a: 'Roadshows almost always shift. Our dispatch stays live throughout, re-sequencing stops, holding or releasing cars and adding runs on the fly, coordinated through your single contact.',
+      a: 'Roadshows almost always shift. Our dispatch stays live throughout, re-sequencing stops, holding or releasing cars and adding runs on the fly, coordinated through dispatch.',
     },
     {
       q: 'Can you support a roadshow that leaves Washington?',
-      a: 'Yes. Our affiliate network extends the same coordinated, manifest-driven service to more than 500 cities, so a multi-city program feels like one seamless operation.',
+      a: 'Yes. Our affiliate network can arrange service in other US cities, coordinated through Skyline dispatch.',
     },
   ],
   related: [

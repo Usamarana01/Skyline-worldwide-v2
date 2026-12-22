@@ -76,7 +76,7 @@ export const FLEET_FAQS = [
   },
   {
     q: 'Can we book multiple vehicles for a corporate delegation or wedding?',
-    a: 'Yes. Our 24/7 dispatch desk routinely batches combinations of sedans, SUVs, vans and motor coaches for major summits, embassy visits, and wedding parties. A single coordinator oversees the entire manifest.',
+    a: 'Yes. Our 24/7 dispatch desk can combine sedans, SUVs, vans and motor coaches for corporate groups, events and wedding parties under one booking.',
   },
 ]
 
@@ -387,8 +387,8 @@ export function FleetPageView() {
               <div className="standard-item">
                 <Sparkles size={18} className="standard-icon" />
                 <div>
-                  <strong>Uniformed, Vetted Chauffeurs</strong>
-                  <p>Background-checked, confidentiality-bound, and trained in executive road protocol.</p>
+                  <strong>Professional Chauffeurs</strong>
+                  <p>Experienced, courteous chauffeurs in business attire.</p>
                 </div>
               </div>
             </div>

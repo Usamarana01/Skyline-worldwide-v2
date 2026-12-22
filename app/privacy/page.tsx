@@ -17,13 +17,13 @@ const sections: { heading: string; body: string[] }[] = [
     heading: 'Information we collect',
     body: [
       'We collect the details you provide to arrange and deliver transportation: your name, phone number, email address, pickup and drop-off locations, travel dates and times, flight information, passenger counts and any special instructions such as child seats, accessibility needs or meet-and-greet requests.',
-      'For corporate accounts we may also hold traveler profiles, billing contacts and approval preferences supplied by your organization.',
+      'For corporate accounts we may also hold billing contacts and authorized booker details supplied by your organization.',
     ],
   },
   {
     heading: 'How we use your information',
     body: [
-      'Your information is used to confirm reservations, dispatch and route your chauffeur, track flights, process payment, provide receipts and statements, and keep you informed about your trip. For corporate clients it is also used to produce consolidated billing and reporting.',
+      'Your information is used to confirm reservations, dispatch and route your chauffeur, track flights, process payment, provide receipts and statements, and keep you informed about your trip. For corporate clients it is also used for account billing.',
       'We may contact you by phone, text or email about an active or upcoming reservation, or to respond to a request you have made.',
     ],
   },
@@ -88,7 +88,7 @@ export default function PrivacyPage() {
               <p className="legal-lead">
                 {BUSINESS.name} has served the capital region since {BUSINESS.since}. This summary
                 explains what we collect when you book chauffeured travel, how we use it, and our
-                strict confidentiality protocols. Last updated November 2026.
+                commitment to confidentiality. Last updated November 2026.
               </p>
             </Reveal>
           </div>
@@ -125,7 +125,6 @@ export default function PrivacyPage() {
               “Discretion is not an optional feature of executive transportation. It is the
               absolute foundation.”
             </blockquote>
-            <p>Skyline Worldwide Code of Professional Conduct</p>
           </Reveal>
         </section>
 

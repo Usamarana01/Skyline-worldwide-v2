@@ -30,8 +30,8 @@ const data: DetailPageData = {
   stats: [
     { value: 'Since 2000', label: 'Capital region' },
     { value: '24/7', label: 'Dispatch' },
-    { value: '500+', label: 'Affiliate cities' },
-    { value: '1', label: 'Point of contact' },
+    { value: 'Nationwide', label: 'Affiliate network' },
+    { value: 'Custom', label: 'Wedding quotes' },
   ],
   sections: [
     {
@@ -57,7 +57,7 @@ const data: DetailPageData = {
     {
       image: SCENES.schedule,
       title: 'One timeline, one plan',
-      text: 'We build a wedding manifest with every pickup, party and vehicle, and share it with you and your planner so the transportation runs to the minute without you managing it.',
+      text: 'We plan every pickup and vehicle with you and your planner, so the transportation runs to schedule without you managing it.',
     },
     {
       image: SCENES.executive,
@@ -81,7 +81,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Do you build a timeline with our planner?',
-      a: 'We create a detailed wedding manifest with every pickup, party and vehicle, coordinate it with you and your planner, and run it to the minute on the day so you never think about logistics.',
+      a: 'Yes. We plan every pickup and vehicle with you and your planner and run it to schedule on the day.',
     },
     {
       q: 'How far in advance should we book?',

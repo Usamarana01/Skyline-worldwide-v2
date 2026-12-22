@@ -42,7 +42,7 @@ const data: DetailPageData = {
     {
       image: SCENES.quote,
       title: 'How the minimum works',
-      text: 'Hourly charter is booked against a minimum number of hours, which varies by vehicle and date. Billing runs from pickup to drop-off, so you only plan around a sensible floor.',
+      text: 'Hourly charter has a minimum booking. For sedans and SUVs in the Washington area it is three hours, billed in 30-minute increments. A positioning charge for the drive to and from your pickup may apply.',
     },
     {
       image: SCENES.tysons,
@@ -73,7 +73,7 @@ const data: DetailPageData = {
   faqs: [
     {
       q: 'Is there a minimum number of hours?',
-      a: 'Yes. Hourly charter carries a minimum booking that varies by vehicle class and date. We confirm the exact minimum when you reserve, and you can always book more time than that.',
+      a: 'Yes. Sedans and SUVs have a three-hour minimum in the Washington area. Other vehicles have their own minimums, which dispatch confirms with your quote.',
     },
     {
       q: 'What happens if I run over my booked hours?',

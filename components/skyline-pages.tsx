@@ -29,9 +29,9 @@ const pageData: Record<string, PageData> = {
     intro: 'From a single airport transfer to a multi-day roadshow, Skyline brings the same quiet precision to every movement.',
     image: SCENES.sedan,
     sections: [
-      { title: 'Corporate travel', text: 'Make every meeting, arrival and departure feel considered. Dedicated dispatch, traveler profiles and consolidated billing keep your team moving without friction.', href: '/services/corporate-transportation', image: SCENES.executive },
+      { title: 'Corporate travel', text: 'Make every meeting, arrival and departure feel considered. Dedicated dispatch and corporate account billing keep your team moving without friction.', href: '/services/corporate-transportation', image: SCENES.executive },
       { title: 'Airport transfers', text: 'Your chauffeur is tracking the flight before you land. Choose an inside greeting or a curbside pickup and tell us how much luggage to expect.', href: '/services/airport-transfers', image: SCENES.transfer },
-      { title: 'Events & roadshows', text: 'A single point of contact for the moments where timing matters most — from executive delegations to weddings and multi-stop programs.', href: '/services/events-roadshows', image: SCENES.events },
+      { title: 'Events & roadshows', text: 'One dispatch team for the moments where timing matters most — from executive delegations to weddings and multi-stop programs.', href: '/services/events-roadshows', image: SCENES.events },
       { title: 'Groups & charter', text: 'Passenger vans, shuttles and motor coaches coordinated around your itinerary, with experienced group transportation specialists behind the scenes.', href: '/services/group-transportation', image: SCENES.conference },
     ],
     related: [
@@ -47,9 +47,9 @@ const pageData: Record<string, PageData> = {
     intro: 'Arrange airport pickups, meeting transfers and multi-city trips through one corporate travel desk.',
     image: SCENES.corporate,
     sections: [
-      { title: 'Corporate accounts', text: 'One clear statement, traveler profiles, approvals and reporting that fits the way your organization works.', href: '/corporate/accounts', image: SCENES.accounts },
+      { title: 'Corporate accounts', text: 'Authorized bookers and account billing for organizations that travel often.', href: '/corporate/accounts', image: SCENES.accounts },
       { title: 'Roadshows', text: 'One itinerary, many cities and a transportation plan that stays in step with the program.', href: '/corporate/roadshows', image: SCENES.roadshow },
-      { title: 'Government & delegations', text: 'Protocol-aware, discreet service for officials, agencies and visiting delegations.', href: '/corporate/government', image: SCENES.government },
+      { title: 'Government & delegations', text: 'Discreet service for officials, agencies and visiting delegations.', href: '/corporate/government', image: SCENES.government },
       { title: 'Meetings & events', text: 'Executive meetings, conferences and hosted programs, coordinated by people who know the account.', href: '/corporate/meeting-events', image: SCENES.meeting },
     ],
     related: [
@@ -68,7 +68,7 @@ const pageData: Record<string, PageData> = {
       { title: 'Call dispatch', image: SCENES.dispatch, href: 'tel:+18667873318', text: 'Reach a real person around the clock at (866) 787-3318 or (202) 964-2112.' },
       { title: 'Request a quote', image: SCENES.quote, text: 'Share your itinerary and we will return a custom quote for your travel.' },
       { title: 'Corporate accounts', text: 'For recurring travel, roadshows and team movement, ask about a private transportation desk.', href: '/corporate/accounts', image: SCENES.accounts },
-      { title: 'Client login', text: 'Existing clients can access their account, traveler profiles and billing portal.', href: '/client-login', image: SCENES.privacy },
+      { title: 'Client login', text: 'Existing clients can access their account and upcoming reservations.', href: '/client-login', image: SCENES.privacy },
     ],
     related: [
       { eyebrow: 'Service', label: 'Corporate travel desk', href: '/corporate' },
@@ -85,7 +85,7 @@ const pageData: Record<string, PageData> = {
     sections: [
       { title: 'Built in the capital', text: 'We know the roads, the hotels, the venues and the rhythm of Washington, Maryland and Virginia.', image: SCENES.washington },
       { title: 'Human dispatch, always', text: 'Technology helps us move quickly. Experienced people make the right calls when plans change.', image: SCENES.contact },
-      { title: 'A wider network', text: 'When your itinerary takes you beyond the region, our vetted affiliate network extends the same standards to more than 500 cities.', image: SCENES.arrivals },
+      { title: 'A wider network', text: 'When your itinerary takes you beyond the region, our affiliate network can arrange chauffeured service in other US cities.', image: SCENES.arrivals },
       { title: 'Ready when you are', text: 'Day or night, a real person is available to help with the next move.', image: SCENES.hourly },
     ],
     related: [
@@ -117,10 +117,10 @@ const pageData: Record<string, PageData> = {
     eyebrow: 'Client portal',
     title: 'Your travel desk,\nwherever you are.',
     sectionTitle: 'Your account',
-    intro: 'Access saved traveler profiles, billing information and upcoming reservations through the Skyline client portal.',
+    intro: 'Access your account and upcoming reservations through the Skyline client portal.',
     image: SCENES.accounts,
     sections: [
-      { title: 'Traveler profiles', text: 'Keep preferences, frequent addresses and special instructions in one secure place.', image: SCENES.privacy },
+      { title: 'Your details', text: 'Keep your contact details and frequent addresses on your account.', image: SCENES.privacy },
       { title: 'Upcoming reservations', text: 'Review your confirmed rides and share itinerary details with your team.', image: SCENES.schedule },
       { title: 'Centralized billing', text: 'For approved corporate accounts, access statements and reservation history.', href: '/corporate/accounts', image: SCENES.quote },
       { title: 'Need access?', text: 'Call dispatch and we will help connect your account to the client portal.', image: SCENES.contact },
@@ -140,7 +140,7 @@ const pageData: Record<string, PageData> = {
     sections: [
       { title: 'Weddings', text: 'Keep the couple, wedding party and guests comfortable and on time between hotels, ceremony, reception and after-party.', href: '/events/weddings', image: SCENES.wedding },
       { title: 'Galas & black-tie', text: 'Red-carpet arrivals timed to the minute, with sedans and limousines presented to match the occasion.', href: '/events/galas', image: SCENES.gala },
-      { title: 'Conferences', text: 'Attendee shuttles, airport batching and venue loops run by one dedicated coordinator.', href: '/events/conferences', image: SCENES.conference },
+      { title: 'Conferences', text: 'Attendee shuttles, airport batching and venue loops planned with 24/7 dispatch.', href: '/events/conferences', image: SCENES.conference },
       { title: 'Private events', text: 'Birthdays, anniversaries, wine tours and nights out, booked by the hour with room to roam.', href: '/events/private-events', image: SCENES.private },
     ],
     related: [

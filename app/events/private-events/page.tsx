@@ -31,7 +31,7 @@ const data: DetailPageData = {
     { value: 'Since 2000', label: 'Capital region' },
     { value: '24/7', label: 'Dispatch' },
     { value: 'Hourly', label: 'As-directed' },
-    { value: '500+', label: 'Affiliate cities' },
+    { value: 'Nationwide', label: 'Affiliate network' },
   ],
   sections: [
     {

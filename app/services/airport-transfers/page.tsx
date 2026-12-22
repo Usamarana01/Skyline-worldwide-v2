@@ -37,7 +37,7 @@ const data: DetailPageData = {
     {
       image: SCENES.flight,
       title: 'Live flight tracking',
-      text: 'We monitor your flight from the moment it pushes back. If you land early or sit on the tarmac, your chauffeur’s timing adjusts automatically — no frantic calls, no waiting.',
+      text: 'We monitor your flight from the moment it pushes back. If you land early or late, your pickup time is adjusted to the actual arrival.',
     },
     {
       image: SCENES.greeting,

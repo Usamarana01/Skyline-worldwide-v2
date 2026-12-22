@@ -62,7 +62,7 @@ const data: DetailPageData = {
     {
       image: SCENES.sedan,
       title: 'Beyond the region',
-      text: 'Need to reach a city outside DC, Maryland or Virginia? Our affiliate network carries the same standard point-to-point service to more than 500 destinations.',
+      text: 'Need to reach a city outside DC, Maryland or Virginia? Our affiliate network can arrange point-to-point service in other US cities.',
     },
   ],
   gallery: [
@@ -85,11 +85,11 @@ const data: DetailPageData = {
     },
     {
       q: 'How far in advance should I book?',
-      a: 'Reserving a day ahead guarantees your preferred vehicle, but our 24/7 dispatch handles same-day and last-minute point-to-point requests whenever a car is available.',
+      a: 'Reserving a day ahead gives dispatch the best chance of matching your preferred vehicle, and our 24/7 dispatch handles same-day and last-minute point-to-point requests whenever a car is available.',
     },
     {
       q: 'Do you cover trips outside Washington?',
-      a: 'Our core coverage is DC, Maryland and Northern Virginia, and for journeys beyond the region our vetted affiliate network provides the same service in 500+ cities.',
+      a: 'Our core coverage is DC, Maryland and Northern Virginia, and for journeys beyond the region our affiliate network can arrange service in other US cities.',
     },
   ],
   related: [

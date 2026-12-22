@@ -6,18 +6,18 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'MTN Airport Black Car Transfer Service — Martin State Private Aviation | Skyline Worldwide',
   description:
-    'Top-tier MTN Airport Black Car Transfer Service to and from Martin State Airport (MTN) in Baltimore County, MD. Specialized private jet FBO transfers, tarmac-side meets, and luxury fleet.',
+    'Top-tier MTN Airport Black Car Transfer Service to and from Martin State Airport (MTN) in Baltimore County, MD. Private flight transfers, professional chauffeurs and a luxury fleet.',
   alternates: { canonical: '/airports/mtn' },
   openGraph: {
     title: 'MTN Airport Black Car Transfer Service | Skyline Worldwide',
     description:
-      'Premier MTN Airport Black Car Transfer Service for private aviation and corporate FBOs at Martin State Airport, MD. Professional chauffeurs and tail-number tracking.',
+      'Premier MTN Airport Black Car Transfer Service for private flights at Martin State Airport, MD. Professional chauffeurs and flight tracking.',
     images: [{ url: img(ROUTE_IMAGES['/airports/mtn'], 1200) }],
   },
 }
 
 const data: DetailPageData = {
-  eyebrow: 'Airport Transfer Service · MTN (Baltimore County · Private Aviation & FBO)',
+  eyebrow: 'Airport Transfer Service · MTN (Baltimore County · Private Aviation)',
   title: 'Martin State\nchauffeur service.',
   intro:
     'For private flights into Martin State, share your tail number and flight operator so dispatch can coordinate your pickup with the terminal.',
@@ -29,8 +29,8 @@ const data: DetailPageData = {
   ],
   stats: [
     { value: 'MTN', label: 'Martin State Airport' },
-    { value: 'Tail Number', label: 'Private Jet Flight Tracking' },
-    { value: 'Tarmac-Side', label: 'Plane-Side Apron Escorts' },
+    { value: 'Private', label: 'Flight pickups' },
+    { value: 'Custom', label: 'Trip quotes' },
     { value: '24/7', label: 'Live Executive Dispatch' },
   ],
   lead:
@@ -53,9 +53,9 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.arrivals,
-      title: 'Direct FBO & Tarmac Plane-Side Escorts',
+      title: 'Meeting point',
       text:
-        'We coordinate directly with Martin State FBO line services and your flight crew. Where airport security permits, your chauffeur stages directly on the apron beside your private jet or waits inside the private executive terminal lounge before wheels touch down.',
+        'Dispatch confirms the meeting point before your flight. Your chauffeur waits at the agreed location, and access beyond it depends on the facility.',
     },
     {
       image: SCENES.point,
@@ -65,9 +65,9 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.rear,
-      title: 'Discreet Private Aviation Protocols',
+      title: 'Discreet service',
       text:
-        'All chauffeurs assigned to Martin State transfers are vetted, confidentiality-bound, and experienced in private aviation protocols — handling luggage with utmost care, maintaining strict passenger privacy, and executing smooth departures without delay.',
+        'Professional chauffeurs help with your luggage and treat your travel details with discretion, from arrival to your destination.',
     },
   ],
   gallery: [
@@ -77,12 +77,12 @@ const data: DetailPageData = {
   ],
   faqs: [
     {
-      q: 'Can my chauffeur pick me up directly plane-side on the tarmac at Martin State?',
-      a: 'Yes. In coordination with Martin State Airport FBO operations and TSA security protocol, plane-side tarmac access is available for private jet passengers. Alternatively, we meet you immediately inside the executive terminal lounge.',
+      q: 'Where will my chauffeur meet me at Martin State?',
+      a: 'Dispatch confirms the meeting point with you before the flight. Access beyond it depends on clearance from the facility.',
     },
     {
-      q: 'Do you track private flights by tail number?',
-      a: 'Yes. Provide your aircraft tail number at booking, and our dispatch desk monitors your flight status continuously via satellite tracking, adjusting for winds and revised flight plans in real time.',
+      q: 'What if my flight is early or late?',
+      a: 'Share your flight details at booking. We track your flight and adjust pickup timing. Waiting charges may apply.',
     },
     {
       q: 'How far is Martin State Airport (MTN) from downtown Baltimore?',

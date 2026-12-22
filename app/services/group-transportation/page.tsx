@@ -6,12 +6,12 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Group Transportation Chauffeur & Black Car Service | Skyline Worldwide',
   description:
-    'Group transportation across Washington DC, Maryland and Virginia — vans, shuttles and motor coaches with a dedicated group coordinator and 24/7 dispatch since 2000.',
+    'Group transportation across Washington DC, Maryland and Virginia — vans, shuttles and motor coaches with 24/7 dispatch since 2000.',
   alternates: { canonical: '/services/group-transportation' },
   openGraph: {
     title: 'Group Transportation | Skyline Worldwide',
     description:
-      'Group transportation across Washington DC, Maryland and Virginia — vans, shuttles and motor coaches with a dedicated group coordinator and 24/7 dispatch since 2000.',
+      'Group transportation across Washington DC, Maryland and Virginia — vans, shuttles and motor coaches with 24/7 dispatch since 2000.',
     images: [{ url: img(ROUTE_IMAGES['/services/group-transportation'], 1200) }],
   },
 }
@@ -20,7 +20,7 @@ const data: DetailPageData = {
   eyebrow: 'Group transportation',
   title: 'Move the whole party\ntogether.',
   intro:
-    'From a van to a full motor coach, we keep teams, delegations and guests moving as one — comfortably, on time and with a coordinator in charge.',
+    'From a van to a full motor coach, we keep teams, delegations and guests moving as one — comfortably, on time and with dispatch in charge.',
   heroImage: ROUTE_IMAGES['/services/group-transportation'],
   breadcrumbs: [
     { label: 'Home', href: '/' },
@@ -29,7 +29,7 @@ const data: DetailPageData = {
   ],
   stats: [
     { value: 'Custom', label: 'Group size' },
-    { value: '1', label: 'Group coordinator' },
+    { value: 'DC · MD · VA', label: 'Service area' },
     { value: '24/7', label: 'Dispatch' },
     { value: 'Since 2000', label: 'Moving groups' },
   ],
@@ -56,8 +56,8 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.dispatch,
-      title: 'A dedicated group coordinator',
-      text: 'One coordinator builds the plan, manages pickups and keeps every vehicle in sequence, so your group leader makes a single call rather than chasing drivers.',
+      title: 'One dispatch team',
+      text: 'Dispatch builds the plan, manages pickups and keeps every vehicle in sequence, so your group leader makes one call rather than chasing drivers.',
     },
     {
       image: SCENES.shuttle,
@@ -86,7 +86,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Can groups travel outside the Washington region?',
-      a: 'Yes. For group travel beyond DC, Maryland and Virginia, our vetted affiliate network provides coaches and shuttles to the same standard across more than 500 cities.',
+      a: 'Yes. For group travel beyond DC, Maryland and Virginia, our affiliate network can arrange coaches and shuttles in other US cities.',
     },
   ],
   related: [
@@ -95,7 +95,7 @@ const data: DetailPageData = {
     { eyebrow: 'Fleet', label: 'Passenger Van', href: '/fleet/executive-sprinter' },
   ],
   ctaTitle: 'One group,\none plan, on time.',
-  ctaText: 'Tell us your headcount, dates and route and we will match the right vehicles and a coordinator.',
+  ctaText: 'Tell us your headcount, dates and route and we will match the right vehicles.',
 }
 
 export default function Page() {

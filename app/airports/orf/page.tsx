@@ -55,13 +55,13 @@ const data: DetailPageData = {
       image: SCENES.greeting,
       title: 'Arrival Protocol at Norfolk International',
       text:
-        'Your suited chauffeur greets you inside the arrivals terminal at baggage claim holding a personalized nameboard, assists with your luggage, and escorts you directly to your vehicle stationed in the designated ground transportation area.',
+        'Your chauffeur can greet you at baggage claim holding a name sign, assists with your luggage, and escorts you directly to your vehicle stationed in the designated ground transportation area.',
     },
     {
       image: SCENES.suv,
-      title: 'Connecting Virginia Beach & Maritime Commands',
+      title: 'Connecting Virginia Beach & Hampton Roads',
       text:
-        'We specialize in point-to-point and hourly service between Norfolk International, Naval Station Norfolk, Oceana NAS, Virginia Beach Oceanfront resorts, downtown Norfolk financial centers, Williamsburg, and Newport News shipyards.',
+        'Point-to-point and hourly service between Norfolk International, Virginia Beach oceanfront hotels, downtown Norfolk, Williamsburg and Newport News.',
     },
     {
       image: SCENES.quote,
@@ -82,11 +82,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Do you provide black car service from ORF to Virginia Beach resorts?',
-      a: 'Yes. Virginia Beach oceanfront hotels, private residences, and golf clubs are among our most requested destinations from Norfolk International. Typical drive time is approximately 25 to 35 minutes.',
-    },
-    {
-      q: 'Can Skyline Worldwide accommodate base access for military or government facilities?',
-      a: 'Yes. Our professional chauffeurs maintain proper commercial vetting and licensing, and we routinely handle transportation to Naval Station Norfolk, Little Creek, and regional defense contractor facilities.',
+      a: 'Yes. We provide transfers from Norfolk International to Virginia Beach oceanfront hotels and private residences. Typical drive time is approximately 25 to 35 minutes.',
     },
     {
       q: 'What happens if my Norfolk flight arrives late?',

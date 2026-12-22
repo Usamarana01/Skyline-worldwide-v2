@@ -55,7 +55,7 @@ const data: DetailPageData = {
       image: SCENES.greeting,
       title: 'Curbside & Terminal Baggage Claim Greeting',
       text:
-        'Reagan National’s compact layout allows prompt curbside pickup at Terminals 1 and 2 or traditional inside baggage-claim meet and greet with an executive nameboard. Your chauffeur communicates via text as soon as your aircraft wheels touch down.',
+        'Reagan National’s compact layout allows prompt curbside pickup at Terminals 1 and 2 or an inside baggage-claim meet and greet with a name sign. Your chauffeur communicates via text as soon as your aircraft wheels touch down.',
     },
     {
       image: SCENES.washington,
@@ -82,7 +82,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Does Skyline Worldwide monitor DCA flight delays?',
-      a: 'Yes. Every reservation is tethered to your flight number and monitored 24/7 in real time. If your DCA flight arrives early or is delayed by air traffic control, your chauffeur’s dispatch time adjusts automatically.',
+      a: 'Yes. We track your flight number in real time and adjust the pickup if your DCA flight arrives early or is delayed. Waiting charges may apply.',
     },
     {
       q: 'How quickly can I reach downtown Washington DC from DCA?',

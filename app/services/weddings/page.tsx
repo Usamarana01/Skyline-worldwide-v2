@@ -6,12 +6,12 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Wedding Chauffeur & Black Car Service | Skyline Worldwide',
   description:
-    'Elegant wedding transportation across Washington DC, Maryland and Virginia — for the couple, the wedding party and guest shuttles. One event desk and 24/7 dispatch since 2000.',
+    'Elegant wedding transportation across Washington DC, Maryland and Virginia — for the couple, the wedding party and guest shuttles. Custom quotes and 24/7 dispatch since 2000.',
   alternates: { canonical: '/services/weddings' },
   openGraph: {
     title: 'Weddings | Skyline Worldwide',
     description:
-      'Elegant wedding transportation across Washington DC, Maryland and Virginia — for the couple, the wedding party and guest shuttles. One event desk and 24/7 dispatch since 2000.',
+      'Elegant wedding transportation across Washington DC, Maryland and Virginia — for the couple, the wedding party and guest shuttles. Custom quotes and 24/7 dispatch since 2000.',
     images: [{ url: img(ROUTE_IMAGES['/services/weddings'], 1200) }],
   },
 }
@@ -20,7 +20,7 @@ const data: DetailPageData = {
   eyebrow: 'Weddings',
   title: 'Every arrival,\nbeautifully timed.',
   intro:
-    'Transportation planned with the same care as the day itself — from the couple’s grand arrival to the last guest home, held together by one calm point of contact.',
+    'Transportation planned with the same care as the day itself — from the couple’s grand arrival to the last guest home, coordinated by our 24/7 dispatch team.',
   heroImage: ROUTE_IMAGES['/services/weddings'],
   breadcrumbs: [
     { label: 'Home', href: '/' },
@@ -28,7 +28,7 @@ const data: DetailPageData = {
     { label: 'Weddings' },
   ],
   stats: [
-    { value: '1', label: 'Dedicated event desk' },
+    { value: 'Custom', label: 'Wedding quotes' },
     { value: '24/7', label: 'Day-of dispatch' },
     { value: 'DC · MD · VA', label: 'Venues covered' },
     { value: 'Since 2000', label: 'Celebrating with you' },
@@ -56,8 +56,8 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.dispatch,
-      title: 'One event desk',
-      text: 'A single coordinator builds the timeline with you and your planner, holds the manifest and confirms venue access, so on the day you simply enjoy it.',
+      title: 'One plan for the day',
+      text: 'Dispatch plans the transportation timeline with you and your planner and checks venue access, so on the day you simply enjoy it.',
     },
     {
       image: SCENES.schedule,
@@ -73,7 +73,7 @@ const data: DetailPageData = {
   faqs: [
     {
       q: 'How far ahead should we book wedding transportation?',
-      a: 'Popular dates book out months in advance, so we recommend reserving as soon as your venue and guest count are set. Our event desk will hold vehicles while the timeline comes together.',
+      a: 'Popular dates book out months in advance, so we recommend reserving as soon as your venue and guest count are set. Contact dispatch early to reserve the vehicles you need.',
     },
     {
       q: 'Can you move the whole guest list, not just the couple?',
