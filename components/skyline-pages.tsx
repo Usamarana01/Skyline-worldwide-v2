@@ -2,8 +2,9 @@
 
 import { SCENES, ROUTE_IMAGES } from '@/lib/scenes'
 import { ArrowUpRight } from 'lucide-react'
+import { PORTAL } from '@/lib/site'
 import { SiteFooter, SiteHeader } from '@/components/detail-page'
-import { PORTAL, PRIMARY_NAV, img } from '@/lib/site'
+import { PRIMARY_NAV, img } from '@/lib/site'
 import { Reveal, Stagger, StaggerItem, WordReveal, useHeroParallax } from '@/components/motion'
 
 

@@ -428,6 +428,16 @@ p {
   transform: rotate(8deg);
 }
 
+/* Client portal links (online booking on book.mylimobiz.com) */
+.quote-intro .quote-portal { margin-top: 14px; font-size: 14px; color: #ffffffb8; }
+.quote-portal a { color: #c9ad89; text-decoration: underline; text-underline-offset: 3px; }
+.quote-portal a:hover { color: #fff; }
+/* The phone link hides below 1600px; keep Client login until the nav runs out of room. */
+.site-header .portal-link { display: inline-flex; padding-inline: 12px; }
+@media (max-width: 1300px) {
+  .site-header .portal-link { display: none; }
+}
+
 .nav-button {
   padding: 10px 22px;
   font-family: 'Inter', sans-serif;
@@ -4543,13 +4553,3 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
 
 .inner-card .vehicle-media > div { background: center / contain no-repeat; }
 .inner-card:hover .vehicle-media > div { transform: none; }
-
-/* Client portal links (online booking on book.mylimobiz.com) */
-.quote-intro .quote-portal { margin-top: 14px; font-size: 14px; color: #ffffffb8; }
-.quote-portal a { color: #c9ad89; text-decoration: underline; text-underline-offset: 3px; }
-.quote-portal a:hover { color: #fff; }
-/* The phone link hides below 1600px; keep Client login until the nav runs out of room. */
-.site-header .portal-link { display: inline-flex; padding-inline: 12px; }
-@media (max-width: 1300px) {
-  .site-header .portal-link { display: none; }
-}
