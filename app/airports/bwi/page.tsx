@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'BWI Airport Black Car Transfer Service & Chauffeured Transportation | Skyline Worldwide',
+  title: 'BWI Airport Black Car Transfer Service & Chauffeured Transportation | Skyline Worldwide Chauffeured Transportation',
   description:
     'Top-tier BWI Airport Black Car Transfer Service to and from Baltimore-Washington International Airport (BWI). Professional chauffeurs, real-time flight tracking, and custom quotes.',
   alternates: { canonical: '/airports/bwi' },
   openGraph: {
-    title: 'BWI Airport Black Car Transfer Service | Skyline Worldwide',
+    title: 'BWI Airport Black Car Transfer Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Premier BWI Airport Black Car Transfer Service. Real-time flight tracking, 24/7 human dispatch, and luxury sedans, SUVs, and vans for Baltimore and Washington DC.',
     images: [{ url: img(ROUTE_IMAGES['/airports/bwi'], 1200) }],
@@ -90,7 +90,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Can you accommodate early morning or late night BWI flights?',
-      a: 'Absolutely. Skyline Worldwide operates a 24/7 human dispatch desk and can handle red-eye arrivals and crack-of-dawn departures with advance scheduling.',
+      a: 'Absolutely. Skyline Worldwide Chauffeured Transportation operates a 24/7 human dispatch desk and can handle red-eye arrivals and crack-of-dawn departures with advance scheduling.',
     },
   ],
   related: [

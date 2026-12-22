@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Airport Transfers Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Airport Transfers Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured airport transfers for DCA, IAD and BWI. Live flight tracking, meet-and-greet, luggage assistance and curbside coordination across the Washington region since 2000.',
   alternates: { canonical: '/services/airport-transfers' },
   openGraph: {
-    title: 'Airport Transfers | Skyline Worldwide',
+    title: 'Airport Transfers | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured airport transfers for DCA, IAD and BWI. Live flight tracking, meet-and-greet, luggage assistance and curbside coordination across the Washington region since 2000.',
     images: [{ url: img(ROUTE_IMAGES['/services/airport-transfers'], 1200) }],

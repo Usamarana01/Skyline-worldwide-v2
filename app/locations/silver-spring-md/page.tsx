@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Silver Spring MD Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Silver Spring MD Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in Silver Spring, MD — the vibrant downtown district right on the DC line. Quick access to DCA and BWI in the DC region, 24/7.',
   alternates: { canonical: '/locations/silver-spring-md' },
   openGraph: {
-    title: 'Silver Spring MD Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Silver Spring MD Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Silver Spring, MD — the downtown district on the DC line with quick DCA and BWI access, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/silver-spring-md'], 1200) }],

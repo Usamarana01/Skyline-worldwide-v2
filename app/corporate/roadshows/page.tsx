@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Investor Roadshow Transportation | Skyline Worldwide',
+  title: 'Investor Roadshow Transportation | Skyline Worldwide Chauffeured Transportation',
   description:
     'Multi-city roadshow ground transportation with one plan, tight timing between meetings and 24/7 dispatch, with an affiliate network for other US cities.',
   alternates: { canonical: '/corporate/roadshows' },
   openGraph: {
-    title: 'Roadshows | Skyline Worldwide',
+    title: 'Roadshows | Skyline Worldwide Chauffeured Transportation',
     description:
       'One plan and tight timing between meetings — dispatch that keeps step with your roadshow across every city on the itinerary.',
     images: [{ url: img(ROUTE_IMAGES['/corporate/roadshows'], 1200) }],

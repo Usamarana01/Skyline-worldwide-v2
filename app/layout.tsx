@@ -8,17 +8,17 @@ import './globals.css'
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Chauffeur & Black Car Service in Washington DC | Skyline Worldwide',
+    default: 'Chauffeur & Black Car Service in Washington DC | Skyline Worldwide Chauffeured Transportation',
     template: '%s',
   },
   description:
     'Chauffeured black car, limousine and airport transfer service in Washington DC, Maryland and Virginia since 2000. DCA, IAD and BWI transfers, 24/7 dispatch.',
-  applicationName: 'Skyline Worldwide Transportation',
+  applicationName: 'Skyline Worldwide Chauffeured Transportation',
   openGraph: {
     type: 'website',
-    siteName: 'Skyline Worldwide Transportation',
+    siteName: 'Skyline Worldwide Chauffeured Transportation',
     locale: 'en_US',
-    images: [{ url: '/heroes/capitol-fleet.webp', width: 1536, height: 1024, alt: 'Skyline Worldwide chauffeured fleet in Washington DC' }],
+    images: [{ url: '/heroes/capitol-fleet.webp', width: 1536, height: 1024, alt: 'Skyline Worldwide Chauffeured Transportation fleet in Washington DC' }],
   },
   twitter: { card: 'summary_large_image' },
   icons: {

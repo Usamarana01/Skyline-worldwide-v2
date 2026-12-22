@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Corporate Accounts | Skyline Worldwide',
+  title: 'Corporate Accounts | Skyline Worldwide Chauffeured Transportation',
   description:
     'Open a corporate chauffeur account in Washington DC, Maryland and Virginia: authorized bookers, account billing and 24/7 dispatch.',
   alternates: { canonical: '/corporate/accounts' },
   openGraph: {
-    title: 'Corporate Accounts | Skyline Worldwide',
+    title: 'Corporate Accounts | Skyline Worldwide Chauffeured Transportation',
     description:
       'Authorized bookers, account billing and 24/7 dispatch for organizations across the capital region.',
     images: [{ url: img(ROUTE_IMAGES['/corporate/accounts'], 1200) }],

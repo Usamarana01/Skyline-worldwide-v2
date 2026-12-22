@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Private Event & Celebration Transportation | Skyline Worldwide',
+  title: 'Private Event & Celebration Transportation | Skyline Worldwide Chauffeured Transportation',
   description:
     'Private event transportation in Washington DC, Maryland and Virginia — birthdays, anniversaries, nights out, Virginia wine tours and city tours by the hour.',
   alternates: { canonical: '/events/private-events' },
   openGraph: {
-    title: 'Private Events | Skyline Worldwide',
+    title: 'Private Events | Skyline Worldwide Chauffeured Transportation',
     description:
       'Birthdays, anniversaries, nights out, Virginia wine tours and city tours — a private chauffeur by the hour, as flexible as the occasion.',
     images: [{ url: img(ROUTE_IMAGES['/events/private-events'], 1200) }],

@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Airport Meet-and-Greet Car Service & Chauffeur | Skyline Worldwide',
+  title: 'Airport Meet-and-Greet Car Service & Chauffeur | Skyline Worldwide Chauffeured Transportation',
   description:
     'How Skyline’s airport meet-and-greet works, step by step: 24/7 flight tracking, a chauffeur waiting in arrivals with a name board, luggage assistance and a quiet ride home.',
   alternates: { canonical: '/airports/airport-meet-and-greet' },
   openGraph: {
-    title: 'Airport Meet-and-Greet Car Service & Chauffeur | Skyline Worldwide',
+    title: 'Airport Meet-and-Greet Car Service & Chauffeur | Skyline Worldwide Chauffeured Transportation',
     description:
       'A step-by-step look at Skyline’s airport meet-and-greet — flight tracking, a chauffeur waiting in arrivals, luggage assistance and the drive to your door.',
     images: [{ url: img(ROUTE_IMAGES['/airports/airport-meet-and-greet'], 1200) }],

@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Corporate Transportation Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Corporate Transportation Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Executive and government ground transportation in Washington DC, Maryland and Virginia. 24/7 dispatch, corporate accounts and discreet chauffeurs since 2000.',
   alternates: { canonical: '/services/corporate-transportation' },
   openGraph: {
-    title: 'Corporate Transportation | Skyline Worldwide',
+    title: 'Corporate Transportation | Skyline Worldwide Chauffeured Transportation',
     description:
       'Executive and government ground transportation in Washington DC, Maryland and Virginia. 24/7 dispatch, corporate accounts and discreet chauffeurs since 2000.',
     images: [{ url: img(ROUTE_IMAGES['/services/corporate-transportation'], 1200) }],

@@ -5,11 +5,11 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Motor Coach — Chauffeured | Skyline Worldwide',
+  title: 'Motor Coach — Chauffeured | Skyline Worldwide Chauffeured Transportation',
   description: 'Motor coach service in the Washington DC region. Share your passenger count, number of bags and sizes of bulky items. Dispatch will check seating and luggage space with the operator before you book.',
   alternates: { canonical: '/fleet/motor-coach' },
   openGraph: {
-    title: 'Motor Coach — Chauffeured | Skyline Worldwide',
+    title: 'Motor Coach — Chauffeured | Skyline Worldwide Chauffeured Transportation',
     description: 'Motor coach service in the Washington DC region. Share your passenger count, number of bags and sizes of bulky items. Dispatch will check seating and luggage space with the operator before you book.',
     images: [{ url: img(ROUTE_IMAGES['/fleet/motor-coach'], 1200) }],
   },

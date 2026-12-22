@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Government Chauffeur Service | Skyline Worldwide',
+  title: 'Government Chauffeur Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Discreet ground transportation for government offices, visiting delegations and officials in Washington DC, Maryland and Virginia with professional chauffeurs.',
   alternates: { canonical: '/corporate/government' },
   openGraph: {
-    title: 'Government Transportation | Skyline Worldwide',
+    title: 'Government Transportation | Skyline Worldwide Chauffeured Transportation',
     description:
       'Discreet chauffeur service for government offices, visiting delegations and officials across the capital region.',
     images: [{ url: img(ROUTE_IMAGES['/corporate/government'], 1200) }],

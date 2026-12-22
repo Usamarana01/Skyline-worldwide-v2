@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'IAD Airport Black Car Transfer Service — Washington Dulles | Skyline Worldwide',
+  title: 'IAD Airport Black Car Transfer Service — Washington Dulles | Skyline Worldwide Chauffeured Transportation',
   description:
     'Top-tier IAD Airport Black Car Transfer Service to and from Washington Dulles International Airport (IAD). Professional chauffeurs, real-time flight tracking, and luxury sedans, SUVs, and vans.',
   alternates: { canonical: '/airports/iad' },
   openGraph: {
-    title: 'IAD Airport Black Car Transfer Service | Skyline Worldwide',
+    title: 'IAD Airport Black Car Transfer Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Premier IAD Airport Black Car Transfer Service serving Northern Virginia, Washington DC, and Maryland with 24/7 flight tracking and executive fleet.',
     images: [{ url: img(ROUTE_IMAGES['/airports/iad'], 1200) }],

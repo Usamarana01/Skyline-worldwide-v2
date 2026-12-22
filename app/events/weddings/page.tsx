@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Wedding Transportation & Limousine Service | Skyline Worldwide',
+  title: 'Wedding Transportation & Limousine Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Elegant wedding transportation in Washington DC, Maryland and Virginia — the couple, the wedding party, guest shuttles and the after-party, all on one timeline.',
   alternates: { canonical: '/events/weddings' },
   openGraph: {
-    title: 'Wedding Transportation | Skyline Worldwide',
+    title: 'Wedding Transportation | Skyline Worldwide Chauffeured Transportation',
     description:
       'Stretch limousines, SUVs and guest shuttles for the couple, the wedding party and everyone else — coordinated on one timeline across the capital region.',
     images: [{ url: img(ROUTE_IMAGES['/events/weddings'], 1200) }],

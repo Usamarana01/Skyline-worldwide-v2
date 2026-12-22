@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'McLean VA Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'McLean VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in McLean, VA — the affluent residential community beside Tysons. Positioned between DCA and Dulles in the DC region, 24/7 dispatch.',
   alternates: { canonical: '/locations/mclean-va' },
   openGraph: {
-    title: 'McLean VA Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'McLean VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across McLean, VA — the affluent community beside Tysons, between DCA and Dulles in the DC region, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/mclean-va'], 1200) }],

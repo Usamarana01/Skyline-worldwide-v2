@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Arlington VA Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Arlington VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in Arlington, VA — Rosslyn, Clarendon, Ballston, Crystal City and Pentagon City. Five minutes to Reagan National, 24/7 dispatch.',
   alternates: { canonical: '/locations/arlington-va' },
   openGraph: {
-    title: 'Arlington VA Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Arlington VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Arlington, VA — Rosslyn, Clarendon, Ballston, Crystal City and Pentagon City. Five minutes to Reagan National, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/arlington-va'], 1200) }],

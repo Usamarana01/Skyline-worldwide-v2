@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Gala & Black-Tie Event Transportation | Skyline Worldwide',
+  title: 'Gala & Black-Tie Event Transportation | Skyline Worldwide Chauffeured Transportation',
   description:
     'Black-tie gala transportation in Washington DC — choreographed red-carpet arrivals, sedans and limousines, and guest coordination timed to the minute.',
   alternates: { canonical: '/events/galas' },
   openGraph: {
-    title: 'Gala Transportation | Skyline Worldwide',
+    title: 'Gala Transportation | Skyline Worldwide Chauffeured Transportation',
     description:
       'Choreographed red-carpet arrivals, formal sedans and limousines and seamless guest coordination for galas and black-tie events across the capital region.',
     images: [{ url: img(ROUTE_IMAGES['/events/galas'], 1200) }],

@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Tysons VA Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Tysons VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in Tysons, VA — Tysons Corner business and retail hub on the Silver Line. Minutes to Dulles in the DC region, 24/7 dispatch.',
   alternates: { canonical: '/locations/tysons-va' },
   openGraph: {
-    title: 'Tysons VA Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Tysons VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Tysons, VA — the corporate and retail hub on the Silver Line. Minutes to Dulles in the DC region, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/tysons-va'], 1200) }],
