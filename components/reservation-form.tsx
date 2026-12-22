@@ -8,9 +8,10 @@ import { Reveal } from '@/components/motion'
 import { FormTrap } from '@/components/form-trap'
 
 import { FLEET_VEHICLES } from '@/lib/fleet'
+import { NO_PREFERENCE, QUOTE_VEHICLES } from '@/lib/quote-vehicles'
 
 const TRIPS = ['Airport', 'Point to point', 'Hourly', 'Group']
-const VEHICLES = ['No preference', ...FLEET_VEHICLES.map(car => car.name)]
+const VEHICLES = [NO_PREFERENCE, ...QUOTE_VEHICLES.map(v => v.label)]
 
 type Form = {
   pickup: string
@@ -35,7 +36,7 @@ const EMPTY: Form = {
   time: '',
   flight: '',
   passengers: '1',
-  vehicle: 'No preference',
+  vehicle: NO_PREFERENCE,
   name: '',
   email: '',
   phone: '',
@@ -56,11 +57,12 @@ export function ReservationForm() {
   useEffect(() => {
     const params = new URLSearchParams(window.location.search)
     const requested = params.get('vehicle')?.toLowerCase()
-    const vehicle = FLEET_VEHICLES.find(car => car.name.toLowerCase() === requested)
-    if (vehicle) {
-      setForm(current => ({ ...current, vehicle: vehicle.name }))
-      if (vehicle.categoryId === 'sprinter') setTrip('Group')
-    }
+    const car = FLEET_VEHICLES.find(c => c.name.toLowerCase() === requested || c.id === requested)
+    const option = car
+      ? QUOTE_VEHICLES.find(v => v.fleet?.includes(car.id))
+      : QUOTE_VEHICLES.find(v => v.label.toLowerCase() === requested)
+    if (option) setForm(current => ({ ...current, vehicle: option.label }))
+    if (car?.categoryId === 'sprinter') setTrip('Group')
     const t = params.get('trip')
     if (t) {
       const match = TRIPS.find((x) => x.toLowerCase().replace(/ /g, '-') === t.toLowerCase())
