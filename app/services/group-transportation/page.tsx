@@ -92,7 +92,7 @@ const data: DetailPageData = {
   related: [
     { eyebrow: 'Service', label: 'Events & roadshows', href: '/services/events-roadshows' },
     { eyebrow: 'Service', label: 'Weddings', href: '/services/weddings' },
-    { eyebrow: 'Fleet', label: 'Passenger Van', href: '/fleet/executive-sprinter' },
+    { eyebrow: 'Fleet', label: 'Executive Sprinter', href: '/fleet/executive-sprinter' },
   ],
   ctaTitle: 'One group,\none plan, on time.',
   ctaText: 'Tell us your headcount, dates and route and we will match the right vehicles.',

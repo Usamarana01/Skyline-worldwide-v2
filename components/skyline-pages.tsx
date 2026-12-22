@@ -71,7 +71,7 @@ const pageData: Record<string, PageData> = {
     related: [
       { eyebrow: 'Service', label: 'Corporate transportation', href: '/services/corporate-transportation' },
       { eyebrow: 'Events', label: 'Conferences', href: '/events/conferences' },
-      { eyebrow: 'Fleet', label: 'Passenger Van', href: '/fleet/executive-sprinter' },
+      { eyebrow: 'Fleet', label: 'Executive Sprinter', href: '/fleet/executive-sprinter' },
     ],
   },
   contact: {

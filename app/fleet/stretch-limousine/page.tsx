@@ -27,7 +27,7 @@ const data: DetailPageData = {
   ],
   ...fleetDetails('/fleet/stretch-limousine'),
   related: [
-    { eyebrow: 'The fleet', label: 'Passenger Van', href: '/fleet/executive-sprinter' },
+    { eyebrow: 'The fleet', label: 'Executive Sprinter', href: '/fleet/executive-sprinter' },
     { eyebrow: 'Service', label: 'Weddings & events', href: '/services/weddings' },
     { eyebrow: 'Airports', label: 'Reagan National · DCA', href: '/airports/dca' },
   ],
