@@ -210,6 +210,15 @@ export function DetailPage({ data }: { data: DetailPageData }) {
               ))}
             </h1>
             <Reveal delay={0.35}><p>{data.intro}</p></Reveal>
+            <Reveal delay={0.5}>
+              <div className="fleet-hero-quick-actions">
+                <a className="hero-quote-btn" href="/quote">
+                  <span className="quote-btn-sheen" aria-hidden="true" />
+                  <span className="quote-btn-text">Get a Quote</span>
+                  <ArrowUpRight size={16} className="quote-btn-icon" aria-hidden="true" />
+                </a>
+              </div>
+            </Reveal>
           </div>
 
           {data.stats && data.stats.length > 0 && (
