@@ -139,7 +139,7 @@ export function SiteFooter() {
           © {BUSINESS.since}–2026 {BUSINESS.name}
         </span>
         <span>
-          <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>
+          <a href="/blog">Blog</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>
         </span>
       </div>
     </footer>
