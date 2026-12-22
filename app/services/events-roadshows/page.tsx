@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Events & Roadshows Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Events & Roadshows Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Multi-stop event and investor roadshow transportation in Washington DC and beyond. Multi-stop planning, venue access and 24/7 dispatch since 2000.',
   alternates: { canonical: '/services/events-roadshows' },
   openGraph: {
-    title: 'Events & Roadshows | Skyline Worldwide',
+    title: 'Events & Roadshows | Skyline Worldwide Chauffeured Transportation',
     description:
       'Multi-stop event and investor roadshow transportation in Washington DC and beyond. Multi-stop planning, venue access and 24/7 dispatch since 2000.',
     images: [{ url: img(ROUTE_IMAGES['/services/events-roadshows'], 1200) }],

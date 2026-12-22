@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'DCA Airport Black Car Transfer Service — Washington DC, Maryland & Virginia | Skyline Worldwide',
+  title: 'DCA Airport Black Car Transfer Service — Washington DC, Maryland & Virginia | Skyline Worldwide Chauffeured Transportation',
   description:
     'Premier DCA Airport Black Car Transfer Service to and from Ronald Reagan Washington National Airport (DCA), serving Washington DC, Maryland, and Virginia with professional chauffeurs and 24/7 flight tracking.',
   alternates: { canonical: '/airports/dca' },
   openGraph: {
-    title: 'DCA Airport Black Car Transfer Service | Skyline Worldwide',
+    title: 'DCA Airport Black Car Transfer Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Executive DCA Airport Black Car Transfer Service. Real-time flight tracking, curbside and baggage claim meet, serving Washington DC, Maryland, and Northern Virginia.',
     images: [{ url: img(ROUTE_IMAGES['/airports/dca'], 1200) }],
@@ -81,7 +81,7 @@ const data: DetailPageData = {
       a: 'We offer two convenient options: Inside Baggage Claim (your chauffeur meets you near the baggage carousel holding a personalized sign) or Curbside Outer Lanes (your chauffeur coordinates by SMS and pulls up to the curbside pickup zone the moment you step outside).',
     },
     {
-      q: 'Does Skyline Worldwide monitor DCA flight delays?',
+      q: 'Does Skyline Worldwide Chauffeured Transportation monitor DCA flight delays?',
       a: 'Yes. We track your flight number in real time and adjust the pickup if your DCA flight arrives early or is delayed. Waiting charges may apply.',
     },
     {

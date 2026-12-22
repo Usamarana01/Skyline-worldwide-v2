@@ -6,9 +6,9 @@ import { Reveal, Stagger, StaggerItem, WordReveal } from '@/components/motion'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Skyline Worldwide',
+  title: 'Privacy Policy | Skyline Worldwide Chauffeured Transportation',
   description:
-    'How Skyline Worldwide Transportation collects, uses and protects the information you share when booking chauffeured travel across the DC region.',
+    'How Skyline Worldwide Chauffeured Transportation collects, uses and protects the information you share when booking chauffeured travel across the DC region.',
   alternates: { canonical: '/privacy' },
 }
 

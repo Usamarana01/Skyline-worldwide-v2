@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'MTN Airport Black Car Transfer Service — Martin State Private Aviation | Skyline Worldwide',
+  title: 'MTN Airport Black Car Transfer Service — Martin State Private Aviation | Skyline Worldwide Chauffeured Transportation',
   description:
     'Top-tier MTN Airport Black Car Transfer Service to and from Martin State Airport (MTN) in Baltimore County, MD. Private flight transfers, professional chauffeurs and a luxury fleet.',
   alternates: { canonical: '/airports/mtn' },
   openGraph: {
-    title: 'MTN Airport Black Car Transfer Service | Skyline Worldwide',
+    title: 'MTN Airport Black Car Transfer Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Premier MTN Airport Black Car Transfer Service for private flights at Martin State Airport, MD. Professional chauffeurs and flight tracking.',
     images: [{ url: img(ROUTE_IMAGES['/airports/mtn'], 1200) }],

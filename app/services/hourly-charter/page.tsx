@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Hourly Charter Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Hourly Charter Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeur by the hour across Washington DC, Maryland and Virginia — for meetings, shopping, shoots and full-day itineraries. Dedicated car, flexible stops and 24/7 dispatch since 2000.',
   alternates: { canonical: '/services/hourly-charter' },
   openGraph: {
-    title: 'Hourly Charter | Skyline Worldwide',
+    title: 'Hourly Charter | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeur by the hour across Washington DC, Maryland and Virginia — for meetings, shopping, shoots and full-day itineraries. Dedicated car, flexible stops and 24/7 dispatch since 2000.',
     images: [{ url: img(ROUTE_IMAGES['/services/hourly-charter'], 1200) }],

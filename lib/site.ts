@@ -1,14 +1,14 @@
-// Central business facts + curated image library for Skyline Worldwide Transportation.
+// Central business facts + curated image library for Skyline Worldwide Chauffeured Transportation.
 // Sourced from skylineworldwidetrans.com. Keep this the single source of truth so every
 // page shares the same phone numbers, service areas and imagery.
 
 // The production domain. Used for canonical URLs, the sitemap and structured data.
 export const SITE_URL = 'https://skylineworldwidetrans.com'
 
-const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '12029642112'
+const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '17035016008'
 
 export const BUSINESS = {
-  name: 'Skyline Worldwide Transportation',
+  name: 'Skyline Worldwide Chauffeured Transportation',
   since: 2000,
   tagline: 'Competitive rates · Professional drivers · 24/7',
   phonePrimary: '(866) 787-3318',

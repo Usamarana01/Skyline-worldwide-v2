@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'RIC Airport Black Car Transfer Service — Richmond International | Skyline Worldwide',
+  title: 'RIC Airport Black Car Transfer Service — Richmond International | Skyline Worldwide Chauffeured Transportation',
   description:
     'Top-tier RIC Airport Black Car Transfer Service to and from Richmond International Airport (RIC), serving Central Virginia, the State Capitol, and intercity connections to Washington DC.',
   alternates: { canonical: '/airports/ric' },
   openGraph: {
-    title: 'RIC Airport Black Car Transfer Service | Skyline Worldwide',
+    title: 'RIC Airport Black Car Transfer Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Premier RIC Airport Black Car Transfer Service in Richmond, Virginia. Professional chauffeurs, real-time flight tracking, and luxury sedans, SUVs, and vans.',
     images: [{ url: img(ROUTE_IMAGES['/airports/ric'], 1200) }],
@@ -61,7 +61,7 @@ const data: DetailPageData = {
       image: SCENES.washington,
       title: 'Intercity Route Between Richmond & Washington DC',
       text:
-        'Skyline Worldwide handles intercity transfers between Richmond, Fredericksburg, Quantico, Northern Virginia, and Washington DC. Avoid Amtrak delays and crowded airports with door-to-door chauffeured privacy.',
+        'Skyline Worldwide Chauffeured Transportation handles intercity transfers between Richmond, Fredericksburg, Quantico, Northern Virginia, and Washington DC. Avoid Amtrak delays and crowded airports with door-to-door chauffeured privacy.',
     },
     {
       image: SCENES.quote,
@@ -85,7 +85,7 @@ const data: DetailPageData = {
       a: 'Yes. We provide direct point-to-point transfers between Richmond and Washington DC, Reagan National (DCA), Dulles (IAD), and Baltimore (BWI).',
     },
     {
-      q: 'How does Skyline Worldwide track incoming RIC flights?',
+      q: 'How does Skyline Worldwide Chauffeured Transportation track incoming RIC flights?',
       a: 'We track your flight in real time and adjust the pickup if it arrives early or is delayed. Waiting charges may apply.',
     },
     {

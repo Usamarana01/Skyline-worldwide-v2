@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Chevy Chase MD Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Chevy Chase MD Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in Chevy Chase, MD — the upscale residential community on the DC line. Quick access to Reagan National in the DC region, 24/7.',
   alternates: { canonical: '/locations/chevy-chase-md' },
   openGraph: {
-    title: 'Chevy Chase MD Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Chevy Chase MD Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Chevy Chase, MD — the upscale community on the DC line with quick access to Reagan National, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/chevy-chase-md'], 1200) }],

@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Rockville MD Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Rockville MD Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in Rockville, MD — the county seat, Rockville Town Center and the Pike District biotech corridor. DC and BWI access, 24/7 dispatch.',
   alternates: { canonical: '/locations/rockville-md' },
   openGraph: {
-    title: 'Rockville MD Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Rockville MD Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Rockville, MD — the county seat, Town Center and the Pike District biotech corridor. DC and BWI access, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/rockville-md'], 1200) }],

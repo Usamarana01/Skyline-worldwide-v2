@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Reston VA Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Reston VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in Reston, VA — Reston Town Center and the Dulles tech corridor. Minutes to Dulles Airport in the DC region, 24/7 dispatch.',
   alternates: { canonical: '/locations/reston-va' },
   openGraph: {
-    title: 'Reston VA Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Reston VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Reston, VA — Reston Town Center and the Dulles tech corridor. Minutes to Dulles in the DC region, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/reston-va'], 1200) }],

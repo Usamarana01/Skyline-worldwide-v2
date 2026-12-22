@@ -6,7 +6,7 @@ import { Reveal, Stagger, StaggerItem, WordReveal } from '@/components/motion'
 import { BUSINESS, PORTAL, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Terms & Conditions — Service Acknowledgment & Policies | Skyline Worldwide',
+  title: 'Terms & Conditions — Service Acknowledgment & Policies | Skyline Worldwide Chauffeured Transportation',
   description:
     'Terms and conditions for Skyline Worldwide Chauffeured Transportation: rates and charges, cancellation policy, pickup grace periods, payments, affiliate requirements and website terms of use.',
   alternates: { canonical: '/terms' },
@@ -25,7 +25,7 @@ export default function TermsPage() {
             className="inner-hero-image"
             style={{ backgroundImage: `url(${img(SCENES.hourly, 2200)})` }}
             role="img"
-            aria-label="Skyline Worldwide Terms and Conditions"
+            aria-label="Skyline Worldwide Chauffeured Transportation Terms and Conditions"
           />
           <div className="inner-hero-scrim" />
           <div className="inner-hero-content">
@@ -58,7 +58,7 @@ export default function TermsPage() {
             ================================================================== */}
         <section className="legal-page section-pad">
           <Stagger className="legal-body" gap={0.07}>
-            {/* Text supplied by Skyline Worldwide (Dec 2026). Keep the wording and meaning; only
+            {/* Text supplied by Skyline Worldwide Chauffeured Transportation (Dec 2026). Keep the wording and meaning; only
                 typos, spacing and capitalization were corrected when it was laid out here. */}
 
             {/* SECTION 1: SERVICE ACKNOWLEDGMENT */}
@@ -184,7 +184,8 @@ export default function TermsPage() {
                   <a href={PORTAL.newReservation} target="_blank" rel="noopener noreferrer">
                     online reservation system
                   </a>{' '}
-                  are not subject to the booking fee.
+                  and quote requests sent through our <a href="/quote">online quote form</a> are not subject to the
+                  booking fee.
                 </li>
                 <li>
                   The booking fee will only apply to cancelled reservations; reservations that proceed as scheduled will
@@ -302,7 +303,7 @@ export default function TermsPage() {
               <ul>
                 <li>The renter is responsible for any damages caused by themselves or their party during the rental period.</li>
                 <li>No smoking is allowed in vehicles.</li>
-                <li>No illegal drugs or alcohol in minibuses.</li>
+                <li>No illegal drugs or alcohol in any vehicle.</li>
                 <li>Any fines incurred will be the client&rsquo;s responsibility.</li>
                 <li>
                   <strong>Chauffeur&rsquo;s discretion:</strong> If there is misconduct, the chauffeur may terminate the
@@ -311,7 +312,7 @@ export default function TermsPage() {
                 <li><strong>Sunroof policy:</strong> Standing through the sunroof is prohibited.</li>
                 <li>A $250 maintenance fee will apply if anyone becomes sick in the vehicle.</li>
                 <li>
-                  Skyline Worldwide Transportation reserves the right to charge a minimum of $250 for cleaning or damages
+                  Skyline Worldwide Chauffeured Transportation reserves the right to charge a minimum of $250 for cleaning or damages
                   beyond normal wear and tear.
                 </li>
               </ul>
@@ -329,15 +330,15 @@ export default function TermsPage() {
 
               <h3>Pre-Authorization</h3>
               <p>
-                Before your trip, Skyline Worldwide Transportation will request a pre-authorization on your credit, debit,
+                Before your trip, Skyline Worldwide Chauffeured Transportation will request a pre-authorization on your credit, debit,
                 or prepaid account. This pre-authorization will cover the estimated total of your reservation and up to an
                 additional 50% to account for any charges beyond the initial reservation scope.
               </p>
               <p>
                 A pre-authorization is essentially a &ldquo;hold&rdquo; on funds from your bank account. It occurs when we
                 first collect your payment details but before we process the final charges for your trip. This hold
-                ensures that the provided account has sufficient funds to cover the cost of services provided by Skyline
-                Worldwide Transportation. Once the final total is processed, the pre-authorization is removed.
+                ensures that the provided account has sufficient funds to cover the cost of services provided by Skyline Worldwide
+                Chauffeured Transportation. Once the final total is processed, the pre-authorization is removed.
               </p>
               <p>
                 Please note, your trip may be canceled if we are unable to obtain a pre-authorization from the provided
@@ -448,7 +449,7 @@ export default function TermsPage() {
 
               <h3>Terms &amp; Conditions</h3>
               <p>
-                Skyline Worldwide Transportation reserves the right to update or change these terms and conditions at any
+                Skyline Worldwide Chauffeured Transportation reserves the right to update or change these terms and conditions at any
                 time. Unauthorized use of this site or its content is prohibited without prior written consent. All
                 contents and images are copyrighted. For more information, please visit:{' '}
                 <a href="https://www.skylineworldwidetrans.com">www.skylineworldwidetrans.com</a>
@@ -526,10 +527,10 @@ export default function TermsPage() {
 
               <h3>1. Acceptance</h3>
               <p>
-                Use of the Skyline Worldwide Transportation website at{' '}
+                Use of the Skyline Worldwide Chauffeured Transportation website at{' '}
                 <a href="https://www.skylineworldwidetrans.com">www.skylineworldwidetrans.com</a> (collectively, the
                 &ldquo;Web Site&rdquo;) and the on-line reservation services (the &ldquo;Services&rdquo;) provided by
-                Skyline Worldwide Transportation are subject to the terms and conditions of use set forth below
+                Skyline Worldwide Chauffeured Transportation are subject to the terms and conditions of use set forth below
                 (&ldquo;Terms of Use&rdquo;), which include the privacy policy set forth in our online{' '}
                 <a href="/privacy">privacy policy</a> and incorporated into these Terms of Use by reference. Please read
                 these Terms of Use carefully before using the Web Site or the Services. By using the Web Site or the
@@ -538,7 +539,7 @@ export default function TermsPage() {
                 represents that they have the legal capacity and authority to bind such business entity to the Terms of
                 Use. &ldquo;You&rdquo; shall refer both to the individual accessing the Web Site on behalf of a business
                 entity, if any, and any such business entity itself. If you do not agree to these Terms of Use, do not use
-                the Web Site or the Services. Skyline Worldwide Transportation may change these Terms of Use from time to
+                the Web Site or the Services. Skyline Worldwide Chauffeured Transportation may change these Terms of Use from time to
                 time without notice, and such changes will be effective on the date they are posted on the Web Site. Use of
                 the Web Site after such changes have been posted constitutes your acceptance of all such changes.
               </p>
@@ -557,10 +558,10 @@ export default function TermsPage() {
                 <li>(f) send or relay any unsolicited advertising or chain letters,</li>
                 <li>(g) exceed your permitted access or attempt to gain unauthorized access to the Web Site or any part thereof, or other accounts, computer systems or networks connected to the Web Site, through login password mining or any other means,</li>
                 <li>(h) frame any portions of the Web Site within another web site or establish links from any other web site to any page of the Web Site other than the home page, or</li>
-                <li>(i) resell use of, or access to, the Web Site or the Services to any third party without Skyline Worldwide Transportation&rsquo;s prior written consent.</li>
+                <li>(i) resell use of, or access to, the Web Site or the Services to any third party without Skyline Worldwide Chauffeured Transportation&rsquo;s prior written consent.</li>
               </ul>
               <p>
-                Skyline Worldwide Transportation reserves the right to terminate your access to the Web Site or Services at
+                Skyline Worldwide Chauffeured Transportation reserves the right to terminate your access to the Web Site or Services at
                 any time without notice if it determines, in its sole discretion, that you have abused or violated any of
                 these terms and conditions.
               </p>
@@ -568,19 +569,19 @@ export default function TermsPage() {
               <h3>3. ID Number, Password and Security</h3>
               <p>
                 You are responsible for maintaining the confidentiality of any user ID and/or password provided to you by
-                Skyline Worldwide Transportation for use in connection with the Web Site or the Services. You are solely
+                Skyline Worldwide Chauffeured Transportation for use in connection with the Web Site or the Services. You are solely
                 responsible for all activities that occur under your user ID and/or password, and you agree to notify
-                Skyline Worldwide Transportation immediately of any unauthorized use of your user ID and/or password or any
-                other breach of security related to the Web Site. Skyline Worldwide Transportation will not be liable for
+                Skyline Worldwide Chauffeured Transportation immediately of any unauthorized use of your user ID and/or password or any
+                other breach of security related to the Web Site. Skyline Worldwide Chauffeured Transportation will not be liable for
                 any loss or damage arising from your failure to safeguard your user ID and/or password or to comply with
                 this section.
               </p>
 
               <h3>4. Services</h3>
               <p>
-                Skyline Worldwide Transportation&rsquo;s provision to you of the Services may be subject to other terms,
-                conditions and restrictions set forth on the Web Site or otherwise communicated in writing to you by Skyline
-                Worldwide Transportation, including via email. The Services are subject to availability and all price
+                Skyline Worldwide Chauffeured Transportation&rsquo;s provision to you of the Services may be subject to other terms,
+                conditions and restrictions set forth on the Web Site or otherwise communicated in writing to you by Skyline Worldwide
+                Chauffeured Transportation, including via email. The Services are subject to availability and all price
                 quotes are estimates. Please refer to the frequently asked questions page for more information.
               </p>
 
@@ -588,24 +589,24 @@ export default function TermsPage() {
               <p>
                 The Web Site, certain content therein, the Services and any underlying software may be protected by
                 copyright, trademark, patent, and/or other intellectual property and proprietary rights laws and are owned
-                (along with all proprietary rights therein) by Skyline Worldwide Transportation International and its
+                (along with all proprietary rights therein) by Skyline Worldwide Chauffeured Transportation and its
                 licensors. You agree that you will not copy, distribute, republish, display, post, transmit, download, or
-                modify any content you obtain from the Web Site without Skyline Worldwide Transportation&rsquo;s prior
+                modify any content you obtain from the Web Site without Skyline Worldwide Chauffeured Transportation&rsquo;s prior
                 permission; provided, however, that you may download or print a copy of information from the Web Site for
                 your use in learning about, reserving, or using the Services.
               </p>
 
               <h3>6. Warranty Disclaimer</h3>
               <p>
-                The Web Site, the Services, and any information provided through the Web Site are provided by Skyline
-                Worldwide Transportation on an &ldquo;as is&rdquo; basis, and neither Skyline Worldwide Transportation nor
+                The Web Site, the Services, and any information provided through the Web Site are provided by Skyline Worldwide
+                Chauffeured Transportation on an &ldquo;as is&rdquo; basis, and neither Skyline Worldwide Chauffeured Transportation nor
                 its subsidiaries, partners, affiliates, vendors or subcontractors make any representations or warranties of
                 any kind, express or implied, as to the operation of the Web Site or Services or the information made
-                available by or through the Web Site or the Services. In addition, Skyline Worldwide Transportation
+                available by or through the Web Site or the Services. In addition, Skyline Worldwide Chauffeured Transportation
                 disclaims all warranties, express or implied, statutory and non-statutory, including but not limited to,
                 the implied warranties of merchantability, accuracy of information, title, quiet enjoyment, fitness for a
                 particular purpose and non-infringement, or any warranty arising from course of dealing or custom of trade.
-                Neither Skyline Worldwide Transportation nor any of its subsidiaries, partners, affiliates, vendors or
+                Neither Skyline Worldwide Chauffeured Transportation nor any of its subsidiaries, partners, affiliates, vendors or
                 subcontractors warrants that use of the Web Site will be uninterrupted, available at any time or from any
                 particular location, secure or error-free, that defects will be corrected, or that the website is free of
                 viruses or other potentially harmful components. Some jurisdictions may not allow the exclusion of certain
@@ -614,18 +615,18 @@ export default function TermsPage() {
 
               <h3>7. Limitation of Liability</h3>
               <p>
-                In no event will Skyline Worldwide Transportation, any of its subsidiaries, partners, affiliates, vendors or
+                In no event will Skyline Worldwide Chauffeured Transportation, any of its subsidiaries, partners, affiliates, vendors or
                 subcontractors, including their respective officers, directors, employees or agents, be liable for
                 indirect, incidental, special, punitive or consequential damages (including without limitation those
                 resulting from lost profits, lost data or business interruption) arising out of the use of or inability to
                 use the Web Site, the Services, or any websites linked to the Web Site, whether based on contract, tort or
-                other legal theory, and regardless of whether Skyline Worldwide Transportation knew or was advised of the
-                possibility of such damages. Skyline Worldwide Transportation&rsquo;s aggregate liability for direct damages
+                other legal theory, and regardless of whether Skyline Worldwide Chauffeured Transportation knew or was advised of the
+                possibility of such damages. Skyline Worldwide Chauffeured Transportation&rsquo;s aggregate liability for direct damages
                 arising from or relating to the Web Site or the Services (regardless of the cause of action, whether under
                 contract, tort, or other legal theory) is limited to the greater of (i) the amount paid by the user to
-                Skyline Worldwide Transportation for the specific service that is the subject of the dispute or (ii) $50.
+                Skyline Worldwide Chauffeured Transportation for the specific service that is the subject of the dispute or (ii) $50.
                 The foregoing limitations of liability are independent of, and shall apply regardless of, any failure of
-                essential purpose of any limited or exclusive remedy. You acknowledge that Skyline Worldwide Transportation
+                essential purpose of any limited or exclusive remedy. You acknowledge that Skyline Worldwide Chauffeured Transportation
                 has agreed to provide the Web Site and the Services in reliance on the exclusions of liability and
                 disclaimers of warranty set forth herein. Some jurisdictions do not allow the limitation of incidental or
                 consequential damages, so the above limitation may not apply to you.
@@ -633,13 +634,13 @@ export default function TermsPage() {
 
               <h3>8. Indemnification</h3>
               <p>
-                You agree to indemnify and hold Skyline Worldwide Transportation, its subsidiaries, partners, affiliates,
+                You agree to indemnify and hold Skyline Worldwide Chauffeured Transportation, its subsidiaries, partners, affiliates,
                 vendors, subcontractors, officers, employees, and agents harmless from any and all losses, liabilities,
                 damages and/or costs (including reasonable attorneys&rsquo; fees) arising from any third-party claims arising
                 from or related to your use of the Web Site, the Services or your violation of the Terms of Use.
               </p>
 
-              <h3>9. Communications with Skyline Worldwide Transportation</h3>
+              <h3>9. Communications with Skyline Worldwide Chauffeured Transportation</h3>
               <p>
                 Any communication or material you transmit to us by email or otherwise, including any data, questions,
                 comments, suggestions, or the like is, and will be treated as, non-confidential and non-proprietary. Except
@@ -653,7 +654,7 @@ export default function TermsPage() {
 
               <h3>10. Privacy</h3>
               <p>
-                Skyline Worldwide Transportation takes the privacy of you and your information very seriously. For further
+                Skyline Worldwide Chauffeured Transportation takes the privacy of you and your information very seriously. For further
                 information about what information we collect and how we use such information, please view our{' '}
                 <a href="/privacy">privacy policy</a>.
               </p>
@@ -667,13 +668,13 @@ export default function TermsPage() {
 
               <h3>12. Waiver Remedies</h3>
               <p>
-                The failure of Skyline Worldwide Transportation to partially or fully exercise any rights or the waiver of
-                Skyline Worldwide Transportation of any breach of these Terms of Use by you, shall not prevent a subsequent
-                exercise of such right by Skyline Worldwide Transportation or be deemed a waiver by Skyline Worldwide
+                The failure of Skyline Worldwide Chauffeured Transportation to partially or fully exercise any rights or the waiver of
+                Skyline Worldwide Chauffeured Transportation of any breach of these Terms of Use by you, shall not prevent a subsequent
+                exercise of such right by Skyline Worldwide Chauffeured Transportation or be deemed a waiver by Skyline Worldwide Chauffeured Transportation
                 Transportation of any subsequent breach by you of the same or any other term of these Terms of Use. The
-                rights and remedies of Skyline Worldwide Transportation under these Terms of Use and any other applicable
-                agreement between you and Skyline Worldwide Transportation shall be cumulative, and the exercise of any such
-                right or remedy shall not limit Skyline Worldwide Transportation&rsquo;s right to exercise any other right
+                rights and remedies of Skyline Worldwide Chauffeured Transportation under these Terms of Use and any other applicable
+                agreement between you and Skyline Worldwide Chauffeured Transportation shall be cumulative, and the exercise of any such
+                right or remedy shall not limit Skyline Worldwide Chauffeured Transportation&rsquo;s right to exercise any other right
                 or remedy.
               </p>
 
@@ -696,19 +697,19 @@ export default function TermsPage() {
 
               <h3>15. Force Majeure</h3>
               <p>
-                Skyline Worldwide Transportation shall not be responsible for damages caused by delay or failure to perform,
+                Skyline Worldwide Chauffeured Transportation shall not be responsible for damages caused by delay or failure to perform,
                 in full or in part, any of its obligations in connection with the Web Site or services, provided that there
                 is due diligence in attempted performance under the circumstances and that such delay or failure is due to
                 fire, earthquake, unusually severe weather, strikes, government sanctioned embargo, flood, act of God, act of
                 war or terrorism, act of any public authority or sovereign government, civil disorder, delay or destruction
-                caused by public carrier, or any other circumstance substantially beyond the control of Skyline Worldwide
+                caused by public carrier, or any other circumstance substantially beyond the control of Skyline Worldwide Chauffeured Transportation
                 Transportation.
               </p>
 
               <h3>16. Entire Agreement</h3>
               <p>
                 These Terms of Use and the other policies and terms set forth on the Web Site set forth the entire agreement
-                between you and Skyline Worldwide Transportation on this subject matter and supersede all other
+                between you and Skyline Worldwide Chauffeured Transportation on this subject matter and supersede all other
                 negotiations, understandings, statements and agreements between the parties.
               </p>
             </StaggerItem>

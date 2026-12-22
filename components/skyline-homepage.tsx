@@ -244,7 +244,7 @@ export function SkylineHomepage() {
           </div>
 
           {/* SINGLE-LINE TRUST HIGHLIGHTS AT THE BOTTOM OF HERO (NO BACKGROUND) */}
-          <div className="hero-trust-bar" aria-label="Skyline Worldwide credentials">
+          <div className="hero-trust-bar" aria-label="Skyline Worldwide Chauffeured Transportation credentials">
             <span>Established 2000</span>
             <i aria-hidden="true" />
             <span>Professional Chauffeurs</span>
@@ -269,7 +269,7 @@ export function SkylineHomepage() {
                   A standard set in 2000. <em>Upheld every day.</em>
                 </h2>
                 <p className="experience-lead">
-                  For over two decades, Skyline Worldwide has provided quiet, considered movement for corporate
+                  For over two decades, Skyline Worldwide Chauffeured Transportation has provided quiet, considered movement for corporate
                   leaders, government officials, and institutions whose itineraries demand perfection.
                 </p>
               </Reveal>

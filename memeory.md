@@ -123,7 +123,7 @@ Each URL links to its Next.js App Router entry file. All routes use explicit fol
 1. Home links to /quote. The /quote and /book routes share [ReservationForm](components/reservation-form.tsx). Trip options are airport, point-to-point, hourly and group. Fleet links pass the vehicle name in the vehicle query parameter. Group vehicles select Group unless a trip is specified.
 2. [POST /api/reservation](app/api/reservation/route.ts) validates tripType, pickup, date, name, phone and email. The form includes stops, luggage, timing and special requirements. It requests a quote only. Booking requires dispatch confirmation.
 3. Set RESERVATION_WEBHOOK_URL on the server. A successful webhook response returns a SKY reference. Missing configuration, timeout or a failed response returns 503 and the form offers an email draft and phone fallback. No app database is configured.
-4. WhatsApp uses the US dispatch number through [lib/site.ts](lib/site.ts). NEXT_PUBLIC_WHATSAPP_NUMBER overrides it with international digits only. An empty value disables the link.
+4. WhatsApp uses Skyline's WhatsApp number, (703) 501-6008, through [lib/site.ts](lib/site.ts). NEXT_PUBLIC_WHATSAPP_NUMBER overrides it with international digits only. An empty value disables the link.
 
 ## Development
 

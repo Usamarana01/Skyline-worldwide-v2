@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Baltimore MD Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Baltimore MD Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in Baltimore, MD — the Inner Harbor, downtown, Harbor East and Fells Point. Directly served by BWI in the DC region, 24/7 dispatch.',
   alternates: { canonical: '/locations/baltimore-md' },
   openGraph: {
-    title: 'Baltimore MD Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Baltimore MD Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Baltimore, MD — the Inner Harbor, downtown, Harbor East and Fells Point. Directly served by BWI, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/baltimore-md'], 1200) }],

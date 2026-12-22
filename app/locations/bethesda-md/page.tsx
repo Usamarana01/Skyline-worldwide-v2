@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Bethesda MD Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Bethesda MD Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in Bethesda, MD — downtown Bethesda, the NIH and the medical and biotech corridor. Close to DC with DCA and BWI access, 24/7.',
   alternates: { canonical: '/locations/bethesda-md' },
   openGraph: {
-    title: 'Bethesda MD Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Bethesda MD Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Bethesda, MD — downtown, the NIH and the biotech corridor. Close to DC with DCA and BWI access, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/bethesda-md'], 1200) }],

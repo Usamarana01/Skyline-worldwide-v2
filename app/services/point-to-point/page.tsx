@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Point-to-Point Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Point-to-Point Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'One-way and return chauffeured journeys across Washington DC, Maryland and Northern Virginia. Custom quotes, the right vehicle for the trip and 24/7 dispatch since 2000.',
   alternates: { canonical: '/services/point-to-point' },
   openGraph: {
-    title: 'Point-to-Point | Skyline Worldwide',
+    title: 'Point-to-Point | Skyline Worldwide Chauffeured Transportation',
     description:
       'One-way and return chauffeured journeys across Washington DC, Maryland and Northern Virginia. Custom quotes, the right vehicle for the trip and 24/7 dispatch since 2000.',
     images: [{ url: img(ROUTE_IMAGES['/services/point-to-point'], 1200) }],

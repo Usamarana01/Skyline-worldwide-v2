@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Meetings & Corporate Events Transportation | Skyline Worldwide',
+  title: 'Meetings & Corporate Events Transportation | Skyline Worldwide Chauffeured Transportation',
   description:
     'Ground transportation for executive meetings, conferences and hosted programs in Washington DC — hotel-to-venue shuttles, attendee movement and 24/7 dispatch.',
   alternates: { canonical: '/corporate/meeting-events' },
   openGraph: {
-    title: 'Meetings & Events | Skyline Worldwide',
+    title: 'Meetings & Events | Skyline Worldwide Chauffeured Transportation',
     description:
       'Executive meetings, conferences and hosted programs moved smoothly — shuttles between hotel and venue and coordinated attendee movement across the capital region.',
     images: [{ url: img(ROUTE_IMAGES['/corporate/meeting-events'], 1200) }],

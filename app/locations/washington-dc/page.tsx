@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Washington DC Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Washington DC Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in Washington, DC — Georgetown, Capitol Hill, Dupont Circle, downtown and the embassies. Reagan National just minutes away, 24/7.',
   alternates: { canonical: '/locations/washington-dc' },
   openGraph: {
-    title: 'Washington DC Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Washington DC Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Washington, DC — from Georgetown to Capitol Hill, embassies and downtown hotels. Reagan National minutes away, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/washington-dc'], 1200) }],

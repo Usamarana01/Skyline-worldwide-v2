@@ -121,7 +121,7 @@ export function FleetPageView() {
             className="inner-hero-image"
             style={{ backgroundImage: `url(${img(SCENES.roadshow, 2200)})` }}
             role="img"
-            aria-label="Skyline Worldwide luxury fleet"
+            aria-label="Skyline Worldwide Chauffeured Transportation luxury fleet"
           />
           <div className="inner-hero-scrim" />
           <div className="inner-hero-content">
@@ -138,7 +138,7 @@ export function FleetPageView() {
             </Reveal>
 
             <Reveal delay={0.05}>
-              <p className="eyebrow light">The Skyline Worldwide Fleet</p>
+              <p className="eyebrow light">Our Fleet</p>
             </Reveal>
 
             <h1>

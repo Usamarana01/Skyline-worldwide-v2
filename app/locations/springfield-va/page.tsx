@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Springfield VA Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Springfield VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
-    'Chauffeured black car service in Springfield, VA — home of Skyline Worldwide on the I-95 corridor. Central reach to all three DC airports, 24/7 dispatch.',
+    'Chauffeured black car service in Springfield, VA — home of Skyline Worldwide Chauffeured Transportation on the I-95 corridor. Central reach to all three DC airports, 24/7 dispatch.',
   alternates: { canonical: '/locations/springfield-va' },
   openGraph: {
-    title: 'Springfield VA Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Springfield VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Springfield, VA — our home base on the I-95 corridor with central reach to all three DC airports, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/springfield-va'], 1200) }],

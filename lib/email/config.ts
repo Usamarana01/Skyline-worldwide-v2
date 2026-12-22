@@ -4,7 +4,7 @@ import { BUSINESS } from '@/lib/site'
 // sensible defaults. EMAIL_FROM must use a domain verified in the Resend dashboard.
 export const EMAIL = {
   apiKey: process.env.RESEND_API_KEY?.trim() || '',
-  from: process.env.EMAIL_FROM?.trim() || `Skyline Worldwide <notifications@skylineworldwidetrans.com>`,
+  from: process.env.EMAIL_FROM?.trim() || `Skyline Worldwide Chauffeured Transportation <notifications@skylineworldwidetrans.com>`,
   // Inbox(es) that receive new quote requests and contact messages. Comma-separated.
   dispatchTo: (process.env.EMAIL_DISPATCH_TO?.trim() || BUSINESS.email)
     .split(',')

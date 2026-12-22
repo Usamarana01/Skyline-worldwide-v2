@@ -4,12 +4,12 @@ import { DetailPage, type DetailPageData } from '@/components/detail-page'
 import { BUSINESS, img } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Alexandria VA Chauffeur & Black Car Service | Skyline Worldwide',
+  title: 'Alexandria VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
   description:
     'Chauffeured black car service in Alexandria, VA — Old Town, King Street and the Potomac waterfront. Minutes to Reagan National in the DC region, 24/7 dispatch.',
   alternates: { canonical: '/locations/alexandria-va' },
   openGraph: {
-    title: 'Alexandria VA Chauffeur & Black Car Service | Skyline Worldwide',
+    title: 'Alexandria VA Chauffeur & Black Car Service | Skyline Worldwide Chauffeured Transportation',
     description:
       'Chauffeured black car service across Alexandria, VA — Old Town, King Street and the waterfront. Minutes to Reagan National in the DC region, 24/7.',
     images: [{ url: img(ROUTE_IMAGES['/locations/alexandria-va'], 1200) }],
