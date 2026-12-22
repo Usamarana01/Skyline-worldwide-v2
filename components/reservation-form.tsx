@@ -59,7 +59,7 @@ export function ReservationForm() {
     const requested = params.get('vehicle')?.toLowerCase()
     const car = FLEET_VEHICLES.find(c => c.name.toLowerCase() === requested || c.id === requested)
     const option = car
-      ? QUOTE_VEHICLES.find(v => v.fleet?.includes(car.id))
+      ? QUOTE_VEHICLES.find(v => v.fleet.includes(car.id))
       : QUOTE_VEHICLES.find(v => v.label.toLowerCase() === requested)
     if (option) setForm(current => ({ ...current, vehicle: option.label }))
     if (car?.categoryId === 'sprinter') setTrip('Group')
