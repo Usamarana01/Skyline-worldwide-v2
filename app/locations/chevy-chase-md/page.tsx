@@ -57,7 +57,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Recommended vehicles',
-      text: 'Executive sedans for airport transfers and solo travel, luxury SUVs for families and luggage, and 14-passenger vans for private groups heading to events across the region.',
+      text: 'Executive sedans for airport transfers and solo travel, luxury SUVs for families and luggage, and vans for private groups heading to events across the region.',
     },
   ],
   gallery: [

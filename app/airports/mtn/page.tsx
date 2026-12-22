@@ -44,7 +44,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Choose the right vehicle',
-      text: 'A sedan suits one to three travelers. For larger parties, tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
+      text: 'Tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
     },
     {
       image: SCENES.flight,
@@ -90,7 +90,7 @@ const data: DetailPageData = {
     },
     {
       q: 'What vehicles are available for private aviation transfers at MTN?',
-      a: 'We offer Mercedes-Benz S-Class sedans, Cadillac Escalade ESV and Chevrolet Suburban SUVs, and executive Mercedes 14-passenger vans.',
+      a: 'Request a sedan, SUV or passenger van. For larger groups, send your headcount and luggage details so dispatch can check bus availability.',
     },
   ],
   related: [

@@ -6,12 +6,12 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Conference & Attendee Shuttle Transportation | Skyline Worldwide',
   description:
-    'Conference transportation in Washington DC: attendee shuttles, batched airport arrivals, venue loops and motor coaches or 14-passenger vans managed by one coordinator.',
+    'Conference transportation in Washington DC: attendee shuttles, batched airport arrivals, venue loops and motor coaches or vans managed by one coordinator.',
   alternates: { canonical: '/events/conferences' },
   openGraph: {
     title: 'Conference Transportation | Skyline Worldwide',
     description:
-      'Attendee shuttles, batched airport arrivals and venue loops on motor coaches and 14-passenger vans — one coordinator for the entire conference.',
+      'Attendee shuttles, batched airport arrivals and venue loops on motor coaches and vans — one coordinator for the entire conference.',
     images: [{ url: img(ROUTE_IMAGES['/events/conferences'], 1200) }],
   },
 }
@@ -51,8 +51,8 @@ const data: DetailPageData = {
     },
     {
       image: SCENES.motorcoach,
-      title: 'Motor coaches & 14-passenger vans',
-      text: 'Motor coaches move large groups efficiently while 14-passenger vans handle VIPs, speakers and smaller breakouts — the right capacity matched to each part of the program.',
+      title: 'Motor coaches & vans',
+      text: 'Motor coaches move large groups efficiently while vans handle VIPs, speakers and smaller breakouts — the right capacity matched to each part of the program.',
     },
     {
       image: SCENES.dispatch,
@@ -77,11 +77,11 @@ const data: DetailPageData = {
     },
     {
       q: 'How do you handle hundreds of airport arrivals?',
-      a: 'We batch arrivals by time across the region’s airports, monitor flights and group attendees onto coaches or 14-passenger vans, so a wave of arrivals becomes a handful of coordinated transfers.',
+      a: 'We batch arrivals by time across the region’s airports, monitor flights and group attendees onto coaches or vans, so a wave of arrivals becomes a handful of coordinated transfers.',
     },
     {
       q: 'What size groups can you move?',
-      a: 'From small VIP and speaker groups in 14-passenger vans to several hundred attendees on motor coaches, we scale the vehicle mix and frequency to the size and shape of your program.',
+      a: 'From small VIP and speaker groups in vans to several hundred attendees on motor coaches, we scale the vehicle mix and frequency to the size and shape of your program.',
     },
     {
       q: 'Is there a single contact for the event?',

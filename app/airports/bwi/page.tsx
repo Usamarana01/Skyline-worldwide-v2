@@ -6,12 +6,12 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'BWI Airport Black Car Transfer Service & Chauffeured Transportation | Skyline Worldwide',
   description:
-    'Top-tier BWI Airport Black Car Transfer Service to and from Baltimore-Washington International Airport (BWI). Professional chauffeurs, real-time flight tracking, and competitive pricing.',
+    'Top-tier BWI Airport Black Car Transfer Service to and from Baltimore-Washington International Airport (BWI). Professional chauffeurs, real-time flight tracking, and custom quotes.',
   alternates: { canonical: '/airports/bwi' },
   openGraph: {
     title: 'BWI Airport Black Car Transfer Service | Skyline Worldwide',
     description:
-      'Premier BWI Airport Black Car Transfer Service. Real-time flight tracking, 24/7 human dispatch, and luxury sedans, SUVs, and 14-passenger vans for Baltimore and Washington DC.',
+      'Premier BWI Airport Black Car Transfer Service. Real-time flight tracking, 24/7 human dispatch, and luxury sedans, SUVs, and vans for Baltimore and Washington DC.',
     images: [{ url: img(ROUTE_IMAGES['/airports/bwi'], 1200) }],
   },
 }
@@ -44,7 +44,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Choose the right vehicle',
-      text: 'A sedan suits one to three travelers. For larger parties, tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
+      text: 'Tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
     },
     {
       image: SCENES.flight,
@@ -86,11 +86,11 @@ const data: DetailPageData = {
     },
     {
       q: 'What vehicle options are available for BWI airport transfers?',
-      a: 'Our diverse fleet includes executive sedans (Mercedes-Benz S580, Cadillac CT5), luxury SUVs (Cadillac Escalade, Chevy Suburban), 14-passenger vans, mini buses, and 56-passenger motor coaches.',
+      a: 'Request a sedan, SUV or passenger van. For larger groups, send your headcount and luggage details so dispatch can check bus availability.',
     },
     {
       q: 'Can you accommodate early morning or late night BWI flights?',
-      a: 'Absolutely. Skyline Worldwide operates a 24/7 human dispatch desk and can handle red-eye arrivals and crack-of-dawn departures with guaranteed punctuality.',
+      a: 'Absolutely. Skyline Worldwide operates a 24/7 human dispatch desk and can handle red-eye arrivals and crack-of-dawn departures with advance scheduling.',
     },
   ],
   related: [

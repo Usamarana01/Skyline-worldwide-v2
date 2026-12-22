@@ -57,7 +57,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Recommended vehicles',
-      text: 'Executive sedans for the short DCA transfer, luxury SUVs for couples and luggage, and 14-passenger vans for wedding parties or groups heading into the District for the evening.',
+      text: 'Executive sedans for the short DCA transfer, luxury SUVs for couples and luggage, and vans for wedding parties or groups heading into the District for the evening.',
     },
   ],
   gallery: [

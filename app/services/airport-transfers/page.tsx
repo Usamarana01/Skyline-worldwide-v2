@@ -57,7 +57,7 @@ const data: DetailPageData = {
     {
       image: SCENES.quote,
       title: 'Custom quotes',
-      text: 'Quotes include meet time, parking and standard wait — the number we confirm is the number you pay, with reasonable grace for delays built in.',
+      text: 'Tolls and applicable taxes are charged separately from the quoted base price. Parking, meet-and-greet and waiting fees may also apply.',
     },
     {
       image: SCENES.iad,
@@ -84,8 +84,8 @@ const data: DetailPageData = {
       a: 'Yes, meet-and-greet is available at every airport we serve. Your chauffeur waits at baggage claim or an agreed point with a name card and assists with luggage to the vehicle.',
     },
     {
-      q: 'How much wait time is included?',
-      a: 'Our airport quotes include a standard grace period after landing for deplaning and baggage. If customs or a long taxi runs over, dispatch extends the wait rather than leaving you stranded.',
+      q: 'How is waiting time billed?',
+      a: 'We track your flight and adjust pickup timing. Waiting charges may apply. Ask dispatch about the waiting policy for your pickup.',
     },
   ],
   related: [

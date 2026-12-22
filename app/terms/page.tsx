@@ -71,7 +71,7 @@ export default function TermsPage() {
                 added to the final bill.
               </p>
               <p>
-                Additional fees may apply for extra stops, tolls, meet-and-greet services, parking, waiting time, and
+                Tolls and applicable taxes are charged separately from the quoted base price. Additional fees may apply for extra stops, meet-and-greet services, parking, waiting time, and
                 phone usage.
               </p>
 

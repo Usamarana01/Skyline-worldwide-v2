@@ -57,7 +57,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Recommended vehicles',
-      text: 'Executive sedans for BWI transfers and solo travel, luxury SUVs for groups and luggage, and 14-passenger vans for conference delegations and larger groups across the harbor.',
+      text: 'Executive sedans for BWI transfers and solo travel, luxury SUVs for groups and luggage, and vans for conference delegations and larger groups across the harbor.',
     },
   ],
   gallery: [

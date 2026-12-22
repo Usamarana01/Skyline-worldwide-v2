@@ -95,7 +95,7 @@ const data: DetailPageData = {
   related: [
     { eyebrow: 'Service', label: 'Corporate transportation', href: '/services/corporate-transportation' },
     { eyebrow: 'Service', label: 'Group transportation', href: '/services/group-transportation' },
-    { eyebrow: 'Fleet', label: '14-passenger van', href: '/fleet/executive-sprinter' },
+    { eyebrow: 'Fleet', label: 'Passenger Van', href: '/fleet/executive-sprinter' },
   ],
   ctaTitle: 'Hand us the itinerary,\nkeep your focus.',
   ctaText: 'Share the dates, stops and headcount and we will return a coordinated transportation plan.',

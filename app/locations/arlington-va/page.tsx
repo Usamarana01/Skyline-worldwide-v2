@@ -57,7 +57,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Recommended vehicles',
-      text: 'Executive sedans for the quick DCA transfer, luxury SUVs for families and luggage, and 14-passenger vans for team roadshows between the Rosslyn–Ballston offices and the airport.',
+      text: 'Executive sedans for the quick DCA transfer, luxury SUVs for families and luggage, and vans for team roadshows between the Rosslyn–Ballston offices and the airport.',
     },
   ],
   gallery: [

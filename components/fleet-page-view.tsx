@@ -6,7 +6,6 @@ import {
   ArrowUpRight,
   Briefcase,
   CalendarCheck,
-  Check,
   ChevronDown,
   ChevronRight,
   Clock,
@@ -37,7 +36,7 @@ export const FLEET_CATEGORIES = [
     title: 'Executive sedan',
     count: 3,
     description:
-      'A refined, discreet cabin for up to three passengers. Ideal for airport transfers, executive travel and point-to-point service.',
+      'A quiet cabin for private trips. Ideal for airport transfers, executive travel and point-to-point service.',
     image: SCENES.sedan,
   },
   {
@@ -64,19 +63,20 @@ export const FLEET_CATEGORIES = [
     title: 'Vans & buses',
     count: 5,
     description:
-      'Compare 14-passenger vans, minibuses, shuttles and charter coaches for groups of up to 56.',
+      'Compare vans, minibuses, shuttles and charter coaches for your itinerary.',
     image: SCENES.motorcoach,
   },
 ]
 
 export const FLEET_FAQS = [
+  { q: 'Are tolls and taxes part of the base quote?', a: 'No. Tolls and applicable taxes are charged separately from the quoted base price.' },
   {
     q: 'How do I choose between an Executive Sedan and a Luxury SUV?',
-    a: 'For one or two passengers traveling with standard carry-on bags, our executive sedans (Mercedes S-Class, Cadillac CT5, Lincoln Continental) offer ideal quiet refinement. If you have 3 to 6 passengers, extensive luggage, or prefer higher ground clearance and commanding sightlines, choose our luxury SUVs (Cadillac Escalade, Chevy Suburban, GMC Yukon Denali).',
+    a: 'Consider a sedan for light luggage or an SUV for larger bags and equipment. Share your passenger count, number of bags and sizes of bulky items. Dispatch will check seating and luggage space with the operator before you book.',
   },
   {
     q: 'Can we book multiple vehicles for a corporate delegation or wedding?',
-    a: 'Yes. Our 24/7 dispatch desk routinely batches combinations of sedans, SUVs, 14-passenger vans and 56-passenger motor coaches for major summits, embassy visits, and wedding parties. A single coordinator oversees the entire manifest.',
+    a: 'Yes. Our 24/7 dispatch desk routinely batches combinations of sedans, SUVs, vans and motor coaches for major summits, embassy visits, and wedding parties. A single coordinator oversees the entire manifest.',
   },
 ]
 
@@ -269,7 +269,7 @@ export function FleetPageView() {
             </div>
           </Reveal>
 
-          <p className="fleet-note">Images illustrate vehicle classes. Dispatch confirms the model, seating and luggage space for your trip.</p>
+          <p className="fleet-note">Images illustrate vehicle classes. Dispatch checks availability, seating and luggage space for your trip. Tolls and applicable taxes are charged separately from the quoted base price.</p>
 
           {/* CATEGORY TABS / PILLS FILTER */}
           <Reveal delay={0.08}>
@@ -320,28 +320,16 @@ export function FleetPageView() {
                     </div>
 
                     <div className="fleet-info">
-                      <p className="eyebrow">{car.subtitle}</p>
                       <h3>{car.name}</h3>
                       <p className="fleet-detail-text">{car.description}</p>
 
-                      {/* Highlights list */}
-                      <div className="fleet-amenity-tags" aria-label="Vehicle amenities">
-                        {car.highlights.slice(0, 3).map((h) => (
-                          <span className="amenity-tag" key={h}>
-                            <Check size={11} /> {h}
-                          </span>
-                        ))}
-                      </div>
 
                       <div className="fleet-meta">
                         <span title="Passenger Capacity">
-                          <UsersRound size={15} /> {car.passengers === 'Ask' ? 'Seats on request' : car.passengers + ' passengers'}
+                          <UsersRound size={15} /> Passengers · Ask dispatch
                         </span>
                         <span title="Luggage Capacity">
-                          <Luggage size={15} /> {car.luggage === 'Ask' ? 'Bags on request' : car.luggage + ' bags'}
-                        </span>
-                        <span title="Discreet Protocol">
-                          <ShieldCheck size={15} /> Vetted
+                          <Luggage size={15} /> Luggage · Ask dispatch
                         </span>
                       </div>
 
@@ -355,10 +343,10 @@ export function FleetPageView() {
                         </a>
                         <a
                           className="fleet-details-link"
-                          href={car.detailHref}
+                          href={car.detailHref + "#" + car.id}
                           aria-label={`Vehicle specifications for ${car.name}`}
                         >
-                          Class Details
+                          Vehicle Details
                         </a>
                       </div>
                     </div>

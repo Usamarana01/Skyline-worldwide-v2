@@ -6,7 +6,7 @@ import { BUSINESS, img } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'IAD Airport Black Car Transfer Service — Washington Dulles | Skyline Worldwide',
   description:
-    'Top-tier IAD Airport Black Car Transfer Service to and from Washington Dulles International Airport (IAD). Professional chauffeurs, real-time flight tracking, and luxury sedans, SUVs, and 14-passenger vans.',
+    'Top-tier IAD Airport Black Car Transfer Service to and from Washington Dulles International Airport (IAD). Professional chauffeurs, real-time flight tracking, and luxury sedans, SUVs, and vans.',
   alternates: { canonical: '/airports/iad' },
   openGraph: {
     title: 'IAD Airport Black Car Transfer Service | Skyline Worldwide',
@@ -44,7 +44,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Choose the right vehicle',
-      text: 'A sedan suits one to three travelers. For larger parties, tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
+      text: 'Tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
     },
     {
       image: SCENES.flight,
@@ -82,7 +82,7 @@ const data: DetailPageData = {
     },
     {
       q: 'How do you handle international arrivals with customs and immigration at IAD?',
-      a: 'International flights at Dulles frequently experience variable customs lines. Skyline Worldwide tracks your flight touchdown and provides a complimentary 60-minute domestic / 90-minute international wait window to ensure you never feel rushed.',
+      a: 'We track your flight and adjust pickup timing. Waiting charges may apply. Ask dispatch about the waiting policy for your pickup.',
     },
     {
       q: 'Do you provide car service to private FBO terminals at Dulles?',

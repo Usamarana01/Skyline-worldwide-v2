@@ -1,6 +1,7 @@
 'use client'
 
 
+import { GroupReviews } from '@/components/group-reviews'
 import { SCENES } from '@/lib/scenes'
 import { FLEET_VEHICLES } from '@/lib/fleet'
 import { useState } from 'react'
@@ -53,7 +54,7 @@ const services = [
   {
     number: '04',
     title: 'Group & Charter',
-    text: '14-passenger vans, luxury minibuses, and motor coaches coordinated around your multi-stop itinerary.',
+    text: 'Passenger vans, luxury minibuses, and motor coaches coordinated around your multi-stop itinerary.',
     image: img(SCENES.conference),
     href: '/services/group-transportation',
   },
@@ -78,7 +79,7 @@ const howItWorksSteps = [
     step: '02',
     title: 'Confirm Your Journey',
     description:
-      'Dispatch reviews your itinerary and sends a quote. Confirm the details before booking.',
+      'Review your quote with dispatch. Tolls and applicable taxes are charged separately from the quoted base price.',
   },
   {
     step: '03',
@@ -173,7 +174,6 @@ const heroFeatures = [
   { word: '24/7', Icon: SupportIcon },
 ]
 
-const approvedGroupReviews: { quote: string; byline: string }[] = []
 
 export function SkylineHomepage() {
   const [fleetFilter, setFleetFilter] = useState('All')
@@ -306,7 +306,7 @@ export function SkylineHomepage() {
             <div>
               <p className="eyebrow">Seamless Booking</p>
               <h2>
-                How it works. <em>Simple, transparent, assured.</em>
+                How it works. <em>From quote to pickup.</em>
               </h2>
             </div>
             <span className="section-count">3-Step Process</span>
@@ -323,14 +323,7 @@ export function SkylineHomepage() {
           </Stagger>
         </section>
 
-        {approvedGroupReviews.length > 0 && (
-          <section id="testimonials" className="testimonial-section section-pad">
-            <h2>Charter bus &amp; group travel reviews</h2>
-            {approvedGroupReviews.map(review => (
-              <figure key={review.quote}><blockquote>{review.quote}</blockquote><figcaption>{review.byline}</figcaption></figure>
-            ))}
-          </section>
-        )}
+        <GroupReviews />
 
         <section id="reserve" className="closing-section section-pad">
           <Reveal>
@@ -393,20 +386,20 @@ export function SkylineHomepage() {
                   <div className="fleet-info">
                     <p className="eyebrow">{item.category}</p>
                     <h3>{item.name}</h3>
-                    <p className="fleet-detail-text">{item.categoryLabel}</p>
+                    <p className="fleet-detail-text">{item.description}</p>
                     <div className="fleet-meta">
                       <span>
-                        <UsersRound size={14} /> {item.passengers} Passengers
+                        <UsersRound size={14} /> Passengers · Ask dispatch
                       </span>
                       <span>
-                        <Luggage size={14} /> {item.luggage} Bags
+                        <Luggage size={14} /> Luggage · Ask dispatch
                       </span>
                     </div>
                     <div className="fleet-actions">
                       <a href={`/quote?vehicle=${encodeURIComponent(item.name)}`} className="fleet-reserve-link">
                         Get a Quote <ArrowUpRight size={14} />
                       </a>
-                      <a href={item.detailHref} className="fleet-details-link">
+                      <a href={item.detailHref + "#" + item.id} className="fleet-details-link">
                         Details ↗
                       </a>
                     </div>
@@ -501,6 +494,7 @@ export function SkylineHomepage() {
           </div>
         </div>
 
+        <p className="pricing-note">Tolls and applicable taxes are charged separately from the quoted base price.</p>
         <div className="footer-bottom">
           <span>
             © {BUSINESS.since}–2026 {BUSINESS.name}

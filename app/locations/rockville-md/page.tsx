@@ -57,7 +57,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Recommended vehicles',
-      text: 'Executive sedans for airport runs and solo executives, luxury SUVs for teams and luggage, and 14-passenger vans for biotech delegations or groups traveling the corridor.',
+      text: 'Executive sedans for airport runs and solo executives, luxury SUVs for teams and luggage, and vans for biotech delegations or groups traveling the corridor.',
     },
   ],
   gallery: [

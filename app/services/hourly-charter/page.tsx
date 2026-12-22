@@ -85,7 +85,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Which vehicles are available hourly?',
-      a: 'Everything from an executive sedan to a luxury SUV or 14-passenger van can be chartered by the hour. Choose based on passengers, luggage and the kind of day you are planning.',
+      a: 'Everything from an executive sedan to a luxury SUV or van can be chartered by the hour. Choose based on passengers, luggage and the kind of day you are planning.',
     },
     {
       q: 'Can I keep the same chauffeur all day?',

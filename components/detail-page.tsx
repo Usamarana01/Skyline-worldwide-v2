@@ -8,7 +8,9 @@ import { ROUTE_IMAGES } from '@/lib/scenes'
 import { BUSINESS, img } from '@/lib/site'
 import { Reveal, Stagger, StaggerItem, WordReveal, useHeroParallax, useNavbarTheme, useScrolled } from '@/components/motion'
 
-export type Feature = { image: string; title: string; text: string }
+import { GroupReviews } from '@/components/group-reviews'
+
+export type Feature = { id?: string; image: string; title: string; text: string }
 export type Stat = { label: string; value: string }
 export type Faq = { q: string; a: string }
 export type Crumb = { label: string; href?: string }
@@ -25,6 +27,7 @@ export type DetailPageData = {
   lead?: string
   stats?: Stat[]
   sections: Feature[]
+  groupReviews?: boolean
   gallery?: { src: string; alt: string }[]
   faqs?: Faq[]
   related?: RelatedLink[]
@@ -124,6 +127,7 @@ export function SiteFooter() {
           </span>
         </div>
       </div>
+      <p className="pricing-note">Tolls and applicable taxes are charged separately from the quoted base price.</p>
       <div className="footer-bottom">
         <span>
           © {BUSINESS.since}–2026 {BUSINESS.name}
@@ -237,17 +241,17 @@ export function DetailPage({ data }: { data: DetailPageData }) {
           <Stagger className="inner-grid" gap={0.09}>
             {data.sections.map((item, index) => (
               <StaggerItem className="inner-card" key={item.title}>
-                <div className="inner-card-media">
+                <div className={item.id ? "inner-card-media vehicle-media" : "inner-card-media"}>
                   <div
                     style={{ backgroundImage: `url(${img(item.image, 900)})` }}
                     aria-hidden="true"
                   />
                   <span className="inner-card-num">0{index + 1}</span>
                 </div>
-                <div className="inner-card-body">
+                <div className="inner-card-body" id={item.id}>
                   <h3>{item.title}</h3>
                   <p>{item.text}</p>
-                  <a href="/quote" className="text-link">
+                  <a href={item.id ? "/quote?vehicle=" + encodeURIComponent(item.title) : "/quote"} className="text-link">
                     Get a Quote <ArrowUpRight size={15} />
                   </a>
                 </div>
@@ -279,6 +283,8 @@ export function DetailPage({ data }: { data: DetailPageData }) {
             </Reveal>
           </section>
         )}
+
+        {data.groupReviews && <GroupReviews />}
 
         {data.faqs && data.faqs.length > 0 && (
           <section className="faq-section section-pad">

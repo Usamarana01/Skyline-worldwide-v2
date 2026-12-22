@@ -42,7 +42,7 @@ const data: DetailPageData = {
     {
       image: SCENES.dca,
       title: '02 · Your chauffeur parks and waits',
-      text: 'Rather than circling the roadway, your chauffeur parks and walks inside to the arrivals or baggage-claim area, taking position before you reach it. Wait time is already included, so there is no meter running on a delay.',
+      text: 'Rather than circling the roadway, your chauffeur parks and walks inside to the arrivals or baggage-claim area, taking position before you reach it. Parking and waiting charges may apply.',
     },
     {
       image: SCENES.greeting,
@@ -81,7 +81,7 @@ const data: DetailPageData = {
     },
     {
       q: 'What if my flight is delayed?',
-      a: 'It is covered. We track the flight live by number and your chauffeur adjusts to the actual landing time. Wait time is included in the rate, so a delay never costs you extra.',
+      a: 'We track your flight and adjust pickup timing. Waiting charges may apply. Ask dispatch about the waiting policy for your pickup.',
     },
     {
       q: 'Does meet-and-greet cost more?',

@@ -57,7 +57,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Recommended vehicles',
-      text: 'Executive sedans for IAD transfers and solo executives, luxury SUVs for small teams and luggage, and 14-passenger vans for roadshows and group moves between Tysons and Dulles.',
+      text: 'Executive sedans for IAD transfers and solo executives, luxury SUVs for small teams and luggage, and vans for roadshows and group moves between Tysons and Dulles.',
     },
   ],
   gallery: [

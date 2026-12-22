@@ -62,7 +62,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'The right vehicle',
-      text: 'Choose a sedan for two, an SUV for the family or a stretch limousine for the group — with 14-passenger vans and coaches on hand when the guest list grows.',
+      text: 'Choose a sedan for two, an SUV for the family or a stretch limousine for the group — with vans and coaches on hand when the guest list grows.',
     },
   ],
   gallery: [
@@ -81,7 +81,7 @@ const data: DetailPageData = {
     },
     {
       q: 'What vehicles can we choose from?',
-      a: 'Everything from executive sedans and luxury SUVs to stretch limousines, plus 14-passenger vans and motor coaches for larger groups — matched to your party size and the occasion.',
+      a: 'Everything from executive sedans and luxury SUVs to stretch limousines, plus vans and motor coaches for larger groups — matched to your party size and the occasion.',
     },
     {
       q: 'Can the chauffeur stay with us all evening?',

@@ -77,7 +77,7 @@ const data: DetailPageData = {
     },
     {
       q: 'What vehicles are available for events?',
-      a: 'The full fleet is available — executive sedans and SUVs for VIPs, 14-passenger vans for small groups and motor coaches for larger attendee movements — mixed to fit each part of the program.',
+      a: 'The full fleet is available — executive sedans and SUVs for VIPs, vans for small groups and motor coaches for larger attendee movements — mixed to fit each part of the program.',
     },
   ],
   related: [

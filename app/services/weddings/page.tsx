@@ -47,7 +47,7 @@ const data: DetailPageData = {
     {
       image: SCENES.shuttle,
       title: 'Guest shuttles',
-      text: 'Comfortable 14-passenger vans, shuttles and motor coaches move guests between hotels and the venue on a clear loop, so no one drives, parks or misses the first dance.',
+      text: 'Comfortable vans, shuttles and motor coaches move guests between hotels and the venue on a clear loop, so no one drives, parks or misses the first dance.',
     },
     {
       image: SCENES.events,
@@ -77,7 +77,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Can you move the whole guest list, not just the couple?',
-      a: 'Absolutely. Alongside the couple and wedding party, we run guest shuttles on a scheduled loop between hotels and the venue using 14-passenger vans, shuttles or motor coaches sized to your numbers.',
+      a: 'Absolutely. Alongside the couple and wedding party, we run guest shuttles on a scheduled loop between hotels and the venue using vans, shuttles or motor coaches sized to your numbers.',
     },
     {
       q: 'What happens if the schedule slips on the day?',

@@ -32,7 +32,7 @@ const pageData: Record<string, PageData> = {
       { title: 'Corporate travel', text: 'Make every meeting, arrival and departure feel considered. Dedicated dispatch, traveler profiles and consolidated billing keep your team moving without friction.', href: '/services/corporate-transportation', image: SCENES.executive },
       { title: 'Airport transfers', text: 'Your chauffeur is tracking the flight before you land. Choose an inside greeting or a curbside pickup and tell us how much luggage to expect.', href: '/services/airport-transfers', image: SCENES.transfer },
       { title: 'Events & roadshows', text: 'A single point of contact for the moments where timing matters most — from executive delegations to weddings and multi-stop programs.', href: '/services/events-roadshows', image: SCENES.events },
-      { title: 'Groups & charter', text: '14-passenger vans, shuttles and motor coaches coordinated around your itinerary, with experienced group transportation specialists behind the scenes.', href: '/services/group-transportation', image: SCENES.conference },
+      { title: 'Groups & charter', text: 'Passenger vans, shuttles and motor coaches coordinated around your itinerary, with experienced group transportation specialists behind the scenes.', href: '/services/group-transportation', image: SCENES.conference },
     ],
     related: [
       { eyebrow: 'Service', label: 'Point to point', href: '/services/point-to-point' },
@@ -55,7 +55,7 @@ const pageData: Record<string, PageData> = {
     related: [
       { eyebrow: 'Service', label: 'Corporate transportation', href: '/services/corporate-transportation' },
       { eyebrow: 'Events', label: 'Conferences', href: '/events/conferences' },
-      { eyebrow: 'Fleet', label: '14-passenger van', href: '/fleet/executive-sprinter' },
+      { eyebrow: 'Fleet', label: 'Passenger Van', href: '/fleet/executive-sprinter' },
     ],
   },
   contact: {

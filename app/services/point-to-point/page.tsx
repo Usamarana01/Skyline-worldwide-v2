@@ -81,7 +81,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Which vehicle should I choose?',
-      a: 'For one to three passengers with light luggage an executive sedan is ideal; add passengers or bags and we will suggest a luxury SUV. Share the details and we recommend the class.',
+      a: 'For trips with light luggage an executive sedan is ideal; add passengers or bags and we will suggest a luxury SUV. Share the details and we recommend the class.',
     },
     {
       q: 'How far in advance should I book?',

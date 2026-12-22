@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'RIC Airport Black Car Transfer Service | Skyline Worldwide',
     description:
-      'Premier RIC Airport Black Car Transfer Service in Richmond, Virginia. Professional chauffeurs, real-time flight tracking, and luxury sedans, SUVs, and 14-passenger vans.',
+      'Premier RIC Airport Black Car Transfer Service in Richmond, Virginia. Professional chauffeurs, real-time flight tracking, and luxury sedans, SUVs, and vans.',
     images: [{ url: img(ROUTE_IMAGES['/airports/ric'], 1200) }],
   },
 }
@@ -44,7 +44,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Choose the right vehicle',
-      text: 'A sedan suits one to three travelers. For larger parties, tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
+      text: 'Tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
     },
     {
       image: SCENES.flight,
@@ -90,7 +90,7 @@ const data: DetailPageData = {
     },
     {
       q: 'What types of vehicles can I book at Richmond International?',
-      a: 'Our fleet in the region includes Mercedes-Benz S-Class and Cadillac sedans, Cadillac Escalade and Chevy Suburban SUVs, 14-passenger vans, and luxury mini buses for group travel.',
+      a: 'Request a sedan, SUV or passenger van. For larger groups, send your headcount and luggage details so dispatch can check bus availability.',
     },
   ],
   related: [

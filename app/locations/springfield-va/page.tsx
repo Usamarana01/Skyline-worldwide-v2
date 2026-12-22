@@ -62,7 +62,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Recommended vehicles',
-      text: 'Executive sedans for airport runs and solo travel, luxury SUVs for families and luggage, and 14-passenger vans for group outings, weddings and corporate roadshows along the corridor.',
+      text: 'Executive sedans for airport runs and solo travel, luxury SUVs for families and luggage, and vans for group outings, weddings and corporate roadshows along the corridor.',
     },
   ],
   gallery: [

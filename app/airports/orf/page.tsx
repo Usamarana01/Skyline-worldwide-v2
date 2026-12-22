@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'ORF Airport Black Car Transfer Service | Skyline Worldwide',
     description:
-      'Premier ORF Airport Black Car Transfer Service in Norfolk and Virginia Beach. Professional chauffeurs, real-time flight tracking, and luxury sedans, SUVs, and 14-passenger vans.',
+      'Premier ORF Airport Black Car Transfer Service in Norfolk and Virginia Beach. Professional chauffeurs, real-time flight tracking, and luxury sedans, SUVs, and vans.',
     images: [{ url: img(ROUTE_IMAGES['/airports/orf'], 1200) }],
   },
 }
@@ -44,7 +44,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Choose the right vehicle',
-      text: 'A sedan suits one to three travelers. For larger parties, tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
+      text: 'Tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
     },
     {
       image: SCENES.flight,
@@ -90,7 +90,7 @@ const data: DetailPageData = {
     },
     {
       q: 'What happens if my Norfolk flight arrives late?',
-      a: 'We monitor your flight continuously through real-time radar data. Even if your flight is delayed hours or diverted, your chauffeur’s dispatch schedule updates automatically at zero added cost.',
+      a: 'We track your flight and adjust pickup timing. Waiting charges may apply. Ask dispatch about the waiting policy for your pickup.',
     },
   ],
   related: [

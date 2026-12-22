@@ -117,11 +117,11 @@ export const AIRPORT_FAQS = [
   },
   {
     q: 'What happens if my flight is delayed, early, or diverted?',
-    a: 'Skyline Worldwide monitors commercial and private aviation flight numbers in real time. We automatically adjust chauffeur staging to your actual landing time, providing generous complimentary wait windows with zero extra fees.',
+    a: 'We track your flight and adjust pickup timing. Waiting charges may apply. Ask dispatch about the waiting policy for your pickup.',
   },
   {
     q: 'Can you accommodate large group luggage or child seats?',
-    a: 'Yes. Our diverse fleet ranges from executive sedans to full-size SUVs (Escalade ESV, Suburban) and 14-passenger vans with dedicated luggage bays. Child safety seats are pre-installed upon request.',
+    a: 'Yes. Our diverse fleet ranges from executive sedans to full-size SUVs and vans with dedicated luggage bays. Child safety seats are pre-installed upon request.',
   },
 ]
 

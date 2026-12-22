@@ -57,7 +57,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Recommended vehicles',
-      text: 'Executive sedans for the short IAD transfer, luxury SUVs for groups and luggage, and 14-passenger vans for team roadshows along the corridor and out to the airport.',
+      text: 'Executive sedans for the short IAD transfer, luxury SUVs for groups and luggage, and vans for team roadshows along the corridor and out to the airport.',
     },
   ],
   gallery: [

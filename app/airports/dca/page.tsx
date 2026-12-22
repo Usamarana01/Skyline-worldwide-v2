@@ -44,7 +44,7 @@ const data: DetailPageData = {
     {
       image: SCENES.roadshow,
       title: 'Choose the right vehicle',
-      text: 'A sedan suits one to three travelers. For larger parties, tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
+      text: 'Tell us your group size and luggage count so we can match an SUV, van or coach to your itinerary.',
     },
     {
       image: SCENES.flight,
@@ -90,7 +90,7 @@ const data: DetailPageData = {
     },
     {
       q: 'Can you handle group transportation from DCA for conferences or summits?',
-      a: 'Yes. In addition to luxury sedans and SUVs, our fleet includes 14-passenger vans, 28-passenger executive shuttles, and 56-passenger motor coaches for delegations and corporate groups.',
+      a: 'Yes. In addition to luxury sedans and SUVs, our fleet includes vans, executive shuttles, and motor coaches for delegations and corporate groups.',
     },
   ],
   related: [

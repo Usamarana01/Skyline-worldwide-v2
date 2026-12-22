@@ -73,7 +73,7 @@ const data: DetailPageData = {
   faqs: [
     {
       q: 'What vehicles do you offer for weddings?',
-      a: 'From formal sedans and luxury SUVs to stretch limousines for the party and 14-passenger vans or motor coaches for guest shuttles — mixed to match the couple, the party and the guest count.',
+      a: 'From formal sedans and luxury SUVs to stretch limousines for the party and vans or motor coaches for guest shuttles — mixed to match the couple, the party and the guest count.',
     },
     {
       q: 'Can you shuttle guests between the hotel and venue?',

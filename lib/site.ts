@@ -41,7 +41,7 @@ export const PRIMARY_NAV = [
       ['Executive sedan', '/fleet/executive-sedan'],
       ['Luxury SUV', '/fleet/luxury-suv'],
       ['Stretch limousine', '/fleet/stretch-limousine'],
-      ['14-passenger van', '/fleet/executive-sprinter'],
+      ['Passenger Van', '/fleet/executive-sprinter'],
       ['Shuttles & minibuses', '/fleet/shuttle-coach'],
       ['Motor coaches', '/fleet/motor-coach'],
     ],
