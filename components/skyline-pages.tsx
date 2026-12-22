@@ -22,8 +22,8 @@ type PageData = {
   related?: Related[]
   /** Replaces the page's default Get a Quote button. */
   primary?: Action
-  /** First hero button; the hero's second button is always Get a Quote. */
-  heroAction: Action
+  /** First hero button, if any; the hero's Get a Quote button is always shown. */
+  heroAction?: Action
 }
 
 const cities = PRIMARY_NAV.find(item => item.href === '/locations')!.children
@@ -97,7 +97,6 @@ const pageData: Record<string, PageData> = {
     eyebrow: 'About Skyline',
     title: 'Chauffeuring the capital\nsince 2000.',
     sectionTitle: 'Our chauffeurs and dispatch team',
-    heroAction: { label: 'Meet the team', href: '#options' },
     intro: 'Our chauffeurs and dispatch team coordinate private rides across Washington, DC, Maryland and Virginia.',
     image: SCENES.about,
     sections: [
@@ -197,11 +196,13 @@ export function SkylinePage({ page }: { page: keyof typeof pageData }) {
             <Reveal delay={0.35}><p>{data.intro}</p></Reveal>
             <Reveal delay={0.5}>
               <div className="fleet-hero-quick-actions">
-                <a className="hero-quote-btn" href={data.heroAction.href}>
-                  <span className="quote-btn-sheen" aria-hidden="true" />
-                  <span className="quote-btn-text">{data.heroAction.label}</span>
-                  <ArrowUpRight size={16} className="quote-btn-icon" aria-hidden="true" />
-                </a>
+                {data.heroAction && (
+                  <a className="hero-quote-btn" href={data.heroAction.href}>
+                    <span className="quote-btn-sheen" aria-hidden="true" />
+                    <span className="quote-btn-text">{data.heroAction.label}</span>
+                    <ArrowUpRight size={16} className="quote-btn-icon" aria-hidden="true" />
+                  </a>
+                )}
                 <a className="hero-secondary-btn" href="/quote">
                   <span>Get a Quote</span>
                   <ArrowUpRight size={15} aria-hidden="true" />
