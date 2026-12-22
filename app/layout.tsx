@@ -10,23 +10,34 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description: 'Discreet, punctual chauffeured travel across Washington DC, Maryland and Virginia since 2000.',
-  generator: 'v0.app',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
+        url: '/favicon-32x32.png',
+        type: 'image/png',
+        sizes: '32x32',
         media: '(prefers-color-scheme: light)',
       },
       {
-        url: '/icon-dark-32x32.png',
+        url: '/favicon-16x16.png',
+        type: 'image/png',
+        sizes: '16x16',
+        media: '(prefers-color-scheme: light)',
+      },
+      {
+        url: '/favicon-dark-32x32.png',
+        type: 'image/png',
+        sizes: '32x32',
         media: '(prefers-color-scheme: dark)',
       },
       {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
+        url: '/favicon-dark-16x16.png',
+        type: 'image/png',
+        sizes: '16x16',
+        media: '(prefers-color-scheme: dark)',
       },
     ],
-    apple: '/apple-icon.png',
+    apple: '/apple-touch-icon.png',
   },
 }
 
