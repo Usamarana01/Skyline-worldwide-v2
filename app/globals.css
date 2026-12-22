@@ -4586,3 +4586,42 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
 .nationwide-section { background: var(--bg-beige-warm); }
 .nationwide-copy { max-width: 760px; margin-top: 28px; }
 .nationwide-copy p { margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: var(--text-beige-secondary); }
+
+/* Phones and small tablets: the hero photo sits behind the text as a faded
+   background, so the headline comes first instead of below the picture. */
+@media (max-width: 900px) {
+  .site-shell .hero,
+  .inner-hero.inner-hero,
+  .inner-hero.inner-hero.has-stats,
+  .inner-hero.inner-hero.legal-hero {
+    min-height: 100svh;
+    padding: calc(var(--nav-height, 70px) + 36px) 6vw 48px;
+    justify-content: center;
+  }
+  .site-shell .hero { padding-bottom: 84px; }
+  .hero .hero-image,
+  .inner-hero.inner-hero :is(.inner-hero-image, .inner-hero-scrim) {
+    inset: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .hero .hero-image,
+  .inner-hero.inner-hero .inner-hero-image {
+    aspect-ratio: auto;
+    background-size: cover;
+    background-position: 70% center;
+    mask-image: none;
+    opacity: .35;
+  }
+  .hero .hero-scrim,
+  .inner-hero.inner-hero .inner-hero-scrim {
+    display: block;
+    background: linear-gradient(180deg, #090b0d 0%, #090b0d66 22%, #090b0d40 55%, #090b0d 100%);
+  }
+  .quote-intro {
+    padding: 112px 7vw 38px;
+    background: linear-gradient(180deg, #090b0d 0%, #090b0db3 25%, #090b0d99 60%, #090b0d 100%),
+      url('/heroes/estimate.webp') center / cover no-repeat #090b0d;
+  }
+}
