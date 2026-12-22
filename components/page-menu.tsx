@@ -48,7 +48,7 @@ export function PageMenu({ onNavigate }: { onNavigate?: () => void }) {
         >
           <button
             type="button"
-            className={pathname === item.href || pathname.startsWith(item.href + '/') || item.children.some(([, href]) => href === pathname) ? 'current-section' : ''}
+            className={pathname === item.href || pathname.startsWith(item.href + '/') || item.children.some(([, href]) => href === pathname || pathname.startsWith(href + '/')) ? 'current-section' : ''}
             aria-expanded={expanded === item.href}
             aria-label={item.label + ' pages'}
             onClick={event => {
