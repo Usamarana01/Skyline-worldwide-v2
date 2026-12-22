@@ -1,5 +1,6 @@
 import { SiteHeader, SiteFooter } from '@/components/detail-page'
 import { ReservationForm } from '@/components/reservation-form'
+import { PORTAL } from '@/lib/site'
 
 export const metadata = {
   title: 'Get a Quote | Skyline Worldwide Transportation',
@@ -16,6 +17,9 @@ export default function QuotePage() {
           <p className="eyebrow light">Skyline Worldwide Transportation</p>
           <h1>Get a Quote</h1>
           <p>Send your itinerary for review. Dispatch will respond with pricing and availability. Your ride is confirmed separately.</p>
+          <p className="quote-portal">
+            Have an account? <a href={PORTAL.newReservation}>Book a new reservation online</a> or <a href={PORTAL.login}>sign in</a>.
+          </p>
         </section>
         <section className="reservation-section section-pad"><ReservationForm /></section>
       </main>

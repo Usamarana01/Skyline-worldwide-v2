@@ -19,7 +19,7 @@ import {
   UsersRound,
   X,
 } from 'lucide-react'
-import { BUSINESS, img } from '@/lib/site'
+import { BUSINESS, PORTAL, img } from '@/lib/site'
 import { SiteHeader } from '@/components/detail-page'
 import {
   Reveal,
@@ -477,7 +477,9 @@ export function SkylineHomepage() {
             <a href="/fleet/executive-sedan">Executive Sedans</a>
             <a href="/fleet/luxury-suv">Luxury SUVs</a>
             <p className="eyebrow footer-subhead">Client Portal</p>
-            <a href="/client-login">Access Portal <ArrowUpRight size={13} /></a>
+            <a href={PORTAL.newReservation}>New reservation</a>
+            <a href={PORTAL.login}>Client login</a>
+            <a href={PORTAL.createAccount}>Create account</a>
           </div>
 
           <div className="footer-column contact">

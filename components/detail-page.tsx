@@ -3,9 +3,9 @@
 import { PageMenu } from '@/components/page-menu'
 
 import { useState } from 'react'
-import { ArrowUpRight, ChevronRight, Menu, Minus, Phone, Plus, X } from 'lucide-react'
+import { ArrowUpRight, ChevronRight, Menu, Minus, Phone, Plus, UserRound, X } from 'lucide-react'
 import { ROUTE_IMAGES } from '@/lib/scenes'
-import { BUSINESS, img } from '@/lib/site'
+import { BUSINESS, PORTAL, img } from '@/lib/site'
 import { Reveal, Stagger, StaggerItem, WordReveal, useHeroParallax, useNavbarTheme, useScrolled } from '@/components/motion'
 
 import { GroupReviews } from '@/components/group-reviews'
@@ -49,6 +49,9 @@ export function SiteHeader() {
           <PageMenu />
         </nav>
         <div className="header-actions">
+          <a className="phone-link portal-link" href={PORTAL.login}>
+            <UserRound size={14} /> Client login
+          </a>
           <a className="phone-link" href={BUSINESS.phonePrimaryHref} aria-label={`Call ${BUSINESS.phonePrimary}`}>
             <Phone size={14} /> {BUSINESS.phonePrimary}
           </a>
@@ -71,6 +74,9 @@ export function SiteHeader() {
           <a href="/quote" onClick={() => setOpen(false)}>
             Get a Quote
           </a>
+          <a href={PORTAL.newReservation}>New reservation</a>
+          <a href={PORTAL.login}>Client login</a>
+          <a href={PORTAL.createAccount}>Create account</a>
           <a href="/contact">Contact dispatch</a>
           <a href={BUSINESS.phonePrimaryHref}>Call {BUSINESS.phonePrimary}</a>
         </nav>
@@ -108,10 +114,10 @@ export function SiteFooter() {
           <a href="/airports/iad">Dulles · IAD</a>
           <a href="/airports/bwi">Baltimore · BWI</a>
           <span>{BUSINESS.airports.join(' · ')}</span>
-          <p className="eyebrow footer-subhead">Client login</p>
-          <a href="/client-login">
-            Access portal <ArrowUpRight size={13} />
-          </a>
+          <p className="eyebrow footer-subhead">Client portal</p>
+          <a href={PORTAL.newReservation}>New reservation</a>
+          <a href={PORTAL.login}>Client login</a>
+          <a href={PORTAL.createAccount}>Create account</a>
         </div>
         <div className="footer-column contact">
           <p className="eyebrow">Contact</p>
