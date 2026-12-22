@@ -109,6 +109,7 @@ export const PRIMARY_NAV = [
     children: [
       ['Contact dispatch', '/contact'],
       ['Client access', '/client-login'],
+      ['Blog', '/blog'],
       ['Privacy', '/privacy'],
       ['Terms', '/terms'],
     ],
