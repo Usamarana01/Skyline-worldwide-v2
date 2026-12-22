@@ -3,11 +3,12 @@
 import { SCENES, ROUTE_IMAGES } from '@/lib/scenes'
 import { ArrowUpRight } from 'lucide-react'
 import { SiteFooter, SiteHeader } from '@/components/detail-page'
-import { PRIMARY_NAV, img } from '@/lib/site'
+import { PORTAL, PRIMARY_NAV, img } from '@/lib/site'
 import { Reveal, Stagger, StaggerItem, WordReveal, useHeroParallax } from '@/components/motion'
 
 
-type Section = { title: string; text: string; href?: string; image: string }
+type Section = { title: string; text: string; href?: string; cta?: string; image: string }
+type Action = { label: string; href: string }
 type Related = { label: string; href: string; eyebrow?: string }
 type PageData = {
   eyebrow: string
@@ -17,6 +18,8 @@ type PageData = {
   image: string
   sections: Section[]
   related?: Related[]
+  /** Replaces the page's default Get a Quote button. */
+  primary?: Action
 }
 
 const cities = PRIMARY_NAV.find(item => item.href === '/locations')!.children
@@ -117,13 +120,14 @@ const pageData: Record<string, PageData> = {
     eyebrow: 'Client portal',
     title: 'Your travel desk,\nwherever you are.',
     sectionTitle: 'Your account',
-    intro: 'Access your account and upcoming reservations through the Skyline client portal.',
+    intro: 'Sign in to book a ride and manage your reservations through the Skyline client portal.',
     image: SCENES.accounts,
+    primary: { label: 'Client login', href: PORTAL.login },
     sections: [
-      { title: 'Your details', text: 'Keep your contact details and frequent addresses on your account.', image: SCENES.privacy },
-      { title: 'Upcoming reservations', text: 'Review your confirmed rides and share itinerary details with your team.', image: SCENES.schedule },
-      { title: 'Centralized billing', text: 'For approved corporate accounts, access statements and reservation history.', href: '/corporate/accounts', image: SCENES.quote },
-      { title: 'Need access?', text: 'Call dispatch and we will help connect your account to the client portal.', image: SCENES.contact },
+      { title: 'Client login', text: 'Already have an account? Sign in to view and manage your reservations.', href: PORTAL.login, cta: 'Sign in', image: SCENES.privacy },
+      { title: 'New reservation', text: 'Book your ride online with your pickup, drop-off, date and vehicle.', href: PORTAL.newReservation, cta: 'Book online', image: SCENES.schedule },
+      { title: 'Create account', text: 'New to Skyline? Create an account to book online and keep your details on file.', href: PORTAL.createAccount, cta: 'Create account', image: SCENES.quote },
+      { title: 'Need help?', text: 'Call dispatch around the clock and we will help with your account or booking.', href: 'tel:+18667873318', image: SCENES.contact },
     ],
     related: [
       { eyebrow: 'Booking', label: 'Get a Quote', href: '/quote' },
@@ -181,8 +185,8 @@ export function SkylinePage({ page }: { page: keyof typeof pageData }) {
             <p className="eyebrow">The Skyline approach</p>
             <div className="inner-intro">
               <h2>{data.sectionTitle}</h2>
-              <a href="/quote" className="outline-button">
-                Get a Quote <ArrowUpRight size={16} />
+              <a href={data.primary?.href ?? '/quote'} className="outline-button">
+                {data.primary?.label ?? 'Get a Quote'} <ArrowUpRight size={16} />
               </a>
             </div>
           </Reveal>
@@ -197,7 +201,7 @@ export function SkylinePage({ page }: { page: keyof typeof pageData }) {
                   <h3>{page === 'corporate' ? <a href={item.href}>{item.title}</a> : item.title}</h3>
                   <p>{item.text}</p>
                   <a href={page === 'corporate' ? '/quote' : item.href ?? '/quote'} className="text-link">
-                    {page === 'corporate' || !item.href || item.href === '/quote' ? 'Get a Quote' : item.href.startsWith('tel:') ? 'Call dispatch' : 'Explore'} <ArrowUpRight size={15} />
+                    {item.cta ?? (page === 'corporate' || !item.href || item.href === '/quote' ? 'Get a Quote' : item.href.startsWith('tel:') ? 'Call dispatch' : 'Explore')} <ArrowUpRight size={15} />
                   </a>
                 </div>
               </StaggerItem>
@@ -237,8 +241,8 @@ export function SkylinePage({ page }: { page: keyof typeof pageData }) {
               <em>the easy one.</em>
             </h2>
             <div className="closing-actions">
-              <a className="nav-button" href="/quote">
-                Get a Quote <ArrowUpRight size={16} />
+              <a className="nav-button" href={data.primary?.href ?? '/quote'}>
+                {data.primary?.label ?? 'Get a Quote'} <ArrowUpRight size={16} />
               </a>
               <a className="outline-button" href="tel:+18667873318">
                 Call dispatch (866) 787-3318

@@ -4183,7 +4183,7 @@ h1 em {
   font: 400 clamp(42px, 5vw, 76px)/1.08 'Cormorant Garamond', Georgia, serif;
   margin-bottom: 24px;
 }
-.quote-intro p:last-child { max-width: 52ch; line-height: 1.65; }
+.quote-intro p:not(.eyebrow) { max-width: 52ch; line-height: 1.65; }
 .reservation-layout, .reservation-form, .field, .field select { min-width: 0; max-width: 100%; }
 .reservation-error a { text-decoration: underline; }
 
@@ -4527,7 +4527,7 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
     min-height: clamp(390px,33vw,590px);
     padding: clamp(145px,12vw,205px) 7vw 55px;
   }
-  .quote-intro p:last-child { max-width: 39vw; }
+  .quote-intro p:not(.eyebrow) { max-width: 39vw; }
 }
 
 .pricing-note { margin: 22px 0; font-size: 14px; line-height: 1.6; }
@@ -4543,3 +4543,13 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
 
 .inner-card .vehicle-media > div { background: center / contain no-repeat; }
 .inner-card:hover .vehicle-media > div { transform: none; }
+
+/* Client portal links (online booking on book.mylimobiz.com) */
+.quote-intro .quote-portal { margin-top: 14px; font-size: 14px; color: #ffffffb8; }
+.quote-portal a { color: #c9ad89; text-decoration: underline; text-underline-offset: 3px; }
+.quote-portal a:hover { color: #fff; }
+/* The phone link hides below 1600px; keep Client login until the nav runs out of room. */
+.site-header .portal-link { display: inline-flex; padding-inline: 12px; }
+@media (max-width: 1300px) {
+  .site-header .portal-link { display: none; }
+}

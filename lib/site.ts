@@ -115,3 +115,13 @@ export const img = (ref: string, w = 1800) =>
   ref.startsWith('/') || ref.startsWith('http')
     ? ref
     : `https://images.unsplash.com/${ref}?auto=format&fit=crop&w=${w}&q=85`
+
+// Skyline's online booking portal (LimoAnywhere), the same one the old site
+// linked to. Accounts, logins and new reservations all live there.
+const PORTAL_BASE = 'https://book.mylimobiz.com/v4/skylineworldwide'
+
+export const PORTAL = {
+  newReservation: PORTAL_BASE,
+  login: `${PORTAL_BASE}/Account/LoginNow`,
+  createAccount: `${PORTAL_BASE}/Account/Registration`,
+} as const
