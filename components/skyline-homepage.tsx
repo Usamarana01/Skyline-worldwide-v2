@@ -385,7 +385,6 @@ export function SkylineHomepage() {
                 <article className="fleet-card">
                   <div className="fleet-image" role="img" aria-label={item.name} style={{ backgroundImage: `url(${item.image})` }} />
                   <div className="fleet-info">
-                    <p className="eyebrow">{item.category}</p>
                     <h3>{item.name}</h3>
                     <p className="fleet-detail-text">{item.description}</p>
                     <div className="fleet-meta">

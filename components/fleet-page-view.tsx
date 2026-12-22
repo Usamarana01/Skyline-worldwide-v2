@@ -315,7 +315,6 @@ export function FleetPageView() {
                       <span className="fleet-card-number">
                         {String(FLEET_VEHICLES.indexOf(car) + 1).padStart(2, '0')}
                       </span>
-                      <span className="fleet-category-pill">{car.categoryLabel}</span>
                     </div>
 
                     <div className="fleet-info">
