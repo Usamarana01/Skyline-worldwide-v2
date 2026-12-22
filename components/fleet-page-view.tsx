@@ -27,7 +27,7 @@ import { Reveal, Stagger, StaggerItem, WordReveal, useHeroParallax } from '@/com
 // ==========================================================================
 // Shared vehicle catalog
 // ==========================================================================
-import { FLEET_VEHICLES } from '@/lib/fleet'
+import { FLEET_VEHICLES, bagLabel, passengerLabel } from '@/lib/fleet'
 
 export const FLEET_CATEGORIES = [
   {
@@ -326,10 +326,10 @@ export function FleetPageView() {
 
                       <div className="fleet-meta">
                         <span title="Passenger Capacity">
-                          <UsersRound size={15} /> Passengers · Ask dispatch
+                          <UsersRound size={15} /> {passengerLabel(car)}
                         </span>
                         <span title="Luggage Capacity">
-                          <Luggage size={15} /> Luggage · Ask dispatch
+                          <Luggage size={15} /> {bagLabel(car)}
                         </span>
                       </div>
 
