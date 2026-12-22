@@ -500,7 +500,6 @@ export function SkylineHomepage() {
           </div>
         </div>
 
-        <p className="pricing-note">Tolls and applicable taxes are charged separately from the quoted base price.</p>
         <div className="footer-bottom">
           <span>
             © {BUSINESS.since}–2026 {BUSINESS.name}
