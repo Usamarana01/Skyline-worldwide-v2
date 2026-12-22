@@ -4587,39 +4587,37 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
 .nationwide-copy { max-width: 760px; margin-top: 28px; }
 .nationwide-copy p { margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: var(--text-beige-secondary); }
 
-/* Phones and small tablets: the hero photo fills the top half of the screen
-   as a faded background, and the headline sits on top of it. Anything that
-   does not fit (stats, feature icons) continues below on the dark background. */
+/* Phones and small tablets: a full-strength photo fills the top of the first
+   screen, and the text sits in the lower half on a dark fade over its bottom. */
 @media (max-width: 900px) {
   .site-shell .hero,
   .inner-hero.inner-hero,
   .inner-hero.inner-hero.has-stats,
   .inner-hero.inner-hero.legal-hero {
-    --hero-photo: max(50svh, 340px);
-    min-height: var(--hero-photo);
-    padding: calc(var(--nav-height, 70px) + 26px) 6vw 36px;
-    justify-content: flex-start;
+    --hero-photo: 68svh;
+    min-height: 100svh;
+    padding: 96px 6vw 104px; /* clears the WhatsApp button */
+    justify-content: flex-end;
   }
-  .site-shell .hero { padding-bottom: 72px; }
+  .site-shell .hero { padding-bottom: 78px; }
   .hero .hero-image,
-  .inner-hero.inner-hero :is(.inner-hero-image, .inner-hero-scrim) {
+  .inner-hero.inner-hero .inner-hero-image {
     inset: 0 0 auto;
     top: 0;
     width: 100%;
     height: var(--hero-photo);
-  }
-  .hero .hero-image,
-  .inner-hero.inner-hero .inner-hero-image {
     aspect-ratio: auto;
     background-size: cover;
-    background-position: 70% 40%;
+    background-position: 64% 50%;
     mask-image: none;
-    opacity: .5;
+    opacity: 1;
   }
   .hero .hero-scrim,
   .inner-hero.inner-hero .inner-hero-scrim {
     display: block;
-    background: linear-gradient(180deg, #090b0d 0%, #090b0d40 30%, #090b0d59 62%, #090b0d 100%);
+    inset: 0;
+    height: auto;
+    background: linear-gradient(180deg, #090b0d 0, #090b0d00 16%, #090b0d00 32%, #090b0dd9 55%, #090b0d 68%);
   }
   .inner-hero.inner-hero .breadcrumbs { margin: 0 0 14px; }
   .inner-hero.inner-hero .inner-hero-content h1 { font-size: clamp(32px, 8.6vw, 52px); margin-bottom: 12px; }
@@ -4630,10 +4628,12 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
     padding: 14px 10px; font-size: clamp(9px, 2.6vw, 11px); gap: 6px; white-space: nowrap;
   }
   .quote-intro {
-    min-height: max(50svh, 340px);
-    padding: 104px 7vw 32px;
-    background: linear-gradient(180deg, #090b0d 0%, #090b0d80 30%, #090b0d8c 62%, #090b0d 100%) center top / 100% max(50svh, 340px) no-repeat,
-      url('/heroes/estimate.webp') center top / cover no-repeat #090b0d;
-    background-size: 100% max(50svh, 340px), auto max(50svh, 340px);
+    min-height: 80svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 96px 7vw 32px;
+    background: linear-gradient(180deg, #090b0d 0, #090b0d00 16%, #090b0d00 30%, #090b0dd9 50%, #090b0d 62%),
+      url('/heroes/estimate.webp') center top / auto 55svh no-repeat #090b0d;
   }
 }
