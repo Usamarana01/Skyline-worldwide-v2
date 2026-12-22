@@ -4540,7 +4540,6 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
   .quote-intro p:not(.eyebrow) { max-width: 39vw; }
 }
 
-.pricing-note { margin: 22px 0; font-size: 14px; line-height: 1.6; }
 .testimonial-section h2 { margin: 12px auto 20px; font-size: clamp(26px, 4vw, 48px); }
 .testimonial-section figure { max-width: 650px; margin: 32px auto; }
 .testimonial-section figcaption { margin-top: 12px; color: var(--cognac-light); }
@@ -4636,4 +4635,28 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
     background: linear-gradient(180deg, #090b0d 0, #090b0d00 16%, #090b0d00 30%, #090b0dd9 50%, #090b0d 62%),
       url('/heroes/estimate.webp') center top / auto 55svh no-repeat #090b0d;
   }
+}
+
+/* Reservation: secondary outline pill next to Get a Quote, opens online booking. */
+.site-header.nav-theme-dark .nav-button-outline {
+  background: rgba(255, 255, 255, 0.04);
+  color: #F2F0EB;
+  border: 1px solid rgba(201, 173, 137, 0.7);
+  box-shadow: none;
+}
+.site-header.nav-theme-dark .nav-button-outline:hover {
+  background: rgba(153, 125, 90, 0.24);
+  color: #FFFFFF;
+  border-color: #c9ad89;
+}
+.site-header.nav-theme-light .nav-button-outline {
+  background: transparent;
+  color: #12100E;
+  border: 1px solid #997d5a;
+  box-shadow: none;
+}
+.site-header.nav-theme-light .nav-button-outline:hover {
+  background: rgba(153, 125, 90, 0.16);
+  color: #12100E;
+  border-color: #826644;
 }

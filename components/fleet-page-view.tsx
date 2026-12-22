@@ -69,7 +69,6 @@ export const FLEET_CATEGORIES = [
 ]
 
 export const FLEET_FAQS = [
-  { q: 'Are tolls and taxes part of the base quote?', a: 'No. Tolls and applicable taxes are charged separately from the quoted base price.' },
   {
     q: 'How do I choose between an Executive Sedan and a Luxury SUV?',
     a: 'Consider a sedan for light luggage or an SUV for larger bags and equipment. Share your passenger count, number of bags and sizes of bulky items. Dispatch will check seating and luggage space with the operator before you book.',
