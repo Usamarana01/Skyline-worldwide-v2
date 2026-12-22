@@ -20,6 +20,9 @@ export const BUSINESS = {
   airports: ['DCA', 'IAD', 'BWI', 'RIC', 'ORF', 'MTN'],
 } as const
 
+// Topics offered on the Contact page form.
+export const CONTACT_TOPICS: string[] = ['General question', 'Existing reservation', 'Corporate account', 'Feedback', 'Something else']
+
 export const PRIMARY_NAV = [
   {
     label: 'Services',
