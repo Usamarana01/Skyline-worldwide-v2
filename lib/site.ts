@@ -2,6 +2,9 @@
 // Sourced from skylineworldwidetrans.com. Keep this the single source of truth so every
 // page shares the same phone numbers, service areas and imagery.
 
+// The production domain. Used for canonical URLs, the sitemap and structured data.
+export const SITE_URL = 'https://skylineworldwidetrans.com'
+
 const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '12029642112'
 
 export const BUSINESS = {
