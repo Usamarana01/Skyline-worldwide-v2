@@ -29,12 +29,11 @@ import { Reveal, Stagger, StaggerItem, WordReveal, useHeroParallax } from '@/com
 // ==========================================================================
 import { FLEET_VEHICLES, bagLabel, passengerLabel } from '@/lib/fleet'
 
-export const FLEET_CATEGORIES = [
+const CATEGORY_INFO = [
   {
     id: 'sedan' as const,
     num: '01',
     title: 'Executive sedan',
-    count: 3,
     description:
       'A quiet cabin for private trips. Ideal for airport transfers, executive travel and point-to-point service.',
     image: SCENES.sedan,
@@ -43,7 +42,6 @@ export const FLEET_CATEGORIES = [
     id: 'suv' as const,
     num: '02',
     title: 'Luxury SUV',
-    count: 3,
     description:
       'Additional space for passengers and luggage, without giving up the calm, composed experience Skyline is known for.',
     image: SCENES.suv,
@@ -51,8 +49,7 @@ export const FLEET_CATEGORIES = [
   {
     id: 'limo' as const,
     num: '03',
-    title: 'Stretch limousine',
-    count: 3,
+    title: 'Limousines',
     description:
       'For weddings, celebrations and milestone evenings — elegant presentation with room for the whole party.',
     image: SCENES.limousine,
@@ -61,12 +58,17 @@ export const FLEET_CATEGORIES = [
     id: 'sprinter' as const,
     num: '04',
     title: 'Vans & buses',
-    count: 5,
     description:
       'Compare vans, minibuses, shuttles and charter coaches for your itinerary.',
     image: SCENES.motorcoach,
   },
 ]
+
+// Counts come from the vehicle list so they stay right when vehicles change.
+export const FLEET_CATEGORIES = CATEGORY_INFO.map(cat => ({
+  ...cat,
+  count: FLEET_VEHICLES.filter(car => car.categoryId === cat.id).length,
+}))
 
 export const FLEET_FAQS = [
   {

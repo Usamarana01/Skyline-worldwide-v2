@@ -69,7 +69,7 @@ export function ReservationForm() {
     const vehicle = FLEET_VEHICLES.find(car => car.name.toLowerCase() === requested)
     if (vehicle) {
       setForm(current => ({ ...current, vehicle: vehicle.name }))
-      if (vehicle.categoryId === 'sprinter') {
+      if (vehicle.categoryId === 'sprinter' || /sprinter/i.test(vehicle.name)) {
         setTrip(/sprinter/i.test(vehicle.name) ? SPRINTER_TRIP : BUS_TRIP)
       }
     }
