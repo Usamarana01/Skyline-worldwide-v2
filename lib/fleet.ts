@@ -10,6 +10,8 @@ export type Vehicle = {
   passengers?: number | string
   /** Left out where Skyline asked not to show a bag count. */
   bags?: number | string
+  /** Cleaned-up photos of this vehicle's own interior, shown in the gallery on its detail page. */
+  interiors?: string[]
 }
 
 export function passengerLabel(car: Pick<Vehicle, 'passengers'>) {
@@ -113,6 +115,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
     description: 'For wedding parties traveling from the ceremony to a reception or photo stop.',
     detailHref: '/fleet/stretch-limousine',
     passengers: 18,
+    interiors: ['/fleet/interiors/escalade-limo-1.webp', '/fleet/interiors/escalade-limo-2.webp'],
   },
   {
     id: 'hummer-limo',
@@ -123,6 +126,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
     description: 'For celebrations with multiple pickups. Check venue access and turning space with dispatch.',
     detailHref: '/fleet/stretch-limousine',
     passengers: 18,
+    interiors: ['/fleet/interiors/hummer-limo-1.webp', '/fleet/interiors/hummer-limo-2.webp', '/fleet/interiors/hummer-limo-3.webp'],
   },
   {
     id: 'lincoln-limo',
@@ -134,10 +138,11 @@ export const FLEET_VEHICLES: Vehicle[] = [
     detailHref: '/fleet/stretch-limousine',
     passengers: 8,
     bags: 3,
+    interiors: ['/fleet/interiors/lincoln-mkt-1.webp', '/fleet/interiors/lincoln-mkt-2.webp'],
   },
 
   // ------------------------------------------------------------------------
-  // CATEGORY 04: SPRINTERS, COACHES & SHUTTLES (5)
+  // CATEGORY 04: SPRINTERS, COACHES & SHUTTLES (6)
   // ------------------------------------------------------------------------
   {
     id: 'mercedes-sprinter-van',
@@ -149,6 +154,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
     detailHref: '/fleet/executive-sprinter',
     passengers: 14,
     bags: 14,
+    interiors: ['/fleet/interiors/sprinter-van-2.webp', '/fleet/interiors/sprinter-van-1.webp'],
   },
   {
     id: 'sprinter-limousine',
@@ -159,7 +165,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
     description: 'For a group night out, wedding party or celebration that wants limousine seating, custom lighting and a TV with surround sound in one van.',
     detailHref: '/fleet/executive-sprinter',
     passengers: 14,
-    bags: 14,
+    interiors: ['/fleet/interiors/sprinter-limo-1.webp', '/fleet/interiors/sprinter-limo-2.webp'],
   },
   {
     id: 'shuttle-bus',
@@ -171,6 +177,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
     detailHref: '/fleet/shuttle-coach',
     passengers: '28–39',
     bags: '28–39',
+    interiors: ['/fleet/interiors/shuttle-bus-1.webp', '/fleet/interiors/shuttle-bus-2.webp'],
   },
   {
     id: 'minibus',
@@ -182,6 +189,18 @@ export const FLEET_VEHICLES: Vehicle[] = [
     detailHref: '/fleet/shuttle-coach',
     passengers: 24,
     bags: 24,
+    interiors: ['/fleet/interiors/minibus-1.webp'],
+  },
+  {
+    id: 'party-bus',
+    categoryId: 'sprinter',
+    categoryLabel: 'Party Bus',
+    name: 'Party Bus',
+    image: '/fleet/party-bus.webp',
+    description: 'For birthdays, proms, bachelor and bachelorette parties and nights out, with wraparound lounge seating and party lighting.',
+    detailHref: '/fleet/shuttle-coach',
+    passengers: 36,
+    interiors: ['/fleet/interiors/party-bus-1.webp', '/fleet/interiors/party-bus-2.webp'],
   },
   {
     id: 'charter-bus',
@@ -193,6 +212,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
     detailHref: '/fleet/motor-coach',
     passengers: 55,
     bags: 55,
+    interiors: ['/fleet/interiors/charter-bus-1.webp', '/fleet/interiors/charter-bus-2.webp'],
   },
 ]
 
@@ -204,6 +224,10 @@ export function fleetDetails(route: string) {
       image: car.image,
       text: [car.description, capacityText(car)].filter(Boolean).join(' '),
     })),
+    gallery: FLEET_VEHICLES.filter(car => car.detailHref === route).flatMap(car =>
+      (car.interiors ?? []).map((src, i) => ({ src, alt: `${car.name} interior, photo ${i + 1}`, caption: car.name })),
+    ),
+    galleryHeading: { eyebrow: 'Inside the vehicles', title: 'Step inside', em: 'before you book.' },
     faqs: [
       { q: 'How many passengers and bags can travel together?', a: 'Share your passenger count, number of bags and sizes of bulky items. Dispatch will check seating and luggage space with the operator before you book.' },
       { q: 'Can I request a specific vehicle?', a: 'Tell dispatch which features you need. Photos are illustrative and the model and equipment depend on operator availability.' },
