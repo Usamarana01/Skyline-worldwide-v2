@@ -4860,3 +4860,21 @@ body:has(.mobile-menu) .whatsapp-icon { visibility: hidden; }
 .blog-prose ul { list-style: disc; }
 .blog-prose ol { list-style: decimal; }
 .blog-card-body .text-link { display: inline-flex; align-items: center; gap: 6px; }
+
+/* Fleet sub-pages: interior photos of each vehicle, with its name */
+.gallery-grid.fleet-gallery .gallery-item {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.gallery-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 16px 12px;
+  background: linear-gradient(to top, rgba(0, 0, 0, .72), rgba(0, 0, 0, 0));
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: .04em;
+}

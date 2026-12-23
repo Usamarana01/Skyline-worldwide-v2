@@ -28,7 +28,9 @@ export type DetailPageData = {
   stats?: Stat[]
   sections: Feature[]
   groupReviews?: boolean
-  gallery?: { src: string; alt: string }[]
+  gallery?: { src: string; alt: string; caption?: string }[]
+  /** Overrides the gallery's default heading. */
+  galleryHeading?: { eyebrow: string; title: string; em: string }
   faqs?: Faq[]
   related?: RelatedLink[]
   ctaTitle?: string
@@ -279,13 +281,13 @@ export function DetailPage({ data }: { data: DetailPageData }) {
           <section className="gallery-section section-pad dark-section">
             <Reveal className="section-heading">
               <div>
-                <p className="eyebrow light">A closer look</p>
+                <p className="eyebrow light">{data.galleryHeading?.eyebrow ?? 'A closer look'}</p>
                 <h2>
-                  Presentation, <em>in detail.</em>
+                  {data.galleryHeading?.title ?? 'Presentation,'} <em>{data.galleryHeading?.em ?? 'in detail.'}</em>
                 </h2>
               </div>
             </Reveal>
-            <Reveal className="gallery-grid" delay={0.1}>
+            <Reveal className={data.galleryHeading ? 'gallery-grid fleet-gallery' : 'gallery-grid'} delay={0.1}>
               {data.gallery.map((g) => (
                 <div
                   className="gallery-item"
@@ -293,7 +295,9 @@ export function DetailPage({ data }: { data: DetailPageData }) {
                   style={{ backgroundImage: `url(${img(g.src, 1200)})` }}
                   role="img"
                   aria-label={g.alt}
-                />
+                >
+                  {g.caption && <span className="gallery-caption">{g.caption}</span>}
+                </div>
               ))}
             </Reveal>
           </section>
