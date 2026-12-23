@@ -8,16 +8,19 @@ import { Reveal } from '@/components/motion'
 import { FormTrap } from '@/components/form-trap'
 
 import { FLEET_VEHICLES, passengerLabel } from '@/lib/fleet'
+import { AIRPORT_TRIPS, BUS_TRIP, HOURLY_TRIP, OTHER_VEHICLES, SPRINTER_TRIP, TRIP_ALIASES, TRIP_TYPES } from '@/lib/quote-options'
 
-const TRIPS = ['Airport', 'Point to point', 'Hourly', 'Group']
-// Option text shows each vehicle's passenger capacity; the value stays the plain name.
-const VEHICLES = [
-  { value: 'No preference', label: 'No preference' },
-  ...FLEET_VEHICLES.map(car => {
-    const pax = passengerLabel(car)
-    return { value: car.name, label: pax ? `${car.name} (${pax})` : car.name }
-  }),
-]
+const withPassengers = (name: string, passengers?: number | string) => {
+  const pax = passengerLabel({ passengers })
+  return pax ? `${name} (${pax})` : name
+}
+
+// Option text shows passenger capacity; a fleet vehicle's value stays its plain name.
+const FLEET_OPTIONS = FLEET_VEHICLES.map(car => ({ value: car.name, label: withPassengers(car.name, car.passengers) }))
+const OTHER_OPTIONS = OTHER_VEHICLES.map(v => {
+  const label = withPassengers(v.name, v.passengers)
+  return { value: label, label }
+})
 
 type Form = {
   pickup: string
@@ -52,7 +55,7 @@ const EMPTY: Form = {
 }
 
 export function ReservationForm() {
-  const [trip, setTrip] = useState('Airport')
+  const [trip, setTrip] = useState<string>(TRIP_TYPES[0])
   const [form, setForm] = useState<Form>(EMPTY)
   const [status, setStatus] = useState<'idle' | 'sending' | 'done' | 'error'>('idle')
   const [reference, setReference] = useState('')
@@ -66,11 +69,14 @@ export function ReservationForm() {
     const vehicle = FLEET_VEHICLES.find(car => car.name.toLowerCase() === requested)
     if (vehicle) {
       setForm(current => ({ ...current, vehicle: vehicle.name }))
-      if (vehicle.categoryId === 'sprinter') setTrip('Group')
+      if (vehicle.categoryId === 'sprinter') {
+        setTrip(/sprinter/i.test(vehicle.name) ? SPRINTER_TRIP : BUS_TRIP)
+      }
     }
     const t = params.get('trip')
     if (t) {
-      const match = TRIPS.find((x) => x.toLowerCase().replace(/ /g, '-') === t.toLowerCase())
+      const slug = (x: string) => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+      const match = TRIP_TYPES.find((x) => slug(x) === slug(t)) ?? TRIP_ALIASES[slug(t)]
       if (match) setTrip(match)
     }
   }, [])
@@ -145,8 +151,8 @@ export function ReservationForm() {
     )
   }
 
-  const isAirport = trip === 'Airport'
-  const isHourly = trip === 'Hourly'
+  const isAirport = AIRPORT_TRIPS.includes(trip)
+  const isHourly = trip === HOURLY_TRIP
 
   return (
     <div className="reservation-layout">
@@ -156,7 +162,7 @@ export function ReservationForm() {
           <label className="field field-full">
             <span>Trip type</span>
             <select name="tripType" value={trip} onChange={(event) => setTrip(event.target.value)}>
-              {TRIPS.map((type) => <option key={type} value={type}>{type}</option>)}
+              {TRIP_TYPES.map((type) => <option key={type} value={type}>{type}</option>)}
             </select>
           </label>
 
@@ -196,9 +202,17 @@ export function ReservationForm() {
           <label className={`field${isAirport ? '' : ' field-full'}`}>
             <span>Vehicle preference</span>
             <select value={form.vehicle} onChange={set('vehicle')}>
-              {VEHICLES.map((v) => (
-                <option key={v.value} value={v.value}>{v.label}</option>
-              ))}
+              <option value="No preference">No preference</option>
+              <optgroup label="Our fleet">
+                {FLEET_OPTIONS.map((v) => (
+                  <option key={v.value} value={v.value}>{v.label}</option>
+                ))}
+              </optgroup>
+              <optgroup label="Other vehicles (on request)">
+                {OTHER_OPTIONS.map((v) => (
+                  <option key={v.value} value={v.value}>{v.label}</option>
+                ))}
+              </optgroup>
             </select>
           </label>
 
