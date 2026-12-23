@@ -154,7 +154,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
     detailHref: '/fleet/executive-sprinter',
     passengers: 14,
     bags: 14,
-    interiors: ['/fleet/interiors/sprinter-van-2.webp', '/fleet/interiors/sprinter-van-1.webp'],
+    interiors: ['/fleet/interiors/sprinter-van-2.webp'],
   },
   {
     id: 'sprinter-limousine',
@@ -165,7 +165,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
     description: 'For a group night out, wedding party or celebration that wants limousine seating, custom lighting and a TV with surround sound in one van.',
     detailHref: '/fleet/executive-sprinter',
     passengers: 14,
-    interiors: ['/fleet/interiors/sprinter-limo-1.webp', '/fleet/interiors/sprinter-limo-2.webp'],
+    interiors: ['/fleet/interiors/sprinter-limo-1.webp'],
   },
   {
     id: 'shuttle-bus',
@@ -177,7 +177,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
     detailHref: '/fleet/shuttle-coach',
     passengers: '28–39',
     bags: '28–39',
-    interiors: ['/fleet/interiors/shuttle-bus-1.webp', '/fleet/interiors/shuttle-bus-2.webp'],
+    interiors: ['/fleet/interiors/shuttle-bus-1.webp'],
   },
   {
     id: 'minibus',
@@ -200,7 +200,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
     description: 'For birthdays, proms, bachelor and bachelorette parties and nights out, with wraparound lounge seating and party lighting.',
     detailHref: '/fleet/shuttle-coach',
     passengers: 36,
-    interiors: ['/fleet/interiors/party-bus-1.webp', '/fleet/interiors/party-bus-2.webp'],
+    interiors: ['/fleet/interiors/party-bus-1.webp'],
   },
   {
     id: 'charter-bus',
