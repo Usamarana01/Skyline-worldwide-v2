@@ -7,10 +7,17 @@ import { BUSINESS } from '@/lib/site'
 import { Reveal } from '@/components/motion'
 import { FormTrap } from '@/components/form-trap'
 
-import { FLEET_VEHICLES } from '@/lib/fleet'
+import { FLEET_VEHICLES, passengerLabel } from '@/lib/fleet'
 
 const TRIPS = ['Airport', 'Point to point', 'Hourly', 'Group']
-const VEHICLES = ['No preference', ...FLEET_VEHICLES.map(car => car.name)]
+// Option text shows each vehicle's passenger capacity; the value stays the plain name.
+const VEHICLES = [
+  { value: 'No preference', label: 'No preference' },
+  ...FLEET_VEHICLES.map(car => {
+    const pax = passengerLabel(car)
+    return { value: car.name, label: pax ? `${car.name} (${pax})` : car.name }
+  }),
+]
 
 type Form = {
   pickup: string
@@ -190,7 +197,7 @@ export function ReservationForm() {
             <span>Vehicle preference</span>
             <select value={form.vehicle} onChange={set('vehicle')}>
               {VEHICLES.map((v) => (
-                <option key={v}>{v}</option>
+                <option key={v.value} value={v.value}>{v.label}</option>
               ))}
             </select>
           </label>
