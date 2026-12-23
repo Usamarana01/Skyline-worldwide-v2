@@ -158,7 +158,8 @@ export const FLEET_VEHICLES: Vehicle[] = [
   },
   {
     id: 'sprinter-limousine',
-    categoryId: 'sprinter',
+    // Listed with the limousines, where customers look for it.
+    categoryId: 'limo',
     categoryLabel: 'Sprinter Limousine',
     name: 'Sprinter Limousine',
     image: '/fleet/sprinter-limo.webp',
