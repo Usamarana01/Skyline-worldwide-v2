@@ -61,9 +61,8 @@ const services = [
   },
 ]
 
-const fleet = FLEET_VEHICLES.filter(car =>
-  ['mercedes-s580', 'cadillac-escalade', 'lincoln-limo', 'mercedes-sprinter-van', 'shuttle-bus', 'charter-bus'].includes(car.id)
-).map(car => ({
+// Every vehicle in the fleet, so each tab lists all of its vehicles.
+const fleet = FLEET_VEHICLES.map(car => ({
   ...car,
   category: { sedan: 'Sedans', suv: 'SUVs', limo: 'Limousines', sprinter: 'Vans & buses' }[car.categoryId],
 }))
@@ -379,7 +378,9 @@ export function SkylineHomepage() {
             ))}
           </div>
 
-          <Stagger className="fleet-grid" gap={0.08}>
+          {/* Keyed by tab: a fresh grid runs its entrance animation again. Without it,
+              cards added by a tab change stayed hidden, so tabs looked empty. */}
+          <Stagger key={fleetFilter} className="fleet-grid" gap={0.08}>
             {filteredFleet.map((item) => (
               <StaggerItem key={item.name}>
                 <article className="fleet-card">
